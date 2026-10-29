@@ -1,0 +1,106 @@
+{
+  "dataset_name": "educational_social_network",
+  "dataset_dir": "dataset",
+  "split_dir": "dataset_split",
+  "result_dir": "dataset_result",
+
+  "id_prefixes": {
+    "user": "u",
+    "course": "c",
+    "post": "p",
+    "source": "s",
+    "comment": "m",
+    "city": "t"
+  },
+
+  "excluded_users": [
+    "u2224989793433945089",
+    "u2224990815359337474",
+    "u2248860000527057963",
+    "u2224991390641685507"
+  ],
+
+  "label_relation": "courses_follow",
+
+  "relations": [
+    {
+      "name": "user_follow",
+      "file": "users_follow.csv",
+      "source_col": "origin_id_user", "source_type": "user",
+      "target_col": "destination_id_user", "target_type": "user",
+      "time_col": "created_at",
+      "weight_key": "W_USER_USER", "weight_key_back": "W_USER_USER_BACK"
+    },
+    {
+      "name": "courses_follow",
+      "file": "courses_follow.csv",
+      "source_col": "id_course", "source_type": "course",
+      "target_col": "id_user", "target_type": "user",
+      "time_col": "created_at",
+      "weight_key": "W_USER_COURSE", "weight_key_back": "W_USER_COURSE_BACK"
+    },
+    {
+      "name": "general_posts",
+      "file": "general_posts.csv",
+      "source_col": "id_general_posted", "source_type": "post",
+      "target_col": "id_user", "target_type": "user",
+      "time_col": "created_at",
+      "weight_key": "W_USER_POST", "weight_key_back": "W_USER_POST_BACK"
+    },
+    {
+      "name": "general_sources",
+      "file": "general_sources.csv",
+      "source_col": "id_general_posted", "source_type": "source",
+      "target_col": "id_user", "target_type": "user",
+      "time_col": "created_at",
+      "weight_key": "W_USER_SOURCE", "weight_key_back": "W_USER_SOURCE_BACK"
+    },
+    {
+      "name": "general_sources_ratings",
+      "file": "general_sources_ratings.csv",
+      "source_col": "id_general_posted", "source_type": "source",
+      "target_col": "id_user", "target_type": "user",
+      "time_col": "created_at",
+      "extra_weight_col": "rating",
+      "weight_key": "W_USER_SOURCE_RATING", "weight_key_back": "W_USER_SOURCE_RATING_BACK"
+    },
+    {
+      "name": "general_posts_likes",
+      "file": "general_posts_likes.csv",
+      "source_col": "id_general_posted", "source_type": "post",
+      "target_col": "id_user", "target_type": "user",
+      "time_col": "created_at",
+      "weight_key": "W_USER_POST_LIKE", "weight_key_back": "W_USER_POST_LIKE_BACK"
+    },
+    {
+      "name": "general_posted_objects_comments",
+      "file": "general_posted_objects_comments.csv",
+      "source_col": "id_user", "source_type": "user",
+      "target_col": "id_comment", "target_type": "comment",
+      "time_col": "created_at",
+      "weight_key": "W_USER_POST_COMMENT", "weight_key_back": "W_USER_POST_COMMENT_BACK"
+    },
+    {
+      "name": "comment_to_post",
+      "file": "general_posted_objects_comments.csv",
+      "source_col": "id_comment", "source_type": "comment",
+      "target_col": "id_general_posted", "target_type": "post",
+      "weight_key": "W_COMMENT_POST", "weight_key_back": "W_COMMENT_POST_BACK"
+    },
+    {
+      "name": "general_posted_objects_comments_likes",
+      "file": "general_posted_objects_comments_likes.csv",
+      "source_col": "id_user", "source_type": "user",
+      "target_col": "id_comment", "target_type": "comment",
+      "time_col": "created_at",
+      "weight_key": "W_USER_POST_COMMENT_LIKE", "weight_key_back": "W_USER_POST_COMMENT_LIKE_BACK"
+    },
+    {
+      "name": "user_city",
+      "file": "users.csv",
+      "source_col": "id_user", "source_type": "user",
+      "target_col": "city_id", "target_type": "city",
+      "weight_key": "W_USER_CITY", "weight_key_back": "W_USER_CITY_BACK"
+    }
+  ]
+}
