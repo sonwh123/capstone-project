@@ -5,21 +5,23 @@ try:
 except ImportError:
     SettingWithCopyWarning = Warning
 import pickle
+import os
+os.makedirs('dataset_split', exist_ok=True)
 
 warnings.simplefilter(action="ignore", category=SettingWithCopyWarning)
 
 
-courses_follows_df = pd.read_csv('courses_follow.csv')
-users_follows_df = pd.read_csv('users_follow.csv')
-general_sources_df = pd.read_csv('general_sources.csv')
-ratings_df = pd.read_csv('general_sources_ratings.csv')
-general_posts_df = pd.read_csv('general_posts.csv')
-users_df = pd.read_csv('users.csv')
-post_likes_df = pd.read_csv('general_posts_likes.csv')
-post_comments_df = pd.read_csv('general_posted_objects_comments.csv')
-post_comment_likes_df = pd.read_csv('general_posted_objects_comments_likes.csv')
-origins_df = pd.read_csv('origins.csv')
-users_df = pd.read_csv('users.csv')
+courses_follows_df = pd.read_csv('dataset/courses_follow.csv')
+users_follows_df = pd.read_csv('dataset/users_follow.csv')
+general_sources_df = pd.read_csv('dataset/general_sources.csv')
+ratings_df = pd.read_csv('dataset/general_sources_ratings.csv')
+general_posts_df = pd.read_csv('dataset/general_posts.csv')
+users_df = pd.read_csv('dataset/users.csv')
+post_likes_df = pd.read_csv('dataset/general_posts_likes.csv')
+post_comments_df = pd.read_csv('dataset/general_posted_objects_comments.csv')
+post_comment_likes_df = pd.read_csv('dataset/general_posted_objects_comments_likes.csv')
+origins_df = pd.read_csv('dataset/origins.csv')
+users_df = pd.read_csv('dataset/users.csv')
 
 
 courses_follows_df['id_course'] = courses_follows_df['id_course'].map(lambda x: 'c' + str(x))
@@ -142,51 +144,51 @@ last_interactions = list(map(lambda x: x.values[0], last_interactions))
 (post_comment_likes_b_tr, post_comment_likes_tr) = split_by_last_interaction(post_comment_likes_b_t, 'id_user', last_interactions)
 
 
-with open('general_posts_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/general_posts_b_tr.pickle', 'wb') as handle:
     pickle.dump(general_posts_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('general_posts_b_t.pickle', 'wb') as handle:
+with open('dataset_split/general_posts_b_t.pickle', 'wb') as handle:
     pickle.dump(general_posts_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('general_sources_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/general_sources_b_tr.pickle', 'wb') as handle:
     pickle.dump(general_sources_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('general_sources_b_t.pickle', 'wb') as handle:
+with open('dataset_split/general_sources_b_t.pickle', 'wb') as handle:
     pickle.dump(general_sources_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('courses_follows_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/courses_follows_b_tr.pickle', 'wb') as handle:
     pickle.dump(courses_follows_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-    with open('courses_follows_b_t.pickle', 'wb') as handle:
+    with open('dataset_split/courses_follows_b_t.pickle', 'wb') as handle:
         pickle.dump(courses_follows_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('users_follows_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/users_follows_b_tr.pickle', 'wb') as handle:
     pickle.dump(users_follows_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('users_follows_b_t.pickle', 'wb') as handle:
+with open('dataset_split/users_follows_b_t.pickle', 'wb') as handle:
     pickle.dump(users_follows_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('ratings_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/ratings_b_tr.pickle', 'wb') as handle:
     pickle.dump(ratings_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('ratings_b_t.pickle', 'wb') as handle:
+with open('dataset_split/ratings_b_t.pickle', 'wb') as handle:
     pickle.dump(ratings_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('post_likes_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/post_likes_b_tr.pickle', 'wb') as handle:
     pickle.dump(post_likes_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('post_likes_b_t.pickle', 'wb') as handle:
+with open('dataset_split/post_likes_b_t.pickle', 'wb') as handle:
     pickle.dump(post_likes_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('post_comments_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/post_comments_b_tr.pickle', 'wb') as handle:
     pickle.dump(post_comments_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('post_comments_b_t.pickle', 'wb') as handle:
+with open('dataset_split/post_comments_b_t.pickle', 'wb') as handle:
     pickle.dump(post_comments_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('post_comment_likes_b_tr.pickle', 'wb') as handle:
+with open('dataset_split/post_comment_likes_b_tr.pickle', 'wb') as handle:
     pickle.dump(post_comment_likes_b_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('post_comment_likes_b_t.pickle', 'wb') as handle:
+with open('dataset_split/post_comment_likes_b_t.pickle', 'wb') as handle:
     pickle.dump(post_comment_likes_b_t, handle, protocol=pickle.HIGHEST_PROTOCOL)
     
-with open('users_b.pickle', 'wb') as handle:
+with open('dataset_split/users_b.pickle', 'wb') as handle:
     pickle.dump(users_b, handle, protocol=pickle.HIGHEST_PROTOCOL)
     
 
-with open('courses_follows_tr.pickle', 'wb') as handle:
+with open('dataset_split/courses_follows_tr.pickle', 'wb') as handle:
     pickle.dump(courses_follows_tr, handle, protocol=pickle.HIGHEST_PROTOCOL)
-with open('courses_follows_t.pickle', 'wb') as handle:
+with open('dataset_split/courses_follows_t.pickle', 'wb') as handle:
     pickle.dump(courses_follows_t, handle, protocol=pickle.HIGHEST_PROTOCOL)

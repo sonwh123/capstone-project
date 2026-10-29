@@ -7,6 +7,8 @@ try:
 except ImportError:
     SettingWithCopyWarning = Warning
 import pickle
+import os
+os.makedirs('dataset_result', exist_ok=True)
 from operator import itemgetter
 import pygad
 
@@ -15,31 +17,31 @@ warnings.simplefilter(action="ignore", category=SettingWithCopyWarning)
 
 ''' Reading the data '''
 
-with open('general_posts_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/general_posts_b_tr.pickle', 'rb') as handle:
     general_posts_b_tr = pickle.load(handle)
 
-with open('general_sources_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/general_sources_b_tr.pickle', 'rb') as handle:
     general_sources_b_tr = pickle.load(handle)
 
-with open('courses_follows_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/courses_follows_b_tr.pickle', 'rb') as handle:
     courses_follows_b_tr = pickle.load(handle)
 
-with open('users_follows_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/users_follows_b_tr.pickle', 'rb') as handle:
     users_follows_b_tr = pickle.load(handle)
 
-with open('ratings_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/ratings_b_tr.pickle', 'rb') as handle:
     ratings_b_tr = pickle.load(handle)
 
-with open('post_likes_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/post_likes_b_tr.pickle', 'rb') as handle:
     post_likes_b_tr = pickle.load(handle)
 
-with open('post_comments_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/post_comments_b_tr.pickle', 'rb') as handle:
     post_comments_b_tr = pickle.load(handle)
 
-with open('post_comment_likes_b_tr.pickle', 'rb') as handle:
+with open('dataset_split/post_comment_likes_b_tr.pickle', 'rb') as handle:
     post_comment_likes_b_tr = pickle.load(handle)
     
-with open('users_b.pickle', 'rb') as handle:
+with open('dataset_split/users_b.pickle', 'rb') as handle:
     users_b = pickle.load(handle)
     
     
@@ -171,7 +173,7 @@ class RecommendationEngine:
 
 
 ''' Genetic algorithm hyperparameter optimization '''
-train_file_path = 'courses_follows_tr.pickle'
+train_file_path = 'dataset_split/courses_follows_tr.pickle'
 id_user_collumn = 'id_user'
 content_collumn = 'id_course'
 content_type = 'c'
@@ -290,7 +292,7 @@ ga_instance = pygad.GA(num_generations=num_generations,
 ga_instance.run()
 
 
-with open('ga_instance_directed.pickle', 'wb') as handle:
+with open('dataset_result/ga_instance_directed.pickle', 'wb') as handle:
     pickle.dump(ga_instance, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
 
@@ -299,5 +301,5 @@ best_solution = np.stack(best_solution, axis=0)
 best_solution_vector = best_solution[-1]
 
     
-with open('genetic_directed.json', 'w') as outfile:
+with open('dataset_result/genetic_directed.json', 'w') as outfile:
     json.dump(parameter_dict_from_vector(best_solution_vector), outfile)

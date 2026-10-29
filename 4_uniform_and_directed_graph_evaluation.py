@@ -14,31 +14,31 @@ warnings.simplefilter(action="ignore", category=SettingWithCopyWarning)
 
 ''' Reading the data '''
 
-with open('general_posts_b_t.pickle', 'rb') as handle:
+with open('dataset_split/general_posts_b_t.pickle', 'rb') as handle:
     general_posts_b_t = pickle.load(handle)
 
-with open('general_sources_b_t.pickle', 'rb') as handle:
+with open('dataset_split/general_sources_b_t.pickle', 'rb') as handle:
     general_sources_b_t = pickle.load(handle)
 
-with open('courses_follows_b_t.pickle', 'rb') as handle:
+with open('dataset_split/courses_follows_b_t.pickle', 'rb') as handle:
     courses_follows_b_t = pickle.load(handle)
 
-with open('users_follows_b_t.pickle', 'rb') as handle:
+with open('dataset_split/users_follows_b_t.pickle', 'rb') as handle:
     users_follows_b_t = pickle.load(handle)
 
-with open('ratings_b_t.pickle', 'rb') as handle:
+with open('dataset_split/ratings_b_t.pickle', 'rb') as handle:
     ratings_b_t = pickle.load(handle)
 
-with open('post_likes_b_t.pickle', 'rb') as handle:
+with open('dataset_split/post_likes_b_t.pickle', 'rb') as handle:
     post_likes_b_t = pickle.load(handle)
 
-with open('post_comments_b_t.pickle', 'rb') as handle:
+with open('dataset_split/post_comments_b_t.pickle', 'rb') as handle:
     post_comments_b_t = pickle.load(handle)
 
-with open('post_comment_likes_b_t.pickle', 'rb') as handle:
+with open('dataset_split/post_comment_likes_b_t.pickle', 'rb') as handle:
     post_comment_likes_b_t = pickle.load(handle)
     
-with open('users_b.pickle', 'rb') as handle:
+with open('dataset_split/users_b.pickle', 'rb') as handle:
     users_b = pickle.load(handle)
     
     
@@ -213,7 +213,7 @@ def evaluate_with_set(rec_engine, test_set, content_type = 'c'):
 
 
 ''' Evaluating different param dictionaries '''
-test_file_path = 'courses_follows_t.pickle'
+test_file_path = 'dataset_split/courses_follows_t.pickle'
 id_user_collumn = 'id_user'
 content_collumn = 'id_course'
 content_type = 'c'
@@ -235,7 +235,7 @@ recommender = RecommendationEngine(build_graph(parameter_dict_from_vector(np.one
 evaluation = evaluate_with_set(recommender, test_file, content_type)
 
 
-with open('statistical_significans_graph-based_uniform.pickle', 'wb') as handle:
+with open('dataset_result/statistical_significans_graph-based_uniform.pickle', 'wb') as handle:
     pickle.dump(evaluation, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
 
@@ -248,17 +248,17 @@ if os.path.exists('user_survey.json'):
     recommender = RecommendationEngine(build_graph(parameter_dict_study), df)
     evaluation = evaluate_with_set(recommender, test_file, content_type)
 
-    with open('statistical_significans_directed_graph_study.pickle', 'wb') as handle:
+    with open('dataset_result/statistical_significans_directed_graph_study.pickle', 'wb') as handle:
         pickle.dump(evaluation, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
 
 # Genetically optimised weights.
-with open('genetic_directed.json', 'r') as json_file:
+with open('dataset_result/genetic_directed.json', 'r') as json_file:
     parameter_dict_genetic = json.load(json_file)
 
 recommender = RecommendationEngine(build_graph(parameter_dict_genetic), df)
 evaluation = evaluate_with_set(recommender, test_file, content_type)
 
 
-with open('statistical_significans_directed_graph_optimized.pickle', 'wb') as handle:
+with open('dataset_result/statistical_significans_directed_graph_optimized.pickle', 'wb') as handle:
     pickle.dump(evaluation, handle, protocol=pickle.HIGHEST_PROTOCOL)
