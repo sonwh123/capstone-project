@@ -1,6 +1,9 @@
 import pandas as pd
 import warnings
-from pandas.core.common import SettingWithCopyWarning
+try:
+    from pandas.errors import SettingWithCopyWarning
+except ImportError:
+    SettingWithCopyWarning = Warning
 import pickle
 
 warnings.simplefilter(action="ignore", category=SettingWithCopyWarning)
@@ -98,12 +101,12 @@ def split_by_last_interaction(df, user_column, last_interactions):
     for last_interaction in last_interactions:
         before = df[(df[user_column] == last_interaction[1]) & (df['created_at'] < last_interaction[2])]
         if (before.shape[0] > 0):
-            df_train = df_train.append(before, ignore_index = True)
+            df_train = pd.concat([df_train, before], ignore_index = True)
             after = df[(df[user_column] == last_interaction[1]) & (df['created_at'] >= last_interaction[2])]
-            df_test = df_test.append(after, ignore_index = True)
+            df_test = pd.concat([df_test, after], ignore_index = True)
         else:
             after = df[(df[user_column] == last_interaction[1]) & (df['created_at'] >= last_interaction[2])]
-            df_train = df_train.append(after, ignore_index = True)
+            df_train = pd.concat([df_train, after], ignore_index = True)
     return (df_train, df_test)
 
 

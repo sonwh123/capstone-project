@@ -2,7 +2,10 @@ import numpy as np
 import json
 import networkx as nx
 import warnings
-from pandas.core.common import SettingWithCopyWarning
+try:
+    from pandas.errors import SettingWithCopyWarning
+except ImportError:
+    SettingWithCopyWarning = Warning
 import pickle
 from operator import itemgetter
 import pygad
@@ -213,7 +216,7 @@ def gen_build_and_evaluate_graph(parameter_vector, train_set = train_file, conte
     evaluation = gen_evaluate_with_set(recommender, train_set, content_type)
     return evaluation
 
-def gen_build_and_evaluate_graph_idx(solution, _):
+def gen_build_and_evaluate_graph_idx(ga_instance, solution, solution_idx):
     return gen_build_and_evaluate_graph(solution)
 
 def callback_gen(ga_instance):
@@ -280,7 +283,7 @@ ga_instance = pygad.GA(num_generations=num_generations,
                        random_mutation_min_val = random_mutation_min_val,
                        random_mutation_max_val = random_mutation_max_val,
                        save_best_solutions=True,
-                       callback_generation = func_generation)
+                       on_generation = func_generation)
 
 
 

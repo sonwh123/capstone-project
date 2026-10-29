@@ -1,7 +1,10 @@
 import numpy as np
 import networkx as nx
 import warnings
-from pandas.core.common import SettingWithCopyWarning
+try:
+    from pandas.errors import SettingWithCopyWarning
+except ImportError:
+    SettingWithCopyWarning = Warning
 import pickle
 from operator import itemgetter
 
@@ -211,3 +214,5 @@ mrr_list = []
 for df in df_list:
     recommender = RecommendationEngine(build_graph(parameter_dict_from_vector(np.ones(22))), df)
     mrr_list.append(evaluate_with_set(recommender, train_file, content_type))
+
+print(list(zip(df_list, mrr_list)))

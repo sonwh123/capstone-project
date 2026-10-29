@@ -2,7 +2,10 @@ import numpy as np
 import json
 import networkx as nx
 import warnings
-from pandas.core.common import SettingWithCopyWarning
+try:
+    from pandas.errors import SettingWithCopyWarning
+except ImportError:
+    SettingWithCopyWarning = Warning
 import pickle
 from operator import itemgetter
 
@@ -236,17 +239,18 @@ with open('statistical_significans_graph-based_uniform.pickle', 'wb') as handle:
     pickle.dump(evaluation, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
 
-# User study weights.
-with open('user_survey.json', 'r') as json_file:
-    parameter_dict_study = json.load(json_file)
+# User study weights (skipped: user_survey.json is not included in the public repo).
+import os
+if os.path.exists('user_survey.json'):
+    with open('user_survey.json', 'r') as json_file:
+        parameter_dict_study = json.load(json_file)
 
-recommender = RecommendationEngine(build_graph(parameter_dict_study), df)
-evaluation = evaluate_with_set(recommender, test_file, content_type)
+    recommender = RecommendationEngine(build_graph(parameter_dict_study), df)
+    evaluation = evaluate_with_set(recommender, test_file, content_type)
 
+    with open('statistical_significans_directed_graph_study.pickle', 'wb') as handle:
+        pickle.dump(evaluation, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
-with open('statistical_significans_directed_graph_study.pickle', 'wb') as handle:
-    pickle.dump(evaluation, handle, protocol=pickle.HIGHEST_PROTOCOL)
-    
 
 # Genetically optimised weights.
 with open('genetic_directed.json', 'r') as json_file:
