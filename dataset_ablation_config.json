@@ -1,8 +1,8 @@
 {
   "dataset_name": "educational_social_network_ablation_no_source",
-  "dataset_dir": "dataset",
-  "split_dir": "dataset_ablation_split",
-  "result_dir": "dataset_ablation_result",
+  "dataset_dir": "data/paper/dataset",
+  "split_dir": "outputs/dataset_ablation_split",
+  "result_dir": "outputs/dataset_ablation_result",
 
   "id_prefixes": {
     "user": "u",

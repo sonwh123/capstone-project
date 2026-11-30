@@ -1,8 +1,8 @@
 {
   "dataset_name": "educational_social_network",
-  "dataset_dir": "dataset",
-  "split_dir": "dataset_split",
-  "result_dir": "dataset_result",
+  "dataset_dir": "data/paper/dataset",
+  "split_dir": "outputs/dataset_split",
+  "result_dir": "outputs/dataset_result",
 
   "id_prefixes": {
     "user": "u",

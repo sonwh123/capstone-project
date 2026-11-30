@@ -1,5 +1,5 @@
 """
-THIP DB export (our_data_raw/, original table/column names) -> pipeline-ready CSVs (our_data/).
+THIP DB export (data/ours/raw/, original table/column names) -> pipeline-ready CSVs (data/ours/processed/).
 
   python prepare_our_data.py [raw_dir] [out_dir] [--channels saved_books,rooms,feeds,likes,saved_feeds] [--drop-status inactive]
 
@@ -16,8 +16,8 @@ import sys
 import pandas as pd
 
 ap = argparse.ArgumentParser()
-ap.add_argument('raw_dir', nargs='?', default='our_data_raw')
-ap.add_argument('out_dir', nargs='?', default='our_data')
+ap.add_argument('raw_dir', nargs='?', default='data/ours/raw')
+ap.add_argument('out_dir', nargs='?', default='data/ours/processed')
 ap.add_argument('--channels', default='saved_books,rooms,feeds,likes,saved_feeds')
 ap.add_argument('--drop-status', default='inactive')  # 'expired' rooms/users are history, not deletions
 args = ap.parse_args()
