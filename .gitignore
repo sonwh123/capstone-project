@@ -1,6 +1,10 @@
 __pycache__/
 .DS_Store
-our_dataset/
-our_dataset_split/
-our_dataset_config.json
-our_dataset_graph.html
+our_dataset*
+our_data_raw/
+our_data/
+our_data_split/
+our_data_result/
+our_data_union_split/
+our_data_union_result/
+our_data_*_result/

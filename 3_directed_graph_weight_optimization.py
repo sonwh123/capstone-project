@@ -1,7 +1,8 @@
 """
 GA optimization of per-relation edge weights, generalized over
-dataset_config.json. num_genes = 2 * len(config['relations']) - add/remove a
-relation in the config and this script adapts automatically.
+dataset_config.json. num_genes = number of distinct weight keys (2 * len(config['relations']),
+or len(...) when weight_key_back == weight_key) - add/remove a relation in the config
+and this script adapts automatically.
 """
 import json
 import os

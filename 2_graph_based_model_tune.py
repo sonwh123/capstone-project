@@ -38,7 +38,7 @@ def evaluate_with_set(rec_engine, label_set, content_type):
 
 uniform_weights = graph_lib.parameter_dict_from_vector(config, np.ones(graph_lib.num_genes(config)))
 
-df_list = np.arange(0.1, 0.7, 0.1)
+df_list = np.arange(0.1, 1.0, 0.1)
 mrr_list = []
 for df in df_list:
     graph = graph_lib.build_graph(config, relation_arrays, uniform_weights)

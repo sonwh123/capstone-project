@@ -105,13 +105,18 @@ def _compute_cutoffs(label_df, user_col, time_col):
     return [(user_id, group[time_col].max()) for user_id, group in label_df.groupby(user_col)]
 
 
-def _split_by_cutoffs(df, user_col, time_col, cutoffs):
+def _split_by_cutoffs(df, user_col, time_col, cutoffs, keep_unlabeled=False, keep_future=True):
+    # keep_future=False: a user with nothing before the cutoff gets no rows here, instead of their
+    # post-cutoff rows leaking into train (only the label file needs the fallback: one-label users stay in train)
     train_parts, test_parts = [], []
+    if keep_unlabeled:
+        # users without a label row have no cutoff; keep their history instead of dropping it
+        train_parts.append(df[~df[user_col].isin({u for u, _ in cutoffs})])
     for user_id, cutoff_time in cutoffs:
         rows = df[df[user_col] == user_id]
         before = rows[rows[time_col] < cutoff_time]
         after = rows[rows[time_col] >= cutoff_time]
-        if len(before) > 0:
+        if len(before) > 0 or not keep_future:
             train_parts.append(before)
             test_parts.append(after)
         else:
@@ -154,7 +159,8 @@ def prepare_and_split(config, dataset_dir=None, split_dir=None):
             if t_col is None:
                 train_out[fname] = df  # no time dimension: same content both stages
                 continue
-            before, after = _split_by_cutoffs(df, u_col, t_col, cutoffs)
+            keep_future = fname == label_file or not config.get('strict_time_split', False)
+            before, after = _split_by_cutoffs(df, u_col, t_col, cutoffs, config.get('keep_unlabeled_users', False), keep_future)
             train_out[fname] = before
             if fname == label_file:
                 label_test_out = after
@@ -208,24 +214,27 @@ def load_label_pickle(config, split_dir, stage):
     return df[[content_col, user_col]].to_numpy()
 
 
+def _gene_keys(config):
+    # one gene per distinct weight key (first-appearance order): relations sharing a key share a gene,
+    # so weight_key_back == weight_key ties both directions (undirected) and distinct keys stay 2 per relation
+    keys = []
+    for rel in config['relations']:
+        for k in (rel['weight_key'], rel['weight_key_back']):
+            if k not in keys:
+                keys.append(k)
+    return keys
+
+
 def num_genes(config):
-    return len(config['relations']) * 2
+    return len(_gene_keys(config))
 
 
 def vector_from_parameter_dict(config, parameter_dict):
-    vec = []
-    for rel in config['relations']:
-        vec.append(parameter_dict[rel['weight_key']])
-        vec.append(parameter_dict[rel['weight_key_back']])
-    return vec
+    return [parameter_dict[k] for k in _gene_keys(config)]
 
 
 def parameter_dict_from_vector(config, vector):
-    d = {}
-    for i, rel in enumerate(config['relations']):
-        d[rel['weight_key']] = vector[2 * i]
-        d[rel['weight_key_back']] = vector[2 * i + 1]
-    return d
+    return dict(zip(_gene_keys(config), vector))
 
 
 class InteractionGraph:
