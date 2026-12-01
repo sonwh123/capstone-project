@@ -77,6 +77,23 @@ for cfg_name in ('our_data_config.json', 'our_data_union_config.json'):
     assert not set(books) & rec.user_follow_dict[labels[0][1]], 'already-saved book recommended'
     print(cfg_name, 'ok | val labels', len(labels), '| recommended', len(books))
 
+# sequential validation: A->B, AB->C, ABC->D are val folds, E stays the test label
+seq = os.path.join(tmp, 'seq')
+os.makedirs(seq)
+pd.DataFrame([(f'b{i}', 'u1', T(i)) for i in range(1, 6)], columns=['book', 'user', 'at']).to_csv(os.path.join(seq, 'saves.csv'), index=False)
+cfg = {'dataset_dir': seq, 'split_dir': seq, 'id_prefixes': {}, 'excluded_users': [], 'strict_time_split': True, 'label_relation': 'saves',
+       'relations': [{'name': 'saves', 'file': 'saves.csv', 'source_col': 'book', 'source_type': 'book', 'target_col': 'user',
+                      'target_type': 'user', 'time_col': 'at', 'weight_key': 'W', 'weight_key_back': 'W_BACK'}]}
+books_of = lambda arr: [r[0] for r in arr]
+graph_lib.prepare_and_split(cfg)
+assert len(graph_lib.load_val_folds(cfg, seq)) == 1
+cfg['sequential_val'] = True
+graph_lib.prepare_and_split(cfg)
+got = [(books_of(a['saves']), books_of(l)) for a, l in graph_lib.load_val_folds(cfg, seq)]
+assert got == [(['b1', 'b2', 'b3'], ['b4']), (['b1', 'b2'], ['b3']), (['b1'], ['b2'])], got
+assert books_of(graph_lib.load_label_pickle(cfg, seq, 't')) == ['b5']
+print('sequential val ok')
+
 # gene count: distinct keys per relation pair stay 2 per relation, tied (undirected) configs get 1
 for cfg_name, expected in (('our_data_config.json', 28), ('our_data_union_config.json', 28),
                            ('our_data_undirected_config.json', 14), ('our_data_union_undirected_config.json', 14),

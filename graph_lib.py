@@ -171,18 +171,30 @@ def prepare_and_split(config, dataset_dir=None, split_dir=None):
     # Round 2: b_t -> b_tr (pure training) / tr (held-out validation labels)
     round2_train, val_labels_df = split_round(round1_train)
 
-    for rel in config['relations']:
-        name = rel['name']
-        with open(os.path.join(split_dir, f'{name}_b_t.pickle'), 'wb') as f:
-            pickle.dump(_extract_relation_df(round1_train[rel['file']], rel), f, protocol=pickle.HIGHEST_PROTOCOL)
-        with open(os.path.join(split_dir, f'{name}_b_tr.pickle'), 'wb') as f:
-            pickle.dump(_extract_relation_df(round2_train[rel['file']], rel), f, protocol=pickle.HIGHEST_PROTOCOL)
+    def save(stem, df, rel):
+        with open(os.path.join(split_dir, f'{stem}.pickle'), 'wb') as f:
+            pickle.dump(_extract_relation_df(df, rel), f, protocol=pickle.HIGHEST_PROTOCOL)
 
     label_name = label_rel['name']
-    with open(os.path.join(split_dir, f'{label_name}_t.pickle'), 'wb') as f:
-        pickle.dump(_extract_relation_df(test_labels_df, label_rel), f, protocol=pickle.HIGHEST_PROTOCOL)
-    with open(os.path.join(split_dir, f'{label_name}_tr.pickle'), 'wb') as f:
-        pickle.dump(_extract_relation_df(val_labels_df, label_rel), f, protocol=pickle.HIGHEST_PROTOCOL)
+    for rel in config['relations']:
+        save(f"{rel['name']}_b_t", round1_train[rel['file']], rel)
+        save(f"{rel['name']}_b_tr", round2_train[rel['file']], rel)
+    save(f'{label_name}_t', test_labels_df, label_rel)
+    save(f'{label_name}_tr', val_labels_df, label_rel)
+
+    if config.get('sequential_val'):
+        # keep peeling one label per user off the training data: fold n = {..}_b_tr{n} graph + {..}_tr{n} labels
+        train, n_folds = round2_train, 1
+        while True:
+            train, labels = split_round(train)
+            if labels.empty:
+                break
+            n_folds += 1
+            for rel in config['relations']:
+                save(f"{rel['name']}_b_tr{n_folds}", train[rel['file']], rel)
+            save(f'{label_name}_tr{n_folds}', labels, label_rel)
+        with open(os.path.join(split_dir, 'val_folds.txt'), 'w') as f:
+            f.write(str(n_folds))
 
 
 # ---------------------------------------------------------------------------
@@ -212,6 +224,30 @@ def load_label_pickle(config, split_dir, stage):
     user_col = _user_col(label_rel)
     content_col = _content_col(config)
     return df[[content_col, user_col]].to_numpy()
+
+
+def load_val_folds(config, split_dir):
+    """[(graph arrays, labels)] for validation: one fold, or every fold if config['sequential_val']."""
+    n_folds = 1
+    if config.get('sequential_val'):
+        with open(os.path.join(split_dir, 'val_folds.txt')) as f:
+            n_folds = int(f.read())
+    return [(load_relation_arrays(config, split_dir, f'b_tr{i}'), load_label_pickle(config, split_dir, f'tr{i}'))
+            for i in ['', *range(2, n_folds + 1)]]
+
+
+def validation_mrr(config, folds, parameter_dict, damping_factor):
+    """MRR@10 pooled over every validation label of every fold (each label counts once)."""
+    content_type = content_type_prefix(config)
+    scores = []
+    for relation_arrays, labels in folds:
+        engine = RecommendationEngine(build_graph(config, relation_arrays, parameter_dict), damping_factor)
+        for content, user in labels:
+            if user not in engine.user_follow_dict:
+                continue
+            top = [x[0] for x in engine.generate_recommendations(user, [content_type])][:10]
+            scores.append(1.0 / (1 + top.index(content)) if content in top else 0)
+    return sum(scores) / len(scores) if scores else 0
 
 
 def _gene_keys(config):

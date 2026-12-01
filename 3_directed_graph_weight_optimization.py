@@ -25,30 +25,15 @@ config = graph_lib.load_config(config_path)
 split_dir = config['split_dir']
 result_dir = config.get('result_dir', 'dataset_result')
 os.makedirs(result_dir, exist_ok=True)
-content_type = graph_lib.content_type_prefix(config)
 
 DAMPING_FACTOR = float(sys.argv[2]) if len(sys.argv) > 2 else 0.3  # pick from 2_graph_based_model_tune.py's output
 
-relation_arrays = graph_lib.load_relation_arrays(config, split_dir, stage='b_tr')
-val_labels = graph_lib.load_label_pickle(config, split_dir, stage='tr')
-
-
-def gen_evaluate_with_set(rec_engine, label_set, content_type):
-    mrrs_10 = []
-    for content, user in label_set:
-        if user not in rec_engine.user_follow_dict:
-            continue
-        rec_list = list(map(lambda x: x[0], rec_engine.generate_recommendations(user, [content_type])))[:10]
-        mrr_10 = 1.0 / (1 + rec_list.index(content)) if content in rec_list else 0
-        mrrs_10.append(mrr_10)
-    result = np.mean(mrrs_10)
-    return result if result == result else 0  # NaN-safe (empty label_set edge case)
+folds = graph_lib.load_val_folds(config, split_dir)
 
 
 def gen_build_and_evaluate_graph(parameter_vector):
-    graph = graph_lib.build_graph(config, relation_arrays, graph_lib.parameter_dict_from_vector(config, parameter_vector))
-    recommender = graph_lib.RecommendationEngine(graph, DAMPING_FACTOR)
-    return gen_evaluate_with_set(recommender, val_labels, content_type)
+    weights = graph_lib.parameter_dict_from_vector(config, parameter_vector)
+    return graph_lib.validation_mrr(config, folds, weights, DAMPING_FACTOR)
 
 
 def gen_build_and_evaluate_graph_idx(ga_instance, solution, solution_idx):
