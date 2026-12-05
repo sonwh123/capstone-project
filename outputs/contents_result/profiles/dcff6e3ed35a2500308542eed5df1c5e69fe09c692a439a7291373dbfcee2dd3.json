@@ -1,0 +1,46 @@
+{
+  "profile_key": "dcff6e3ed35a2500308542eed5df1c5e69fe09c692a439a7291373dbfcee2dd3",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "인생의 모순과 인간 내면의 갈등",
+        "evidence_ids": [
+          "post:3"
+        ]
+      },
+      {
+        "text": "현대 한국 소설",
+        "evidence_ids": [
+          "post:3"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "삶의 복잡성과 모순을 섬세하게 탐구하는 문학 작품 독서",
+        "evidence_ids": [
+          "post:3"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 1041,
+    "total_tokens": 1129,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "인생의 모순과 인간 내면의 갈등\n현대 한국 소설\n삶의 복잡성과 모순을 섬세하게 탐구하는 문학 작품 독서"
+}

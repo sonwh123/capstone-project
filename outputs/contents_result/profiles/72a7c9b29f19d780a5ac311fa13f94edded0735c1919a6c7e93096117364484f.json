@@ -1,0 +1,52 @@
+{
+  "profile_key": "72a7c9b29f19d780a5ac311fa13f94edded0735c1919a6c7e93096117364484f",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "운영체제",
+        "evidence_ids": [
+          "post:18"
+        ]
+      },
+      {
+        "text": "자바스크립트 프로그래밍",
+        "evidence_ids": [
+          "post:7"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "컴퓨터 시스템의 근본 원리 이해 및 실무 적용",
+        "evidence_ids": [
+          "post:18"
+        ]
+      },
+      {
+        "text": "자바스크립트 언어의 본질과 깊이 있는 이해",
+        "evidence_ids": [
+          "post:7"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 1259,
+    "total_tokens": 1406,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "운영체제\n자바스크립트 프로그래밍\n컴퓨터 시스템의 근본 원리 이해 및 실무 적용\n자바스크립트 언어의 본질과 깊이 있는 이해"
+}

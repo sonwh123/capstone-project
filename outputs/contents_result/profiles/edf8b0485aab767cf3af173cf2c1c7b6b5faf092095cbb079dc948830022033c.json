@@ -1,0 +1,46 @@
+{
+  "profile_key": "edf8b0485aab767cf3af173cf2c1c7b6b5faf092095cbb079dc948830022033c",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "현대 한국 문학",
+        "evidence_ids": [
+          "post:229"
+        ]
+      },
+      {
+        "text": "심리학, 특히 다크 심리학",
+        "evidence_ids": [
+          "book:11"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "문학 작품에서의 섬세하고 강렬한 문체와 구성에 대한 관심",
+        "evidence_ids": [
+          "post:229"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 1707,
+    "total_tokens": 1791,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "현대 한국 문학\n심리학, 특히 다크 심리학\n문학 작품에서의 섬세하고 강렬한 문체와 구성에 대한 관심"
+}

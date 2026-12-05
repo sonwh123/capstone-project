@@ -1,0 +1,181 @@
+{
+  "profile_key": "8d4ce16e870159d3824dd6dc0718baeced2311cc658fea81e5bcb02c3299e9da",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "미스터리 추리 소설",
+        "evidence_ids": [
+          "post:161",
+          "post:238",
+          "post:42",
+          "post:47",
+          "post:15"
+        ]
+      },
+      {
+        "text": "심리학과 인간관계",
+        "evidence_ids": [
+          "post:19",
+          "post:153",
+          "post:2",
+          "post:9",
+          "comment:82",
+          "comment:17"
+        ]
+      },
+      {
+        "text": "한국 현대 문학과 사회 문제",
+        "evidence_ids": [
+          "post:255",
+          "post:251",
+          "post:252",
+          "post:109",
+          "post:1"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 개발 방법론",
+        "evidence_ids": [
+          "post:244",
+          "post:238",
+          "comment:1",
+          "comment:156",
+          "comment:165",
+          "comment:166",
+          "comment:159",
+          "comment:160",
+          "comment:161"
+        ]
+      },
+      {
+        "text": "자기계발과 몰입",
+        "evidence_ids": [
+          "post:190"
+        ]
+      },
+      {
+        "text": "과학과 진화론",
+        "evidence_ids": [
+          "post:4"
+        ]
+      },
+      {
+        "text": "청소년 문학과 사회 풍자",
+        "evidence_ids": [
+          "post:80"
+        ]
+      },
+      {
+        "text": "로맨스 소설",
+        "evidence_ids": [
+          "post:235"
+        ]
+      },
+      {
+        "text": "일본 이문화 체험과 이민자 이야기",
+        "evidence_ids": [
+          "post:234",
+          "post:233",
+          "book:131"
+        ]
+      },
+      {
+        "text": "음악과 문학의 결합",
+        "evidence_ids": [
+          "post:10",
+          "post:252"
+        ]
+      },
+      {
+        "text": "투자와 금융",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "도메인 주도 개발에 대한 실무적 이해와 적용",
+        "evidence_ids": [
+          "comment:1",
+          "comment:156",
+          "comment:165",
+          "comment:166",
+          "comment:159",
+          "comment:160",
+          "comment:161"
+        ]
+      },
+      {
+        "text": "심리학을 통한 자기 이해와 인간관계 개선",
+        "evidence_ids": [
+          "post:153",
+          "post:2",
+          "post:19",
+          "post:9",
+          "comment:82"
+        ]
+      },
+      {
+        "text": "한국 현대 사회 문제에 대한 인문학적 성찰",
+        "evidence_ids": [
+          "post:251",
+          "post:255"
+        ]
+      },
+      {
+        "text": "미스터리 추리 소설의 긴장감과 서사",
+        "evidence_ids": [
+          "post:161",
+          "post:47",
+          "post:42",
+          "post:238"
+        ]
+      },
+      {
+        "text": "몰입과 행복에 관한 심리학적 통찰",
+        "evidence_ids": [
+          "post:190"
+        ]
+      },
+      {
+        "text": "자바스크립트와 소프트웨어 개발 기술 향상",
+        "evidence_ids": [
+          "post:7"
+        ]
+      },
+      {
+        "text": "음악과 문학이 결합된 감성적 이야기",
+        "evidence_ids": [
+          "post:10",
+          "post:252"
+        ]
+      },
+      {
+        "text": "투자와 금융 지식 습득",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 576,
+    "prompt_tokens": 28085,
+    "total_tokens": 28661,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "미스터리 추리 소설\n심리학과 인간관계\n한국 현대 문학과 사회 문제\n소프트웨어 공학과 개발 방법론\n자기계발과 몰입\n과학과 진화론\n청소년 문학과 사회 풍자\n로맨스 소설\n일본 이문화 체험과 이민자 이야기\n음악과 문학의 결합\n투자와 금융\n도메인 주도 개발에 대한 실무적 이해와 적용\n심리학을 통한 자기 이해와 인간관계 개선\n한국 현대 사회 문제에 대한 인문학적 성찰\n미스터리 추리 소설의 긴장감과 서사\n몰입과 행복에 관한 심리학적 통찰\n자바스크립트와 소프트웨어 개발 기술 향상\n음악과 문학이 결합된 감성적 이야기\n투자와 금융 지식 습득"
+}

@@ -1,0 +1,246 @@
+{
+  "profile_key": "4e855c1cb6654ace9256bf9491f3f9d90a8442cae986e799d1ea7ee4f17d6f20",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "인생과 삶의 자세에 관한 인문학적 성찰",
+        "evidence_ids": [
+          "post:227",
+          "post:211"
+        ]
+      },
+      {
+        "text": "한강 작가의 문학과 철학적 소설",
+        "evidence_ids": [
+          "post:200"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 시스템 개발",
+        "evidence_ids": [
+          "post:201"
+        ]
+      },
+      {
+        "text": "사랑과 인간관계에 대한 심리학적 탐구",
+        "evidence_ids": [
+          "post:202"
+        ]
+      },
+      {
+        "text": "실존주의 문학과 알베르 카뮈 작품",
+        "evidence_ids": [
+          "post:203"
+        ]
+      },
+      {
+        "text": "한국 SF 문학과 김초엽 작가 작품",
+        "evidence_ids": [
+          "post:209",
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "몰입과 행복 심리학",
+        "evidence_ids": [
+          "post:183",
+          "post:190"
+        ]
+      },
+      {
+        "text": "관찰과 미래 예측",
+        "evidence_ids": [
+          "post:188"
+        ]
+      },
+      {
+        "text": "추리 만화와 명탐정 코난",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "프란츠 카프카 문학과 부조리",
+        "evidence_ids": [
+          "post:40",
+          "post:65",
+          "book:71"
+        ]
+      },
+      {
+        "text": "독일 문학과 헤르만 헤세 작품",
+        "evidence_ids": [
+          "post:68"
+        ]
+      },
+      {
+        "text": "영화 각본과 에릭 로메르 작품",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "일본 애니메이션 아트북과 스튜디오 지브리",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "청소년 문학과 독일 소설",
+        "evidence_ids": [
+          "post:80"
+        ]
+      },
+      {
+        "text": "생존기와 자연 모험 소설",
+        "evidence_ids": [
+          "post:50"
+        ]
+      },
+      {
+        "text": "애자일 프로젝트 관리와 Jira 활용",
+        "evidence_ids": [
+          "post:44"
+        ]
+      },
+      {
+        "text": "현대 한국 시와 안희연 시집",
+        "evidence_ids": [
+          "book:76",
+          "post:79"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "삶의 자세와 내면 성찰을 위한 독서",
+        "evidence_ids": [
+          "post:227",
+          "post:211"
+        ]
+      },
+      {
+        "text": "한강 작가의 문학적 표현과 철학적 주제에 대한 관심",
+        "evidence_ids": [
+          "post:200"
+        ]
+      },
+      {
+        "text": "과학기술과 소프트웨어 공학 지식 습득",
+        "evidence_ids": [
+          "post:201"
+        ]
+      },
+      {
+        "text": "사랑의 본질과 인간 심리에 대한 이해",
+        "evidence_ids": [
+          "post:202"
+        ]
+      },
+      {
+        "text": "실존주의 문학 감상과 이해",
+        "evidence_ids": [
+          "post:203"
+        ]
+      },
+      {
+        "text": "한국 SF 문학과 김초엽 작가 작품 감상",
+        "evidence_ids": [
+          "post:209",
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "몰입과 행복에 관한 심리학적 탐구",
+        "evidence_ids": [
+          "post:183",
+          "post:190"
+        ]
+      },
+      {
+        "text": "관찰을 통한 미래 예측과 혁신 이해",
+        "evidence_ids": [
+          "post:188"
+        ]
+      },
+      {
+        "text": "추리 만화와 명탐정 코난 즐겨 읽기",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "프란츠 카프카 문학과 부조리 주제 탐구",
+        "evidence_ids": [
+          "post:40",
+          "post:65",
+          "book:71"
+        ]
+      },
+      {
+        "text": "독일 문학과 헤르만 헤세 작품 감상",
+        "evidence_ids": [
+          "post:68"
+        ]
+      },
+      {
+        "text": "영화 각본과 에릭 로메르 작품 감상",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "일본 애니메이션 아트북 감상",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "청소년 문학과 독일 소설 즐겨 읽기",
+        "evidence_ids": [
+          "post:80"
+        ]
+      },
+      {
+        "text": "생존기와 자연 모험 소설 감상",
+        "evidence_ids": [
+          "post:50"
+        ]
+      },
+      {
+        "text": "애자일 프로젝트 관리와 Jira 활용 학습",
+        "evidence_ids": [
+          "post:44"
+        ]
+      },
+      {
+        "text": "현대 한국 시와 안희연 시집 감상",
+        "evidence_ids": [
+          "book:76",
+          "post:79"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 880,
+    "prompt_tokens": 15649,
+    "total_tokens": 16529,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 15488
+    }
+  },
+  "embedding_text": "인생과 삶의 자세에 관한 인문학적 성찰\n한강 작가의 문학과 철학적 소설\n소프트웨어 공학과 시스템 개발\n사랑과 인간관계에 대한 심리학적 탐구\n실존주의 문학과 알베르 카뮈 작품\n한국 SF 문학과 김초엽 작가 작품\n몰입과 행복 심리학\n관찰과 미래 예측\n추리 만화와 명탐정 코난\n프란츠 카프카 문학과 부조리\n독일 문학과 헤르만 헤세 작품\n영화 각본과 에릭 로메르 작품\n일본 애니메이션 아트북과 스튜디오 지브리\n청소년 문학과 독일 소설\n생존기와 자연 모험 소설\n애자일 프로젝트 관리와 Jira 활용\n현대 한국 시와 안희연 시집\n삶의 자세와 내면 성찰을 위한 독서\n한강 작가의 문학적 표현과 철학적 주제에 대한 관심\n과학기술과 소프트웨어 공학 지식 습득\n사랑의 본질과 인간 심리에 대한 이해\n실존주의 문학 감상과 이해\n한국 SF 문학과 김초엽 작가 작품 감상\n몰입과 행복에 관한 심리학적 탐구\n관찰을 통한 미래 예측과 혁신 이해\n추리 만화와 명탐정 코난 즐겨 읽기\n프란츠 카프카 문학과 부조리 주제 탐구\n독일 문학과 헤르만 헤세 작품 감상\n영화 각본과 에릭 로메르 작품 감상\n일본 애니메이션 아트북 감상\n청소년 문학과 독일 소설 즐겨 읽기\n생존기와 자연 모험 소설 감상\n애자일 프로젝트 관리와 Jira 활용 학습\n현대 한국 시와 안희연 시집 감상"
+}

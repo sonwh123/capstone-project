@@ -1,0 +1,71 @@
+{
+  "profile_key": "ea007fc482dc10d09d955a3b3454a9c904096366aed3d07c781113f5100015f4",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "미국 서부문학과 감상적인 이야기",
+        "evidence_ids": [
+          "post:181"
+        ]
+      },
+      {
+        "text": "여성 과학자와 1950~60년대 미국 배경 소설",
+        "evidence_ids": [
+          "post:180",
+          "post:179"
+        ]
+      },
+      {
+        "text": "인생 역경 극복과 인간 내면 성장 이야기",
+        "evidence_ids": [
+          "post:179"
+        ]
+      },
+      {
+        "text": "현대 한국 소설과 일상적 현실 묘사",
+        "evidence_ids": [
+          "post:178"
+        ]
+      },
+      {
+        "text": "작가 김호연의 작품과 서울 청파동 배경 소설",
+        "evidence_ids": [
+          "post:178"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "감동적인 문학 작품 감상과 인생 시기별 독서 경험",
+        "evidence_ids": [
+          "post:181"
+        ]
+      },
+      {
+        "text": "재미있고 몰입도 높은 소설 독서 경험",
+        "evidence_ids": [
+          "post:179"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 4530,
+    "total_tokens": 4732,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "미국 서부문학과 감상적인 이야기\n여성 과학자와 1950~60년대 미국 배경 소설\n인생 역경 극복과 인간 내면 성장 이야기\n현대 한국 소설과 일상적 현실 묘사\n작가 김호연의 작품과 서울 청파동 배경 소설\n감동적인 문학 작품 감상과 인생 시기별 독서 경험\n재미있고 몰입도 높은 소설 독서 경험"
+}

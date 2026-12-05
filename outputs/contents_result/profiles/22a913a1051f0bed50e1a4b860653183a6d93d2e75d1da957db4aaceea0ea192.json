@@ -1,0 +1,46 @@
+{
+  "profile_key": "22a913a1051f0bed50e1a4b860653183a6d93d2e75d1da957db4aaceea0ea192",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "진화 생물학",
+        "evidence_ids": [
+          "post:4"
+        ]
+      },
+      {
+        "text": "찰스 다윈의 사상과 저작",
+        "evidence_ids": [
+          "post:4"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "과학적 관점에서 인간과 자연을 이해하고자 함",
+        "evidence_ids": [
+          "post:4"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 1139,
+    "total_tokens": 1218,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "진화 생물학\n찰스 다윈의 사상과 저작\n과학적 관점에서 인간과 자연을 이해하고자 함"
+}

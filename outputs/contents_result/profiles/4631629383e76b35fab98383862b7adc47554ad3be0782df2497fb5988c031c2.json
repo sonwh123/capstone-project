@@ -1,0 +1,33 @@
+{
+  "profile_key": "4631629383e76b35fab98383862b7adc47554ad3be0782df2497fb5988c031c2",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "고분자과학",
+        "evidence_ids": [
+          "post:151"
+        ]
+      }
+    ],
+    "preferences": [],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 588,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "고분자과학"
+}

@@ -12,7 +12,7 @@ data/ours/
 outputs/our_*/
 our_data*_config.json
 ucode_*_config.json
-outputs/
+outputs/contents_result/profiles/*.txt
 
 .env
 .env.*

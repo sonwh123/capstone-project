@@ -1,0 +1,52 @@
+{
+  "profile_key": "33762f5cc4134767657cf918a9c2441bb5c5e8238671f3c435298179a5d29e88",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "히가시노 게이고의 미스터리 소설",
+        "evidence_ids": [
+          "post:15"
+        ]
+      },
+      {
+        "text": "사회 문제와 청소년의 심리적 고통을 다룬 문학",
+        "evidence_ids": [
+          "post:10"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "새로운 탐정 캐릭터와 현실적인 사건 전개를 즐김",
+        "evidence_ids": [
+          "post:15"
+        ]
+      },
+      {
+        "text": "청소년의 내면과 사회적 문제를 진지하게 다룬 작품에 관심",
+        "evidence_ids": [
+          "post:10"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 2073,
+    "total_tokens": 2199,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "히가시노 게이고의 미스터리 소설\n사회 문제와 청소년의 심리적 고통을 다룬 문학\n새로운 탐정 캐릭터와 현실적인 사건 전개를 즐김\n청소년의 내면과 사회적 문제를 진지하게 다룬 작품에 관심"
+}

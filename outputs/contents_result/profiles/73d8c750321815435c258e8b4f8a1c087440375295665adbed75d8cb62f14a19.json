@@ -1,0 +1,116 @@
+{
+  "profile_key": "73d8c750321815435c258e8b4f8a1c087440375295665adbed75d8cb62f14a19",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "귀멸의 칼날 시리즈",
+        "evidence_ids": [
+          "post:92",
+          "post:93"
+        ]
+      },
+      {
+        "text": "한국 SF 소설",
+        "evidence_ids": [
+          "post:49",
+          "book:50"
+        ]
+      },
+      {
+        "text": "세계문학 고전",
+        "evidence_ids": [
+          "post:65",
+          "post:68",
+          "post:81"
+        ]
+      },
+      {
+        "text": "일본 애니메이션 아트북",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "현대 한국 시",
+        "evidence_ids": [
+          "post:79"
+        ]
+      },
+      {
+        "text": "청소년 문학 및 블랙코미디",
+        "evidence_ids": [
+          "post:80"
+        ]
+      },
+      {
+        "text": "현대 한국 장편소설",
+        "evidence_ids": [
+          "book:55",
+          "book:51"
+        ]
+      },
+      {
+        "text": "사회 문제와 청춘 이야기",
+        "evidence_ids": [
+          "book:12",
+          "post:48"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "SF 소설의 상상력과 재미를 즐김",
+        "evidence_ids": [
+          "post:49"
+        ]
+      },
+      {
+        "text": "문학 작품을 통한 깊은 성찰과 감동 추구",
+        "evidence_ids": [
+          "post:65",
+          "post:67",
+          "post:68",
+          "post:79",
+          "post:81"
+        ]
+      },
+      {
+        "text": "귀멸의 칼날 노벨라이즈의 긴장감과 감동 선호",
+        "evidence_ids": [
+          "post:93"
+        ]
+      },
+      {
+        "text": "블랙코미디 스타일의 독특한 청소년 문학 선호",
+        "evidence_ids": [
+          "post:80"
+        ]
+      },
+      {
+        "text": "음악과 연계된 사회적 메시지 담긴 소설 선호",
+        "evidence_ids": [
+          "post:48"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 7764,
+    "total_tokens": 8106,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "귀멸의 칼날 시리즈\n한국 SF 소설\n세계문학 고전\n일본 애니메이션 아트북\n현대 한국 시\n청소년 문학 및 블랙코미디\n현대 한국 장편소설\n사회 문제와 청춘 이야기\nSF 소설의 상상력과 재미를 즐김\n문학 작품을 통한 깊은 성찰과 감동 추구\n귀멸의 칼날 노벨라이즈의 긴장감과 감동 선호\n블랙코미디 스타일의 독특한 청소년 문학 선호\n음악과 연계된 사회적 메시지 담긴 소설 선호"
+}

@@ -1,0 +1,87 @@
+{
+  "profile_key": "57a5976776963d96012e0253120e48c73a7595553a81255939b6db18fc5c7485",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "과학소설(SF)",
+        "evidence_ids": [
+          "post:49",
+          "post:70",
+          "book:59"
+        ]
+      },
+      {
+        "text": "일상과 힐링을 주제로 한 따뜻한 이야기",
+        "evidence_ids": [
+          "comment:57"
+        ]
+      },
+      {
+        "text": "생존기 및 자연 속 인간의 투쟁",
+        "evidence_ids": [
+          "post:50"
+        ]
+      },
+      {
+        "text": "예술과 애니메이션 원화",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "고전 문학과 성장 소설",
+        "evidence_ids": [
+          "post:65",
+          "post:68"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "SF 소설의 상상력과 재미를 즐김",
+        "evidence_ids": [
+          "post:49",
+          "post:70"
+        ]
+      },
+      {
+        "text": "일상 속 작은 공간과 위로를 느낄 수 있는 책 선호",
+        "evidence_ids": [
+          "comment:57"
+        ]
+      },
+      {
+        "text": "예술적 표현과 감정 전달에 관심",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "심리적 성장과 내면 탐구를 다룬 문학 선호",
+        "evidence_ids": [
+          "post:65",
+          "post:68"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 4225,
+    "total_tokens": 4471,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "과학소설(SF)\n일상과 힐링을 주제로 한 따뜻한 이야기\n생존기 및 자연 속 인간의 투쟁\n예술과 애니메이션 원화\n고전 문학과 성장 소설\nSF 소설의 상상력과 재미를 즐김\n일상 속 작은 공간과 위로를 느낄 수 있는 책 선호\n예술적 표현과 감정 전달에 관심\n심리적 성장과 내면 탐구를 다룬 문학 선호"
+}

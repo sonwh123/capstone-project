@@ -1,0 +1,89 @@
+{
+  "profile_key": "66ae406771173f12a9c01d7226f51a4cb1edf92d090170c2d3d21008c4df437c",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "추리 소설",
+        "evidence_ids": [
+          "post:264"
+        ]
+      },
+      {
+        "text": "소년소설",
+        "evidence_ids": [
+          "book:233"
+        ]
+      },
+      {
+        "text": "심리 소설",
+        "evidence_ids": [
+          "post:298"
+        ]
+      },
+      {
+        "text": "현대 문학",
+        "evidence_ids": [
+          "post:299"
+        ]
+      },
+      {
+        "text": "투자 및 금융",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "재미있는 반전이 있는 추리 소설 감상",
+        "evidence_ids": [
+          "post:264"
+        ]
+      },
+      {
+        "text": "책이 가진 강렬한 심리적 영향과 환각적 힘에 대한 관심",
+        "evidence_ids": [
+          "post:298"
+        ]
+      },
+      {
+        "text": "글의 골조와 발상이 좋은 소설 선호",
+        "evidence_ids": [
+          "post:299"
+        ]
+      },
+      {
+        "text": "검증된 글로벌 1등 기업 중심의 ETF 투자와 적립식 분할 매수 전략 선호",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "negative_preferences": [
+      {
+        "text": "자기연민에 가득 찬 감정 묘사에 대한 피로감과 공감 거부",
+        "evidence_ids": [
+          "post:299"
+        ]
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 3183,
+    "total_tokens": 3427,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "추리 소설\n소년소설\n심리 소설\n현대 문학\n투자 및 금융\n재미있는 반전이 있는 추리 소설 감상\n책이 가진 강렬한 심리적 영향과 환각적 힘에 대한 관심\n글의 골조와 발상이 좋은 소설 선호\n검증된 글로벌 1등 기업 중심의 ETF 투자와 적립식 분할 매수 전략 선호"
+}

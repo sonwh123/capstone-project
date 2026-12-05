@@ -1,0 +1,180 @@
+{
+  "profile_key": "278872813642c0503b528c9e277c62684b5aa41ba47d6153787902cac65cb3ce",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "에릭 로메르 감독의 영화 각본과 인간관계 심리",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "일본 추리 만화 및 노벨라이즈",
+        "evidence_ids": [
+          "post:93",
+          "post:42"
+        ]
+      },
+      {
+        "text": "한국 SF 소설과 과학적 상상력",
+        "evidence_ids": [
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "청소년 문학과 독일 청소년문학상 수상작",
+        "evidence_ids": [
+          "post:85",
+          "post:80",
+          "book:78"
+        ]
+      },
+      {
+        "text": "현대 시와 신동엽문학상 수상 시집",
+        "evidence_ids": [
+          "book:76",
+          "post:79"
+        ]
+      },
+      {
+        "text": "고전 문학과 동서양 철학적 성장소설",
+        "evidence_ids": [
+          "post:81",
+          "post:68"
+        ]
+      },
+      {
+        "text": "사회 풍자와 인간 내면 탐구 소설",
+        "evidence_ids": [
+          "post:65",
+          "post:40",
+          "post:38",
+          "post:50",
+          "post:36",
+          "post:30",
+          "post:24",
+          "post:27"
+        ]
+      },
+      {
+        "text": "예술과 애니메이션 아트북",
+        "evidence_ids": [
+          "post:67",
+          "comment:60"
+        ]
+      },
+      {
+        "text": "에세이와 삶의 행복에 관한 성찰",
+        "evidence_ids": [
+          "post:29"
+        ]
+      },
+      {
+        "text": "리눅스 운영체제 및 IT 기술서",
+        "evidence_ids": [
+          "post:47"
+        ]
+      },
+      {
+        "text": "청소년 성장소설과 사회 문제",
+        "evidence_ids": [
+          "book:12",
+          "post:48"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "에릭 로메르 각본집에서 인간 존재의 모호함과 아이러니에 대한 깊은 깨달음",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "『오이대왕』의 스타일리시한 블랙코미디와 독특한 상상력에 대한 긍정적 평가",
+        "evidence_ids": [
+          "post:80"
+        ]
+      },
+      {
+        "text": "『우리가 빛의 속도로 갈 수 없다면』의 쉽고 재미있는 SF 묘사와 상상력에 대한 찬사",
+        "evidence_ids": [
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "『당근밭 걷기』 시집의 삶과 희망에 대한 섬세한 표현과 독서 모임 참여 권유",
+        "evidence_ids": [
+          "post:79",
+          "book:76"
+        ]
+      },
+      {
+        "text": "『싯다르타』에서 공감과 자기 성찰을 통한 재미",
+        "evidence_ids": [
+          "post:81"
+        ]
+      },
+      {
+        "text": "『변신』과 『소송』 등 카프카 작품의 부조리와 인간 존재 탐구에 대한 흥미",
+        "evidence_ids": [
+          "post:65",
+          "post:40"
+        ]
+      },
+      {
+        "text": "『어른의 행복은 조용하다』에서 삶의 평온과 행복에 대한 성찰",
+        "evidence_ids": [
+          "post:29"
+        ]
+      },
+      {
+        "text": "『자몽살구클럽』 소설과 음악 앨범 연계 작품에 대한 관심과 추천",
+        "evidence_ids": [
+          "book:12",
+          "post:48"
+        ]
+      },
+      {
+        "text": "『위대한 개츠비』와 『데미안』 등 고전 문학 작품에 대한 긍정적 평가",
+        "evidence_ids": [
+          "post:68",
+          "post:36"
+        ]
+      },
+      {
+        "text": "『명탐정 코난』 만화 시리즈에 대한 관심",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "『어서 오세요, 휴남동 서점입니다』의 따뜻한 일상과 위로 메시지에 대한 호감",
+        "evidence_ids": [
+          "post:30"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 767,
+    "prompt_tokens": 15277,
+    "total_tokens": 16044,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "에릭 로메르 감독의 영화 각본과 인간관계 심리\n일본 추리 만화 및 노벨라이즈\n한국 SF 소설과 과학적 상상력\n청소년 문학과 독일 청소년문학상 수상작\n현대 시와 신동엽문학상 수상 시집\n고전 문학과 동서양 철학적 성장소설\n사회 풍자와 인간 내면 탐구 소설\n예술과 애니메이션 아트북\n에세이와 삶의 행복에 관한 성찰\n리눅스 운영체제 및 IT 기술서\n청소년 성장소설과 사회 문제\n에릭 로메르 각본집에서 인간 존재의 모호함과 아이러니에 대한 깊은 깨달음\n『오이대왕』의 스타일리시한 블랙코미디와 독특한 상상력에 대한 긍정적 평가\n『우리가 빛의 속도로 갈 수 없다면』의 쉽고 재미있는 SF 묘사와 상상력에 대한 찬사\n『당근밭 걷기』 시집의 삶과 희망에 대한 섬세한 표현과 독서 모임 참여 권유\n『싯다르타』에서 공감과 자기 성찰을 통한 재미\n『변신』과 『소송』 등 카프카 작품의 부조리와 인간 존재 탐구에 대한 흥미\n『어른의 행복은 조용하다』에서 삶의 평온과 행복에 대한 성찰\n『자몽살구클럽』 소설과 음악 앨범 연계 작품에 대한 관심과 추천\n『위대한 개츠비』와 『데미안』 등 고전 문학 작품에 대한 긍정적 평가\n『명탐정 코난』 만화 시리즈에 대한 관심\n『어서 오세요, 휴남동 서점입니다』의 따뜻한 일상과 위로 메시지에 대한 호감"
+}

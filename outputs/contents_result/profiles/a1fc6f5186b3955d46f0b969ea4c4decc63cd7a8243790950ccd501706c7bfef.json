@@ -1,0 +1,168 @@
+{
+  "profile_key": "a1fc6f5186b3955d46f0b969ea4c4decc63cd7a8243790950ccd501706c7bfef",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "추리 소설",
+        "evidence_ids": [
+          "post:161",
+          "post:264",
+          "book:24"
+        ]
+      },
+      {
+        "text": "자기계발 및 인생 성장 이야기",
+        "evidence_ids": [
+          "post:222",
+          "post:275"
+        ]
+      },
+      {
+        "text": "사회 문제와 현실 고찰",
+        "evidence_ids": [
+          "post:251"
+        ]
+      },
+      {
+        "text": "로맨스 소설",
+        "evidence_ids": [
+          "comment:239",
+          "post:235"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학 및 프로그래밍",
+        "evidence_ids": [
+          "post:244",
+          "post:238",
+          "book:221",
+          "book:223",
+          "book:222",
+          "book:220",
+          "book:219",
+          "book:218",
+          "book:217",
+          "book:196",
+          "book:216",
+          "book:215",
+          "book:214",
+          "book:213"
+        ]
+      },
+      {
+        "text": "과학 교양 및 생명과학",
+        "evidence_ids": [
+          "book:40",
+          "book:208",
+          "book:205",
+          "book:204",
+          "book:200",
+          "book:199"
+        ]
+      },
+      {
+        "text": "철학 및 문학 고전",
+        "evidence_ids": [
+          "post:224",
+          "book:224"
+        ]
+      },
+      {
+        "text": "투자 및 금융",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "흥미로운 반전이 있는 추리 소설 독서",
+        "evidence_ids": [
+          "post:264"
+        ]
+      },
+      {
+        "text": "삶과 죽음, 인생의 의미에 대한 깊은 통찰을 주는 책",
+        "evidence_ids": [
+          "post:221",
+          "post:222"
+        ]
+      },
+      {
+        "text": "사회적 이슈와 현실 문제에 대해 생각해보는 독서",
+        "evidence_ids": [
+          "post:251"
+        ]
+      },
+      {
+        "text": "로맨스 소설을 통한 감성적 경험과 긍정적 영향",
+        "evidence_ids": [
+          "comment:239",
+          "post:235"
+        ]
+      },
+      {
+        "text": "프로그래밍과 코딩 테스트 준비를 위한 실용서",
+        "evidence_ids": [
+          "post:244",
+          "post:238",
+          "book:221",
+          "book:223",
+          "book:222",
+          "book:220",
+          "book:219",
+          "book:218",
+          "book:217",
+          "book:196",
+          "book:216",
+          "book:215",
+          "book:214",
+          "book:213"
+        ]
+      },
+      {
+        "text": "과학과 생명 현상에 대한 이해를 돕는 교양서",
+        "evidence_ids": [
+          "book:40",
+          "book:208",
+          "book:205",
+          "book:204",
+          "book:200",
+          "book:199"
+        ]
+      },
+      {
+        "text": "철학적 사유와 문학적 깊이를 가진 고전 독서",
+        "evidence_ids": [
+          "post:224",
+          "book:224"
+        ]
+      },
+      {
+        "text": "안정적이고 검증된 투자 방법에 관한 관심",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 559,
+    "prompt_tokens": 20681,
+    "total_tokens": 21240,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "추리 소설\n자기계발 및 인생 성장 이야기\n사회 문제와 현실 고찰\n로맨스 소설\n소프트웨어 공학 및 프로그래밍\n과학 교양 및 생명과학\n철학 및 문학 고전\n투자 및 금융\n흥미로운 반전이 있는 추리 소설 독서\n삶과 죽음, 인생의 의미에 대한 깊은 통찰을 주는 책\n사회적 이슈와 현실 문제에 대해 생각해보는 독서\n로맨스 소설을 통한 감성적 경험과 긍정적 영향\n프로그래밍과 코딩 테스트 준비를 위한 실용서\n과학과 생명 현상에 대한 이해를 돕는 교양서\n철학적 사유와 문학적 깊이를 가진 고전 독서\n안정적이고 검증된 투자 방법에 관한 관심"
+}

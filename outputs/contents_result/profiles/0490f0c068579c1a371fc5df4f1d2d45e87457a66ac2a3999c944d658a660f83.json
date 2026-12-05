@@ -1,0 +1,209 @@
+{
+  "profile_key": "0490f0c068579c1a371fc5df4f1d2d45e87457a66ac2a3999c944d658a660f83",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "한강 작가 소설과 문학적 철학적 주제",
+        "evidence_ids": [
+          "post:200",
+          "post:135"
+        ]
+      },
+      {
+        "text": "객체지향 프로그래밍과 소프트웨어 개발",
+        "evidence_ids": [
+          "post:196",
+          "post:194"
+        ]
+      },
+      {
+        "text": "애자일 프로젝트 관리와 Jira 활용",
+        "evidence_ids": [
+          "post:198"
+        ]
+      },
+      {
+        "text": "삶과 죽음, 인간 존재에 대한 심오한 소설",
+        "evidence_ids": [
+          "post:165",
+          "post:166"
+        ]
+      },
+      {
+        "text": "현대 한국 문학과 젊은 작가 작품",
+        "evidence_ids": [
+          "post:13"
+        ]
+      },
+      {
+        "text": "SF 소설과 김초엽 작가 작품",
+        "evidence_ids": [
+          "post:192"
+        ]
+      },
+      {
+        "text": "몰입과 행복, 심리학적 자기계발",
+        "evidence_ids": [
+          "post:190"
+        ]
+      },
+      {
+        "text": "컴퓨터 네트워킹 이론",
+        "evidence_ids": [
+          "post:191"
+        ]
+      },
+      {
+        "text": "에릭 로메르 영화 각본과 인간관계 심리",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "청소년 문학과 독일 문학",
+        "evidence_ids": [
+          "book:78"
+        ]
+      },
+      {
+        "text": "생존기 소설과 청소년 성장 이야기",
+        "evidence_ids": [
+          "book:60",
+          "post:50"
+        ]
+      },
+      {
+        "text": "사회적 현실과 노동 문제를 다룬 소설",
+        "evidence_ids": [
+          "post:152"
+        ]
+      },
+      {
+        "text": "청소년 및 어린이 문학",
+        "evidence_ids": [
+          "book:70"
+        ]
+      },
+      {
+        "text": "한국 현대 문학과 사회 문제",
+        "evidence_ids": [
+          "post:48"
+        ]
+      },
+      {
+        "text": "판타지 문학과 해리 포터 시리즈",
+        "evidence_ids": [
+          "book:21"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "한강 작가 소설을 통해 깊은 생각과 깨달음을 얻고자 함",
+        "evidence_ids": [
+          "post:200"
+        ]
+      },
+      {
+        "text": "객체지향 개념을 이해하고 개발 역량을 높이려는 목적",
+        "evidence_ids": [
+          "post:196",
+          "post:194"
+        ]
+      },
+      {
+        "text": "애자일 방법론과 Jira를 활용한 효율적 프로젝트 관리",
+        "evidence_ids": [
+          "post:198"
+        ]
+      },
+      {
+        "text": "삶과 죽음에 대한 철학적 고민과 감동적인 소설 독서",
+        "evidence_ids": [
+          "post:165",
+          "post:135"
+        ]
+      },
+      {
+        "text": "현대 한국 문학과 젊은 작가들의 예리한 시선에 관심",
+        "evidence_ids": [
+          "post:13"
+        ]
+      },
+      {
+        "text": "과학 소설과 김초엽 작가 작품에 대한 긍정적 관심",
+        "evidence_ids": [
+          "post:192"
+        ]
+      },
+      {
+        "text": "몰입과 행복에 관한 심리학적 자기계발서 독서",
+        "evidence_ids": [
+          "post:190"
+        ]
+      },
+      {
+        "text": "컴퓨터 네트워킹 이론서의 학습과 이해",
+        "evidence_ids": [
+          "post:191"
+        ]
+      },
+      {
+        "text": "에릭 로메르 영화 각본집을 통한 인간 심리와 관계 탐구",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "청소년 문학과 독일 문학 작품에 대한 관심",
+        "evidence_ids": [
+          "book:78"
+        ]
+      },
+      {
+        "text": "생존기 소설과 청소년 성장 이야기 독서",
+        "evidence_ids": [
+          "book:60",
+          "post:50"
+        ]
+      },
+      {
+        "text": "사회 현실과 노동 문제를 다룬 소설에 대한 관심",
+        "evidence_ids": [
+          "post:152"
+        ]
+      },
+      {
+        "text": "한국 현대 문학과 사회 문제를 다룬 작품에 관심",
+        "evidence_ids": [
+          "post:48"
+        ]
+      },
+      {
+        "text": "판타지 문학과 해리 포터 시리즈 독서",
+        "evidence_ids": [
+          "book:21"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 778,
+    "prompt_tokens": 14583,
+    "total_tokens": 15361,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "한강 작가 소설과 문학적 철학적 주제\n객체지향 프로그래밍과 소프트웨어 개발\n애자일 프로젝트 관리와 Jira 활용\n삶과 죽음, 인간 존재에 대한 심오한 소설\n현대 한국 문학과 젊은 작가 작품\nSF 소설과 김초엽 작가 작품\n몰입과 행복, 심리학적 자기계발\n컴퓨터 네트워킹 이론\n에릭 로메르 영화 각본과 인간관계 심리\n청소년 문학과 독일 문학\n생존기 소설과 청소년 성장 이야기\n사회적 현실과 노동 문제를 다룬 소설\n청소년 및 어린이 문학\n한국 현대 문학과 사회 문제\n판타지 문학과 해리 포터 시리즈\n한강 작가 소설을 통해 깊은 생각과 깨달음을 얻고자 함\n객체지향 개념을 이해하고 개발 역량을 높이려는 목적\n애자일 방법론과 Jira를 활용한 효율적 프로젝트 관리\n삶과 죽음에 대한 철학적 고민과 감동적인 소설 독서\n현대 한국 문학과 젊은 작가들의 예리한 시선에 관심\n과학 소설과 김초엽 작가 작품에 대한 긍정적 관심\n몰입과 행복에 관한 심리학적 자기계발서 독서\n컴퓨터 네트워킹 이론서의 학습과 이해\n에릭 로메르 영화 각본집을 통한 인간 심리와 관계 탐구\n청소년 문학과 독일 문학 작품에 대한 관심\n생존기 소설과 청소년 성장 이야기 독서\n사회 현실과 노동 문제를 다룬 소설에 대한 관심\n한국 현대 문학과 사회 문제를 다룬 작품에 관심\n판타지 문학과 해리 포터 시리즈 독서"
+}

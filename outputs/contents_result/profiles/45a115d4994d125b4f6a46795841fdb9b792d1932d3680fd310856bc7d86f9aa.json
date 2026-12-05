@@ -1,0 +1,78 @@
+{
+  "profile_key": "45a115d4994d125b4f6a46795841fdb9b792d1932d3680fd310856bc7d86f9aa",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "절약과 경제적 습관 개선",
+        "evidence_ids": [
+          "post:253"
+        ]
+      },
+      {
+        "text": "문학과 서점, 책과 사람들의 연결 이야기",
+        "evidence_ids": [
+          "post:181"
+        ]
+      },
+      {
+        "text": "여성 과학자와 1950~60년대 미국 배경의 소설",
+        "evidence_ids": [
+          "post:179",
+          "post:180"
+        ]
+      },
+      {
+        "text": "현대 한국 소설과 일상적 인간 관계, 편의점 배경 이야기",
+        "evidence_ids": [
+          "post:178"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "절약 습관을 통한 삶의 긍정적 변화에 관심",
+        "evidence_ids": [
+          "post:253"
+        ]
+      },
+      {
+        "text": "책과 인생의 시기별 감동과 의미에 대한 성찰",
+        "evidence_ids": [
+          "post:181"
+        ]
+      },
+      {
+        "text": "역경을 딛고 일어서는 인간의 강인함과 변화에 대한 이야기 선호",
+        "evidence_ids": [
+          "post:179",
+          "post:180"
+        ]
+      },
+      {
+        "text": "재미있고 몰입감 있는 소설 독서 경험",
+        "evidence_ids": [
+          "post:178"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 5108,
+    "total_tokens": 5433,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "절약과 경제적 습관 개선\n문학과 서점, 책과 사람들의 연결 이야기\n여성 과학자와 1950~60년대 미국 배경의 소설\n현대 한국 소설과 일상적 인간 관계, 편의점 배경 이야기\n절약 습관을 통한 삶의 긍정적 변화에 관심\n책과 인생의 시기별 감동과 의미에 대한 성찰\n역경을 딛고 일어서는 인간의 강인함과 변화에 대한 이야기 선호\n재미있고 몰입감 있는 소설 독서 경험"
+}

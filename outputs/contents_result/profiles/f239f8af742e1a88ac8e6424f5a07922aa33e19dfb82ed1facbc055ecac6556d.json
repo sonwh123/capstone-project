@@ -1,0 +1,46 @@
+{
+  "profile_key": "f239f8af742e1a88ac8e6424f5a07922aa33e19dfb82ed1facbc055ecac6556d",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "한국 현대 SF 소설",
+        "evidence_ids": [
+          "post:192"
+        ]
+      },
+      {
+        "text": "프로그레시브 웹앱(PWA) 개발",
+        "evidence_ids": [
+          "post:199"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "SF 소설 독서",
+        "evidence_ids": [
+          "post:192"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1394,
+    "total_tokens": 1466,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "한국 현대 SF 소설\n프로그레시브 웹앱(PWA) 개발\nSF 소설 독서"
+}

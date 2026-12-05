@@ -1,0 +1,161 @@
+{
+  "profile_key": "0ab196d6ebe32add9c25383dd0ae0fd4429b301c952853a1c170e1b80bc402bb",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "한강 소설",
+        "evidence_ids": [
+          "post:135",
+          "post:155",
+          "post:145",
+          "post:111"
+        ]
+      },
+      {
+        "text": "심리학, 애착 유형",
+        "evidence_ids": [
+          "post:153"
+        ]
+      },
+      {
+        "text": "프란츠 카프카 단편소설",
+        "evidence_ids": [
+          "post:160",
+          "post:158",
+          "post:157"
+        ]
+      },
+      {
+        "text": "영화 원작 소설",
+        "evidence_ids": [
+          "post:152"
+        ]
+      },
+      {
+        "text": "일본 애니메이션 아트북",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "에릭 로메르 영화 각본집",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "사랑과 로맨스 소설",
+        "evidence_ids": [
+          "book:125",
+          "book:117"
+        ]
+      },
+      {
+        "text": "페미니즘, 여성 인권",
+        "evidence_ids": [
+          "book:109"
+        ]
+      },
+      {
+        "text": "일상과 인간관계 심리",
+        "evidence_ids": [
+          "post:153"
+        ]
+      },
+      {
+        "text": "IT, 스프링 프레임워크",
+        "evidence_ids": [
+          "book:58"
+        ]
+      },
+      {
+        "text": "일상 소품과 이야기",
+        "evidence_ids": [
+          "post:149"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "한강 소설을 흥미롭게 읽고 있음",
+        "evidence_ids": [
+          "post:135",
+          "post:155",
+          "post:145",
+          "post:111"
+        ]
+      },
+      {
+        "text": "프란츠 카프카의 『변신』을 재미있게 읽고 있음",
+        "evidence_ids": [
+          "post:160",
+          "post:158",
+          "post:157"
+        ]
+      },
+      {
+        "text": "영화 원작 소설을 영화 보기 전에 읽는 것을 추천",
+        "evidence_ids": [
+          "post:152",
+          "post:157"
+        ]
+      },
+      {
+        "text": "심리학과 애착 유형에 관심이 많음",
+        "evidence_ids": [
+          "post:153"
+        ]
+      },
+      {
+        "text": "에릭 로메르 각본집을 통해 인간관계와 삶의 모호함에 관심",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "일본 애니메이션 아트북에서 예술적 표현과 감정에 관심",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "사랑과 로맨스 소설을 저장함",
+        "evidence_ids": [
+          "book:125",
+          "book:117"
+        ]
+      },
+      {
+        "text": "페미니즘 고전 『자기만의 방』을 저장함",
+        "evidence_ids": [
+          "book:109"
+        ]
+      },
+      {
+        "text": "IT 기술서 『토비의 스프링 3.1』을 저장함",
+        "evidence_ids": [
+          "book:58"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 531,
+    "prompt_tokens": 9528,
+    "total_tokens": 10059,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "한강 소설\n심리학, 애착 유형\n프란츠 카프카 단편소설\n영화 원작 소설\n일본 애니메이션 아트북\n에릭 로메르 영화 각본집\n사랑과 로맨스 소설\n페미니즘, 여성 인권\n일상과 인간관계 심리\nIT, 스프링 프레임워크\n일상 소품과 이야기\n한강 소설을 흥미롭게 읽고 있음\n프란츠 카프카의 『변신』을 재미있게 읽고 있음\n영화 원작 소설을 영화 보기 전에 읽는 것을 추천\n심리학과 애착 유형에 관심이 많음\n에릭 로메르 각본집을 통해 인간관계와 삶의 모호함에 관심\n일본 애니메이션 아트북에서 예술적 표현과 감정에 관심\n사랑과 로맨스 소설을 저장함\n페미니즘 고전 『자기만의 방』을 저장함\nIT 기술서 『토비의 스프링 3.1』을 저장함"
+}

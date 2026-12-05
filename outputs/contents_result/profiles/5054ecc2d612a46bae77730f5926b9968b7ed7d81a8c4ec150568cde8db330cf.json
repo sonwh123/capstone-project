@@ -1,0 +1,191 @@
+{
+  "profile_key": "5054ecc2d612a46bae77730f5926b9968b7ed7d81a8c4ec150568cde8db330cf",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "삶과 존재에 대한 철학적 탐구",
+        "evidence_ids": [
+          "post:255",
+          "post:200",
+          "post:183",
+          "post:190",
+          "post:65",
+          "post:68"
+        ]
+      },
+      {
+        "text": "인간관계와 사랑의 심리",
+        "evidence_ids": [
+          "post:255",
+          "post:202"
+        ]
+      },
+      {
+        "text": "소설과 문학 작품 감상",
+        "evidence_ids": [
+          "post:255",
+          "post:200",
+          "post:203",
+          "post:209",
+          "post:89",
+          "post:49",
+          "post:40",
+          "post:43",
+          "post:68",
+          "post:65"
+        ]
+      },
+      {
+        "text": "SF 및 과학적 상상력",
+        "evidence_ids": [
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "자기계발과 몰입, 행복론",
+        "evidence_ids": [
+          "post:183",
+          "post:190"
+        ]
+      },
+      {
+        "text": "예술과 영화 각본",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "추리 및 미스터리",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "프로젝트 관리 및 소프트웨어 공학",
+        "evidence_ids": [
+          "post:201",
+          "post:44"
+        ]
+      },
+      {
+        "text": "시와 시집",
+        "evidence_ids": [
+          "book:76",
+          "post:79"
+        ]
+      },
+      {
+        "text": "애니메이션 아트북",
+        "evidence_ids": [
+          "post:67"
+        ]
+      },
+      {
+        "text": "청소년 문학과 블랙코미디",
+        "evidence_ids": [
+          "post:80"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "삶의 무게와 자유, 인간 실존에 대한 깊은 성찰을 위한 독서",
+        "evidence_ids": [
+          "post:255"
+        ]
+      },
+      {
+        "text": "인생을 대하는 자세와 내면 성찰을 위한 독서",
+        "evidence_ids": [
+          "post:227"
+        ]
+      },
+      {
+        "text": "힐링과 삶의 품위에 관한 에세이 독서",
+        "evidence_ids": [
+          "post:211"
+        ]
+      },
+      {
+        "text": "철학적이고 감성적인 문학 작품 감상",
+        "evidence_ids": [
+          "post:200"
+        ]
+      },
+      {
+        "text": "과학적 상상력과 SF 소설 독서",
+        "evidence_ids": [
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "몰입과 행복에 관한 심리학적 독서",
+        "evidence_ids": [
+          "post:183",
+          "post:190"
+        ]
+      },
+      {
+        "text": "예술적 감성과 영화 각본에 대한 관심",
+        "evidence_ids": [
+          "post:91"
+        ]
+      },
+      {
+        "text": "추리 소설 및 만화 독서",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "시 읽기와 문학 모임 참여",
+        "evidence_ids": [
+          "book:76",
+          "post:79"
+        ]
+      },
+      {
+        "text": "애니메이션 원화와 아트북 감상",
+        "evidence_ids": [
+          "post:67"
+        ]
+      }
+    ],
+    "negative_preferences": [
+      {
+        "text": "특정 작품 내 주인공에 대한 부정적 평가",
+        "evidence_ids": [
+          "post:147",
+          "post:146"
+        ]
+      },
+      {
+        "text": "어려움과 난해함을 느낀 책에 대한 부정적 의견",
+        "evidence_ids": [
+          "post:188",
+          "post:203"
+        ]
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 747,
+    "prompt_tokens": 17500,
+    "total_tokens": 18247,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 16256
+    }
+  },
+  "embedding_text": "삶과 존재에 대한 철학적 탐구\n인간관계와 사랑의 심리\n소설과 문학 작품 감상\nSF 및 과학적 상상력\n자기계발과 몰입, 행복론\n예술과 영화 각본\n추리 및 미스터리\n프로젝트 관리 및 소프트웨어 공학\n시와 시집\n애니메이션 아트북\n청소년 문학과 블랙코미디\n삶의 무게와 자유, 인간 실존에 대한 깊은 성찰을 위한 독서\n인생을 대하는 자세와 내면 성찰을 위한 독서\n힐링과 삶의 품위에 관한 에세이 독서\n철학적이고 감성적인 문학 작품 감상\n과학적 상상력과 SF 소설 독서\n몰입과 행복에 관한 심리학적 독서\n예술적 감성과 영화 각본에 대한 관심\n추리 소설 및 만화 독서\n시 읽기와 문학 모임 참여\n애니메이션 원화와 아트북 감상"
+}

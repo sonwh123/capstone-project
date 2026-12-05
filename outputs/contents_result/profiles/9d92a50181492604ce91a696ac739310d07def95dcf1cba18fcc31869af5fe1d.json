@@ -1,0 +1,56 @@
+{
+  "profile_key": "9d92a50181492604ce91a696ac739310d07def95dcf1cba18fcc31869af5fe1d",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "몰입과 집중",
+        "evidence_ids": [
+          "post:190",
+          "comment:114",
+          "comment:115"
+        ]
+      },
+      {
+        "text": "삶의 질과 인간관계",
+        "evidence_ids": [
+          "post:190",
+          "comment:115"
+        ]
+      },
+      {
+        "text": "목표 설정과 자기 이해",
+        "evidence_ids": [
+          "post:190",
+          "comment:115"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "몰입의 중요성과 방법에 대한 이해",
+        "evidence_ids": [
+          "comment:114"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 4112,
+    "total_tokens": 4217,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "몰입과 집중\n삶의 질과 인간관계\n목표 설정과 자기 이해\n몰입의 중요성과 방법에 대한 이해"
+}

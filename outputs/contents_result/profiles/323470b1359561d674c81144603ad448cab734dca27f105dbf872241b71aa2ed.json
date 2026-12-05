@@ -1,0 +1,46 @@
+{
+  "profile_key": "323470b1359561d674c81144603ad448cab734dca27f105dbf872241b71aa2ed",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "현대 한국 시",
+        "evidence_ids": [
+          "post:6"
+        ]
+      },
+      {
+        "text": "상실과 위로를 주제로 한 문학",
+        "evidence_ids": [
+          "post:6"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "삶의 허무와 상실에 대한 깊은 공감과 위로를 얻기 위한 독서",
+        "evidence_ids": [
+          "post:6"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 2009,
+    "total_tokens": 2097,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "현대 한국 시\n상실과 위로를 주제로 한 문학\n삶의 허무와 상실에 대한 깊은 공감과 위로를 얻기 위한 독서"
+}

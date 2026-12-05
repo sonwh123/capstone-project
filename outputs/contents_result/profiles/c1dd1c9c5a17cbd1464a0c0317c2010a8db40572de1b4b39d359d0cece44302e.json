@@ -1,0 +1,168 @@
+{
+  "profile_key": "c1dd1c9c5a17cbd1464a0c0317c2010a8db40572de1b4b39d359d0cece44302e",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "추리 소설",
+        "evidence_ids": [
+          "post:264",
+          "comment:179"
+        ]
+      },
+      {
+        "text": "철학과 인간 존재에 관한 문학",
+        "evidence_ids": [
+          "post:218",
+          "post:244",
+          "post:243",
+          "post:203",
+          "post:244"
+        ]
+      },
+      {
+        "text": "사회 문제와 정치적 주제",
+        "evidence_ids": [
+          "post:251"
+        ]
+      },
+      {
+        "text": "청소년과 사회적 약자 이야기",
+        "evidence_ids": [
+          "post:252"
+        ]
+      },
+      {
+        "text": "환경과 우주, SF 소설",
+        "evidence_ids": [
+          "post:235",
+          "comment:193",
+          "post:164",
+          "post:163",
+          "post:164",
+          "post:192"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학 및 개발",
+        "evidence_ids": [
+          "post:244",
+          "post:243",
+          "post:238",
+          "post:196",
+          "post:194",
+          "post:201",
+          "post:205"
+        ]
+      },
+      {
+        "text": "인문학과 자기계발",
+        "evidence_ids": [
+          "post:226",
+          "post:227",
+          "post:220",
+          "post:221",
+          "post:222",
+          "post:212",
+          "post:209",
+          "post:211"
+        ]
+      },
+      {
+        "text": "한국 현대 문학",
+        "evidence_ids": [
+          "post:229",
+          "post:223",
+          "post:200"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "재미있고 몰입되는 반전 추리 소설 감상",
+        "evidence_ids": [
+          "post:264",
+          "comment:179"
+        ]
+      },
+      {
+        "text": "철학적이고 사유를 자극하는 문학 작품 독서",
+        "evidence_ids": [
+          "post:218",
+          "post:244",
+          "post:243",
+          "post:203"
+        ]
+      },
+      {
+        "text": "사회적 이슈와 현실 문제에 대한 이해와 공감",
+        "evidence_ids": [
+          "post:251",
+          "post:252"
+        ]
+      },
+      {
+        "text": "SF와 환경 문제를 다룬 소설 즐겨 읽음",
+        "evidence_ids": [
+          "post:235",
+          "comment:193",
+          "post:164",
+          "post:163",
+          "post:164",
+          "post:192"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 개발 실무 능력 향상",
+        "evidence_ids": [
+          "post:244",
+          "post:243",
+          "post:238",
+          "post:196",
+          "post:194",
+          "post:201",
+          "post:205"
+        ]
+      },
+      {
+        "text": "인문학적 통찰과 자기계발에 관심",
+        "evidence_ids": [
+          "post:226",
+          "post:227",
+          "post:220",
+          "post:221",
+          "post:222",
+          "post:212",
+          "post:209",
+          "post:211"
+        ]
+      }
+    ],
+    "negative_preferences": [
+      {
+        "text": "어려운 문학 작품에 대한 이해 어려움",
+        "evidence_ids": [
+          "post:203",
+          "post:218"
+        ]
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 644,
+    "prompt_tokens": 27945,
+    "total_tokens": 28589,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 26752
+    }
+  },
+  "embedding_text": "추리 소설\n철학과 인간 존재에 관한 문학\n사회 문제와 정치적 주제\n청소년과 사회적 약자 이야기\n환경과 우주, SF 소설\n소프트웨어 공학 및 개발\n인문학과 자기계발\n한국 현대 문학\n재미있고 몰입되는 반전 추리 소설 감상\n철학적이고 사유를 자극하는 문학 작품 독서\n사회적 이슈와 현실 문제에 대한 이해와 공감\nSF와 환경 문제를 다룬 소설 즐겨 읽음\n소프트웨어 공학과 개발 실무 능력 향상\n인문학적 통찰과 자기계발에 관심"
+}

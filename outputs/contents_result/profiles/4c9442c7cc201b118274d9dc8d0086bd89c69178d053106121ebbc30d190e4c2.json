@@ -1,0 +1,156 @@
+{
+  "profile_key": "4c9442c7cc201b118274d9dc8d0086bd89c69178d053106121ebbc30d190e4c2",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "현대문학과 사회적 이슈를 다룬 소설",
+        "evidence_ids": [
+          "post:255",
+          "post:251",
+          "post:252",
+          "post:223",
+          "post:111",
+          "post:10",
+          "post:1"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 개발 방법론",
+        "evidence_ids": [
+          "post:244",
+          "post:251",
+          "post:238",
+          "comment:1",
+          "comment:165",
+          "comment:166",
+          "comment:159",
+          "comment:160",
+          "comment:161",
+          "comment:156"
+        ]
+      },
+      {
+        "text": "심리학과 인간관계",
+        "evidence_ids": [
+          "post:19",
+          "post:153",
+          "post:2",
+          "post:9",
+          "comment:82",
+          "comment:17"
+        ]
+      },
+      {
+        "text": "추리소설과 미스터리",
+        "evidence_ids": [
+          "post:161",
+          "post:42",
+          "post:15",
+          "post:47",
+          "post:171"
+        ]
+      },
+      {
+        "text": "일본문화와 이민자 경험",
+        "evidence_ids": [
+          "post:234",
+          "post:233",
+          "book:131"
+        ]
+      },
+      {
+        "text": "자바스크립트 및 프로그래밍 언어",
+        "evidence_ids": [
+          "post:7"
+        ]
+      },
+      {
+        "text": "자기계발과 몰입",
+        "evidence_ids": [
+          "post:190"
+        ]
+      },
+      {
+        "text": "청소년문학과 블랙코미디",
+        "evidence_ids": [
+          "post:80"
+        ]
+      },
+      {
+        "text": "환경과 지속가능성",
+        "evidence_ids": [
+          "post:233"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "도메인 주도 개발에 대한 실무적 이해와 적용",
+        "evidence_ids": [
+          "comment:1",
+          "comment:165",
+          "comment:166",
+          "comment:159",
+          "comment:160",
+          "comment:161",
+          "comment:156"
+        ]
+      },
+      {
+        "text": "심리학을 통한 자기 이해와 인간관계 개선",
+        "evidence_ids": [
+          "post:19",
+          "post:153",
+          "post:2",
+          "post:9",
+          "comment:82",
+          "comment:17"
+        ]
+      },
+      {
+        "text": "현대문학에서 사회적 문제와 인간 내면 탐구",
+        "evidence_ids": [
+          "post:255",
+          "post:251",
+          "post:252",
+          "post:223",
+          "post:111",
+          "post:10",
+          "post:1"
+        ]
+      },
+      {
+        "text": "추리소설의 긴장감과 인간 심리 묘사",
+        "evidence_ids": [
+          "post:161",
+          "post:47"
+        ]
+      },
+      {
+        "text": "프로그래밍 언어의 깊은 이해와 실용적 활용",
+        "evidence_ids": [
+          "post:7"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 508,
+    "prompt_tokens": 27025,
+    "total_tokens": 27533,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "현대문학과 사회적 이슈를 다룬 소설\n소프트웨어 공학과 개발 방법론\n심리학과 인간관계\n추리소설과 미스터리\n일본문화와 이민자 경험\n자바스크립트 및 프로그래밍 언어\n자기계발과 몰입\n청소년문학과 블랙코미디\n환경과 지속가능성\n도메인 주도 개발에 대한 실무적 이해와 적용\n심리학을 통한 자기 이해와 인간관계 개선\n현대문학에서 사회적 문제와 인간 내면 탐구\n추리소설의 긴장감과 인간 심리 묘사\n프로그래밍 언어의 깊은 이해와 실용적 활용"
+}

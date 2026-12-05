@@ -1,0 +1,76 @@
+{
+  "profile_key": "8fc7cc7b9376d36fd825e7bcd2afdb6c0b2545b090b7046b122e46b50cf052e1",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "사진집 및 연감 사진",
+        "evidence_ids": [
+          "post:51"
+        ]
+      },
+      {
+        "text": "어린이 그림책 및 장난스러운 이야기",
+        "evidence_ids": [
+          "post:64"
+        ]
+      },
+      {
+        "text": "고전 문학과 사회 풍자",
+        "evidence_ids": [
+          "post:65"
+        ]
+      },
+      {
+        "text": "애니메이션 아트북과 일본 회화",
+        "evidence_ids": [
+          "post:67"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "사진의 미적 가치 감상",
+        "evidence_ids": [
+          "post:51"
+        ]
+      },
+      {
+        "text": "어린이용 재미있는 이야기와 앱 활용",
+        "evidence_ids": [
+          "post:64"
+        ]
+      },
+      {
+        "text": "사회적 메시지가 담긴 문학 작품 독서",
+        "evidence_ids": [
+          "post:65"
+        ]
+      },
+      {
+        "text": "애니메이션 원화와 예술적 표현에 대한 관심",
+        "evidence_ids": [
+          "post:67"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 1688,
+    "total_tokens": 1876,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "사진집 및 연감 사진\n어린이 그림책 및 장난스러운 이야기\n고전 문학과 사회 풍자\n애니메이션 아트북과 일본 회화\n사진의 미적 가치 감상\n어린이용 재미있는 이야기와 앱 활용\n사회적 메시지가 담긴 문학 작품 독서\n애니메이션 원화와 예술적 표현에 대한 관심"
+}

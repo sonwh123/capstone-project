@@ -1,0 +1,47 @@
+{
+  "profile_key": "1acc97425a8ea59eda9c6b7e7d3100d3726c334926b83bf2e096b30d4930cdd3",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "추리만화",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "탐정 이야기",
+        "evidence_ids": [
+          "post:42"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "명탐정 코난 시리즈에 대한 관심",
+        "evidence_ids": [
+          "post:42",
+          "comment:26"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 768,
+    "total_tokens": 841,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "추리만화\n탐정 이야기\n명탐정 코난 시리즈에 대한 관심"
+}

@@ -1,0 +1,46 @@
+{
+  "profile_key": "6204ef5920b12ed7a22cfa9fe7e1607bc4b012b4604012224978b26cfe51b095",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "이민자와 이문화 체험",
+        "evidence_ids": [
+          "post:233"
+        ]
+      },
+      {
+        "text": "재일 조선족 사회와 역사",
+        "evidence_ids": [
+          "post:233"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "이민자의 삶과 문화적 정체성에 대한 이해",
+        "evidence_ids": [
+          "post:233"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 773,
+    "total_tokens": 852,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "이민자와 이문화 체험\n재일 조선족 사회와 역사\n이민자의 삶과 문화적 정체성에 대한 이해"
+}

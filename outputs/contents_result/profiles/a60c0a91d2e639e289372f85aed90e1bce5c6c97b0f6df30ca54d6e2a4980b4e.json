@@ -1,0 +1,167 @@
+{
+  "profile_key": "a60c0a91d2e639e289372f85aed90e1bce5c6c97b0f6df30ca54d6e2a4980b4e",
+  "profile": {
+    "interests": [
+      {
+        "text": "청소년 성장과 아픔을 다룬 소설",
+        "evidence_ids": [
+          "post:252",
+          "post:39",
+          "post:10",
+          "post:23",
+          "post:185"
+        ]
+      },
+      {
+        "text": "로맨스 소설과 우주 배경 이야기",
+        "evidence_ids": [
+          "post:235",
+          "comment:192",
+          "comment:191",
+          "post:167"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 IT 기술",
+        "evidence_ids": [
+          "post:238",
+          "post:198",
+          "post:201",
+          "post:205",
+          "post:194",
+          "post:199",
+          "post:191"
+        ]
+      },
+      {
+        "text": "인문학과 철학적 사유",
+        "evidence_ids": [
+          "post:226",
+          "post:227",
+          "post:218",
+          "post:202"
+        ]
+      },
+      {
+        "text": "현대 한국 문학과 사회 문제",
+        "evidence_ids": [
+          "post:229",
+          "post:223",
+          "post:200"
+        ]
+      },
+      {
+        "text": "SF 소설과 김초엽 작가 작품",
+        "evidence_ids": [
+          "post:192",
+          "post:164",
+          "post:89",
+          "post:163"
+        ]
+      },
+      {
+        "text": "추리 소설과 히가시노 게이고 작품",
+        "evidence_ids": [
+          "post:163",
+          "post:161"
+        ]
+      },
+      {
+        "text": "자기계발과 삶의 태도",
+        "evidence_ids": [
+          "post:220",
+          "post:222",
+          "post:211"
+        ]
+      },
+      {
+        "text": "일본 문학과 고전 소설",
+        "evidence_ids": [
+          "post:224",
+          "post:227",
+          "post:166"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "감정 이입과 공감이 가능한 성장 소설 독서",
+        "evidence_ids": [
+          "post:252"
+        ]
+      },
+      {
+        "text": "달콤하고 생각할 거리를 주는 로맨스 소설 독서",
+        "evidence_ids": [
+          "post:235",
+          "comment:192"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 IT 실무 역량 향상",
+        "evidence_ids": [
+          "post:238",
+          "post:198",
+          "post:201",
+          "post:205",
+          "post:194",
+          "post:199",
+          "post:191"
+        ]
+      },
+      {
+        "text": "인문학적 통찰과 삶의 자세에 관한 독서",
+        "evidence_ids": [
+          "post:226",
+          "post:227",
+          "post:218",
+          "post:202"
+        ]
+      },
+      {
+        "text": "사회 현실과 인간 내면을 탐구하는 문학 독서",
+        "evidence_ids": [
+          "post:229",
+          "post:223",
+          "post:200"
+        ]
+      },
+      {
+        "text": "과학적 상상력과 인간성 탐구를 담은 SF 독서",
+        "evidence_ids": [
+          "post:192",
+          "post:164",
+          "post:89",
+          "post:163"
+        ]
+      },
+      {
+        "text": "추리 소설을 통한 지적 즐거움과 몰입",
+        "evidence_ids": [
+          "post:163",
+          "post:161"
+        ]
+      },
+      {
+        "text": "삶의 의미와 자기계발에 관한 독서",
+        "evidence_ids": [
+          "post:220",
+          "post:222",
+          "post:211"
+        ]
+      },
+      {
+        "text": "일본 문학과 고전 작품에 대한 관심",
+        "evidence_ids": [
+          "post:224",
+          "post:227",
+          "post:166"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "model": "gpt-4.1-mini-2025-04-14",
+  "manually_corrected": true,
+  "embedding_text": "청소년 성장과 아픔을 다룬 소설\n로맨스 소설과 우주 배경 이야기\n소프트웨어 공학과 IT 기술\n인문학과 철학적 사유\n현대 한국 문학과 사회 문제\nSF 소설과 김초엽 작가 작품\n추리 소설과 히가시노 게이고 작품\n자기계발과 삶의 태도\n일본 문학과 고전 소설\n감정 이입과 공감이 가능한 성장 소설 독서\n달콤하고 생각할 거리를 주는 로맨스 소설 독서\n소프트웨어 공학과 IT 실무 역량 향상\n인문학적 통찰과 삶의 자세에 관한 독서\n사회 현실과 인간 내면을 탐구하는 문학 독서\n과학적 상상력과 인간성 탐구를 담은 SF 독서\n추리 소설을 통한 지적 즐거움과 몰입\n삶의 의미와 자기계발에 관한 독서\n일본 문학과 고전 작품에 대한 관심"
+}

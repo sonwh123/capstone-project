@@ -1,0 +1,64 @@
+{
+  "profile_key": "91d59fff6f1fc65ee014577a1251ff9bb88aebe61c2ce9a930445bcd3b2b2010",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "청소년 성장과 생존 이야기",
+        "evidence_ids": [
+          "post:23"
+        ]
+      },
+      {
+        "text": "음악과 문학의 융합",
+        "evidence_ids": [
+          "post:23"
+        ]
+      },
+      {
+        "text": "진화 생물학과 자연선택 이론",
+        "evidence_ids": [
+          "post:4"
+        ]
+      },
+      {
+        "text": "과학과 인문학의 통합적 사유",
+        "evidence_ids": [
+          "post:4"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "사회적 현실과 청춘의 고통을 다룬 작품에 대한 관심",
+        "evidence_ids": [
+          "post:23"
+        ]
+      },
+      {
+        "text": "과학적 관점에서 인간과 자연을 이해하려는 독서 목적",
+        "evidence_ids": [
+          "post:4"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 158,
+    "prompt_tokens": 2095,
+    "total_tokens": 2253,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "청소년 성장과 생존 이야기\n음악과 문학의 융합\n진화 생물학과 자연선택 이론\n과학과 인문학의 통합적 사유\n사회적 현실과 청춘의 고통을 다룬 작품에 대한 관심\n과학적 관점에서 인간과 자연을 이해하려는 독서 목적"
+}

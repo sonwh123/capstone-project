@@ -1,0 +1,65 @@
+{
+  "profile_key": "fd07cadbc7d385f4e2b196a0c881cba573730da86d8640a448ab5117ebf11a9c",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "청소년 문제와 사회 현실을 다룬 문학",
+        "evidence_ids": [
+          "post:185"
+        ]
+      },
+      {
+        "text": "객체지향 프로그래밍과 소프트웨어 설계",
+        "evidence_ids": [
+          "post:194"
+        ]
+      },
+      {
+        "text": "컴퓨터 네트워킹 이론",
+        "evidence_ids": [
+          "post:191"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "객체지향 설계에 대해 고민하는 사람들에게 추천하는 책",
+        "evidence_ids": [
+          "post:194"
+        ]
+      },
+      {
+        "text": "두껍지만 유익한 컴퓨터 네트워킹 책",
+        "evidence_ids": [
+          "post:191"
+        ]
+      }
+    ],
+    "negative_preferences": [
+      {
+        "text": "책을 반쯤 읽고 중단함 (두껍고 유익한 책에 대한 부담감 가능성)",
+        "evidence_ids": [
+          "comment:128"
+        ]
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 1632,
+    "total_tokens": 1808,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "청소년 문제와 사회 현실을 다룬 문학\n객체지향 프로그래밍과 소프트웨어 설계\n컴퓨터 네트워킹 이론\n객체지향 설계에 대해 고민하는 사람들에게 추천하는 책\n두껍지만 유익한 컴퓨터 네트워킹 책"
+}

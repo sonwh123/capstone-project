@@ -1,0 +1,239 @@
+{
+  "profile_key": "4861ea592a1fdc7207f33a4d44a50ca7f861ffdff51d08d5bf31e544159a4429",
+  "profile": {
+    "interests": [
+      {
+        "text": "힐링 판타지 소설",
+        "evidence_ids": [
+          "book:193"
+        ]
+      },
+      {
+        "text": "사회 문제와 정치적 주제",
+        "evidence_ids": [
+          "post:251"
+        ]
+      },
+      {
+        "text": "청소년과 사회적 아픔을 다룬 소설",
+        "evidence_ids": [
+          "post:252"
+        ]
+      },
+      {
+        "text": "환경과 우주를 배경으로 한 SF 소설",
+        "evidence_ids": [
+          "post:238",
+          "post:235",
+          "comment:193"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 개발",
+        "evidence_ids": [
+          "post:244",
+          "post:243",
+          "post:238",
+          "post:201",
+          "post:196",
+          "post:194"
+        ]
+      },
+      {
+        "text": "인문학과 철학",
+        "evidence_ids": [
+          "post:226",
+          "post:227",
+          "post:218",
+          "post:220",
+          "post:222",
+          "post:212",
+          "post:202",
+          "post:188"
+        ]
+      },
+      {
+        "text": "한국 현대문학과 노벨문학상 수상작",
+        "evidence_ids": [
+          "post:229",
+          "post:223",
+          "post:211",
+          "post:200",
+          "post:145"
+        ]
+      },
+      {
+        "text": "SF 소설과 김초엽 작품",
+        "evidence_ids": [
+          "post:233",
+          "post:164",
+          "post:192"
+        ]
+      },
+      {
+        "text": "자기계발과 삶의 태도",
+        "evidence_ids": [
+          "post:227",
+          "post:211",
+          "post:222",
+          "post:218"
+        ]
+      },
+      {
+        "text": "추리소설과 히가시노 게이고 작품",
+        "evidence_ids": [
+          "post:163"
+        ]
+      },
+      {
+        "text": "웹 개발과 프로그레시브 웹앱",
+        "evidence_ids": [
+          "post:199"
+        ]
+      },
+      {
+        "text": "객체지향 프로그래밍과 설계",
+        "evidence_ids": [
+          "post:196",
+          "post:194"
+        ]
+      },
+      {
+        "text": "실존주의 문학과 고전",
+        "evidence_ids": [
+          "post:224",
+          "post:203"
+        ]
+      },
+      {
+        "text": "사랑과 인간관계",
+        "evidence_ids": [
+          "post:202"
+        ]
+      },
+      {
+        "text": "자바스크립트 실무와 면접 대비",
+        "evidence_ids": [
+          "post:205"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "가볍고 힐링되는 판타지 소설을 즐김",
+        "evidence_ids": [
+          "book:193"
+        ]
+      },
+      {
+        "text": "사회적 이슈와 현실 문제에 관심이 많음",
+        "evidence_ids": [
+          "post:251",
+          "post:252"
+        ]
+      },
+      {
+        "text": "감성적이고 서사 중심의 소설을 선호",
+        "evidence_ids": [
+          "post:252",
+          "post:238",
+          "post:235",
+          "comment:193"
+        ]
+      },
+      {
+        "text": "소프트웨어 공학과 개발 관련 지식을 쌓고자 함",
+        "evidence_ids": [
+          "post:244",
+          "post:243",
+          "post:238",
+          "post:201",
+          "post:196",
+          "post:194"
+        ]
+      },
+      {
+        "text": "인문학과 철학적 사유에 관심",
+        "evidence_ids": [
+          "post:226",
+          "post:227",
+          "post:218",
+          "post:220",
+          "post:222",
+          "post:212",
+          "post:202",
+          "post:188"
+        ]
+      },
+      {
+        "text": "한국 현대문학과 노벨문학상 수상작을 탐독",
+        "evidence_ids": [
+          "post:229",
+          "post:223",
+          "post:211",
+          "post:200",
+          "post:145"
+        ]
+      },
+      {
+        "text": "SF 장르와 김초엽 작가 작품을 좋아함",
+        "evidence_ids": [
+          "post:233",
+          "post:164",
+          "post:192"
+        ]
+      },
+      {
+        "text": "자기계발과 삶의 태도에 대한 책을 선호",
+        "evidence_ids": [
+          "post:227",
+          "post:211",
+          "post:222",
+          "post:218"
+        ]
+      },
+      {
+        "text": "추리소설과 히가시노 게이고 작품에 관심",
+        "evidence_ids": [
+          "post:163"
+        ]
+      },
+      {
+        "text": "웹 개발과 프로그레시브 웹앱 학습 의지",
+        "evidence_ids": [
+          "post:199"
+        ]
+      },
+      {
+        "text": "객체지향 프로그래밍과 설계에 대한 이해 추구",
+        "evidence_ids": [
+          "post:196",
+          "post:194"
+        ]
+      },
+      {
+        "text": "실존주의 문학과 고전 문학에 관심",
+        "evidence_ids": [
+          "post:224",
+          "post:203"
+        ]
+      },
+      {
+        "text": "사랑과 인간관계에 대한 심층적 이해 희망",
+        "evidence_ids": [
+          "post:202"
+        ]
+      },
+      {
+        "text": "자바스크립트 실무 능력 향상과 면접 준비",
+        "evidence_ids": [
+          "post:205"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "model": "gpt-4.1-mini-2025-04-14",
+  "manually_corrected": true,
+  "embedding_text": "힐링 판타지 소설\n사회 문제와 정치적 주제\n청소년과 사회적 아픔을 다룬 소설\n환경과 우주를 배경으로 한 SF 소설\n소프트웨어 공학과 개발\n인문학과 철학\n한국 현대문학과 노벨문학상 수상작\nSF 소설과 김초엽 작품\n자기계발과 삶의 태도\n추리소설과 히가시노 게이고 작품\n웹 개발과 프로그레시브 웹앱\n객체지향 프로그래밍과 설계\n실존주의 문학과 고전\n사랑과 인간관계\n자바스크립트 실무와 면접 대비\n가볍고 힐링되는 판타지 소설을 즐김\n사회적 이슈와 현실 문제에 관심이 많음\n감성적이고 서사 중심의 소설을 선호\n소프트웨어 공학과 개발 관련 지식을 쌓고자 함\n인문학과 철학적 사유에 관심\n한국 현대문학과 노벨문학상 수상작을 탐독\nSF 장르와 김초엽 작가 작품을 좋아함\n자기계발과 삶의 태도에 대한 책을 선호\n추리소설과 히가시노 게이고 작품에 관심\n웹 개발과 프로그레시브 웹앱 학습 의지\n객체지향 프로그래밍과 설계에 대한 이해 추구\n실존주의 문학과 고전 문학에 관심\n사랑과 인간관계에 대한 심층적 이해 희망\n자바스크립트 실무 능력 향상과 면접 준비"
+}

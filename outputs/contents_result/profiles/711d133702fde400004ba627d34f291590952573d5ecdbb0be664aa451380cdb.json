@@ -1,0 +1,226 @@
+{
+  "profile_key": "711d133702fde400004ba627d34f291590952573d5ecdbb0be664aa451380cdb",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "노벨라이즈 소설",
+        "evidence_ids": [
+          "post:93"
+        ]
+      },
+      {
+        "text": "SF 소설",
+        "evidence_ids": [
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "사진집·아트북",
+        "evidence_ids": [
+          "post:51",
+          "post:67"
+        ]
+      },
+      {
+        "text": "청소년문학",
+        "evidence_ids": [
+          "post:85",
+          "post:80",
+          "book:78"
+        ]
+      },
+      {
+        "text": "철학·종교 소설",
+        "evidence_ids": [
+          "post:81",
+          "post:68"
+        ]
+      },
+      {
+        "text": "시집",
+        "evidence_ids": [
+          "book:76",
+          "post:79"
+        ]
+      },
+      {
+        "text": "문학 고전",
+        "evidence_ids": [
+          "post:65",
+          "post:40",
+          "post:36"
+        ]
+      },
+      {
+        "text": "에세이·자기계발",
+        "evidence_ids": [
+          "post:29"
+        ]
+      },
+      {
+        "text": "현대문학·사회비판",
+        "evidence_ids": [
+          "post:27"
+        ]
+      },
+      {
+        "text": "과학 교양서",
+        "evidence_ids": [
+          "post:38"
+        ]
+      },
+      {
+        "text": "추리 만화",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "생존기·모험소설",
+        "evidence_ids": [
+          "post:50"
+        ]
+      },
+      {
+        "text": "청소년 성장소설",
+        "evidence_ids": [
+          "post:24"
+        ]
+      },
+      {
+        "text": "사회 문제 소설",
+        "evidence_ids": [
+          "book:12",
+          "post:48"
+        ]
+      },
+      {
+        "text": "IT·컴퓨터",
+        "evidence_ids": [
+          "post:47"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "노벨라이즈 소설을 글과 삽화로 즐기고 싶음",
+        "evidence_ids": [
+          "post:93"
+        ]
+      },
+      {
+        "text": "과학적 배경이 있는 SF 소설을 쉽고 재미있게 읽고 싶음",
+        "evidence_ids": [
+          "post:89",
+          "post:49"
+        ]
+      },
+      {
+        "text": "아트북과 사진집을 감상하며 예술적 감동을 느끼고 싶음",
+        "evidence_ids": [
+          "post:51",
+          "post:67"
+        ]
+      },
+      {
+        "text": "청소년문학에서 기발한 상상력과 유머를 즐김",
+        "evidence_ids": [
+          "post:85",
+          "post:80",
+          "book:78"
+        ]
+      },
+      {
+        "text": "철학적·종교적 성찰을 담은 문학 작품에 관심",
+        "evidence_ids": [
+          "post:81",
+          "post:68"
+        ]
+      },
+      {
+        "text": "현대 시집을 통해 삶과 희망에 대해 생각하고 싶음",
+        "evidence_ids": [
+          "book:76",
+          "post:79"
+        ]
+      },
+      {
+        "text": "고전 문학 작품을 깊이 있게 읽고 감상함",
+        "evidence_ids": [
+          "post:65",
+          "post:40",
+          "post:36"
+        ]
+      },
+      {
+        "text": "에세이로 일상 속 행복과 위로를 얻고 싶음",
+        "evidence_ids": [
+          "post:29"
+        ]
+      },
+      {
+        "text": "사회 모순과 인간 내면을 탐구하는 문학 작품 선호",
+        "evidence_ids": [
+          "post:27"
+        ]
+      },
+      {
+        "text": "과학 교양서로 우주와 자연에 대한 이해를 넓히고 싶음",
+        "evidence_ids": [
+          "post:38"
+        ]
+      },
+      {
+        "text": "추리 만화로 흥미진진한 사건 해결을 즐김",
+        "evidence_ids": [
+          "post:42"
+        ]
+      },
+      {
+        "text": "생존기와 모험 소설에서 긴장감과 성장 이야기 선호",
+        "evidence_ids": [
+          "post:50"
+        ]
+      },
+      {
+        "text": "청소년 성장소설에서 따뜻한 위로와 힐링을 찾음",
+        "evidence_ids": [
+          "post:24"
+        ]
+      },
+      {
+        "text": "사회 문제를 다룬 소설과 음악 연계 작품에 관심",
+        "evidence_ids": [
+          "book:12",
+          "post:48"
+        ]
+      },
+      {
+        "text": "IT 및 컴퓨터 관련 실용서에 관심",
+        "evidence_ids": [
+          "post:47"
+        ]
+      }
+    ],
+    "negative_preferences": []
+  },
+  "usage": {
+    "completion_tokens": 775,
+    "prompt_tokens": 13905,
+    "total_tokens": 14680,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "노벨라이즈 소설\nSF 소설\n사진집·아트북\n청소년문학\n철학·종교 소설\n시집\n문학 고전\n에세이·자기계발\n현대문학·사회비판\n과학 교양서\n추리 만화\n생존기·모험소설\n청소년 성장소설\n사회 문제 소설\nIT·컴퓨터\n노벨라이즈 소설을 글과 삽화로 즐기고 싶음\n과학적 배경이 있는 SF 소설을 쉽고 재미있게 읽고 싶음\n아트북과 사진집을 감상하며 예술적 감동을 느끼고 싶음\n청소년문학에서 기발한 상상력과 유머를 즐김\n철학적·종교적 성찰을 담은 문학 작품에 관심\n현대 시집을 통해 삶과 희망에 대해 생각하고 싶음\n고전 문학 작품을 깊이 있게 읽고 감상함\n에세이로 일상 속 행복과 위로를 얻고 싶음\n사회 모순과 인간 내면을 탐구하는 문학 작품 선호\n과학 교양서로 우주와 자연에 대한 이해를 넓히고 싶음\n추리 만화로 흥미진진한 사건 해결을 즐김\n생존기와 모험 소설에서 긴장감과 성장 이야기 선호\n청소년 성장소설에서 따뜻한 위로와 힐링을 찾음\n사회 문제를 다룬 소설과 음악 연계 작품에 관심\nIT 및 컴퓨터 관련 실용서에 관심"
+}

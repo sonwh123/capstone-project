@@ -1,0 +1,165 @@
+{
+  "profile_key": "fe56edea15ed8d56cc1d432960a714977571b14606bf4fd1fd34cc831f8edb47",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "profile": {
+    "interests": [
+      {
+        "text": "추리 소설",
+        "evidence_ids": [
+          "post:299",
+          "post:264",
+          "book:24"
+        ]
+      },
+      {
+        "text": "로맨스 소설",
+        "evidence_ids": [
+          "comment:239",
+          "post:235"
+        ]
+      },
+      {
+        "text": "과학 교양서",
+        "evidence_ids": [
+          "book:40",
+          "book:208",
+          "book:204",
+          "book:200",
+          "book:199"
+        ]
+      },
+      {
+        "text": "코딩 테스트 및 프로그래밍 학습",
+        "evidence_ids": [
+          "book:221",
+          "book:223",
+          "book:222",
+          "book:220",
+          "book:219",
+          "book:218",
+          "book:217",
+          "book:196",
+          "book:216",
+          "book:215",
+          "book:214",
+          "book:213"
+        ]
+      },
+      {
+        "text": "사회 문제 및 인문학",
+        "evidence_ids": [
+          "post:251"
+        ]
+      },
+      {
+        "text": "자기계발 및 집중력 향상",
+        "evidence_ids": [
+          "post:220"
+        ]
+      },
+      {
+        "text": "청소년 성장 및 심리",
+        "evidence_ids": [
+          "post:252"
+        ]
+      },
+      {
+        "text": "경제 및 투자",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "preferences": [
+      {
+        "text": "추리 소설의 반전과 치밀한 구성에 대한 긍정적 평가",
+        "evidence_ids": [
+          "post:264"
+        ]
+      },
+      {
+        "text": "로맨스 소설의 달콤한 내용과 생각할 거리 제공",
+        "evidence_ids": [
+          "comment:239",
+          "post:235"
+        ]
+      },
+      {
+        "text": "과학 교양서의 명확한 설명과 흥미로운 내용 선호",
+        "evidence_ids": [
+          "book:40",
+          "book:208",
+          "book:204",
+          "book:200",
+          "book:199"
+        ]
+      },
+      {
+        "text": "코딩 테스트 준비를 위한 체계적 학습 자료 선호",
+        "evidence_ids": [
+          "book:221",
+          "book:223",
+          "book:222",
+          "book:220",
+          "book:219",
+          "book:218",
+          "book:217",
+          "book:196",
+          "book:216",
+          "book:215",
+          "book:214",
+          "book:213"
+        ]
+      },
+      {
+        "text": "사회 문제에 대한 관심과 인문학적 성찰",
+        "evidence_ids": [
+          "post:251"
+        ]
+      },
+      {
+        "text": "집중력 문제와 자기계발에 관한 책에 대한 긍정적 반응",
+        "evidence_ids": [
+          "post:220"
+        ]
+      },
+      {
+        "text": "청소년 성장과 심리에 관한 이야기 선호",
+        "evidence_ids": [
+          "post:252"
+        ]
+      },
+      {
+        "text": "안정적이고 검증된 투자 방법에 대한 관심",
+        "evidence_ids": [
+          "post:269"
+        ]
+      }
+    ],
+    "negative_preferences": [
+      {
+        "text": "자기연민에 가득 찬 감정 몰입에 대한 피로감, 특정 소설의 공백과 몰입 부재",
+        "evidence_ids": [
+          "post:299"
+        ]
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 552,
+    "prompt_tokens": 21117,
+    "total_tokens": 21669,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "embedding_text": "추리 소설\n로맨스 소설\n과학 교양서\n코딩 테스트 및 프로그래밍 학습\n사회 문제 및 인문학\n자기계발 및 집중력 향상\n청소년 성장 및 심리\n경제 및 투자\n추리 소설의 반전과 치밀한 구성에 대한 긍정적 평가\n로맨스 소설의 달콤한 내용과 생각할 거리 제공\n과학 교양서의 명확한 설명과 흥미로운 내용 선호\n코딩 테스트 준비를 위한 체계적 학습 자료 선호\n사회 문제에 대한 관심과 인문학적 성찰\n집중력 문제와 자기계발에 관한 책에 대한 긍정적 반응\n청소년 성장과 심리에 관한 이야기 선호\n안정적이고 검증된 투자 방법에 대한 관심"
+}
