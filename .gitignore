@@ -13,3 +13,7 @@ outputs/our_*/
 our_data*_config.json
 ucode_*_config.json
 outputs/
+
+.env
+.env.*
+!.env.example
