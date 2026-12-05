@@ -6,13 +6,30 @@
 
 ## 1. 준비
 
-**git에 없는 것 (따로 받아야 함)**
+**저장소에 들어 있는 것 (다시 만들지 않아도 바로 쓸 수 있음)**
 
-| 항목 | 설명 |
+| 항목 | 내용 |
 |---|---|
-| `data/ours/` | 우리 서비스 DB export, 임베딩, 코드 파일. 팀 공유 경로에서 받아 넣으세요. |
-| `our_data*_config.json`, `ucode_*_config.json` | 우리 데이터용 config. git에는 `dataset_config.json`, `dataset_ablation_config.json`(논문 데이터용)만 있습니다. |
-| `outputs/` | 스크립트가 만드는 폴더입니다. |
+| `data/ours/raw/` | 우리 서비스 DB export 원본 10개 |
+| `data/ours/processed/` | `prepare_our_data.py`로 변환한 CSV 14개(모든 config가 공통으로 사용) + 책 코드 파일 4개 |
+| `data/ours/embeddings/books_bge-m3.npz` | 책 제목+설명을 bge-m3로 임베딩한 것. 코드 4개가 모두 이 임베딩에서 나왔고, 코드를 다시 만들 때만 필요합니다. |
+| 코드 config 4개 | 아래 표 참고 |
+| 코드 GA 결과 4개 | `outputs/<config의 result_dir>/` (가중치 `genetic_directed.json`, GA 기록, 통계 pickle) |
+| 논문 데이터와 config | `data/paper/`, `dataset_config.json`, `dataset_ablation_config.json` |
+
+**코드 조합 4개** (모두 저자·출판사 relation + 코드 relation, 정답 `user_book`, 순차 val, α=0.8, 코드 가중치는 GA가 학습)
+
+| config | 코드 파일 | 방식 / 코드북 크기 K / 길이 | 유전자 수 |
+|---|---|---|---|
+| `our_data_union_code_rqvae16_seq_config.json` | `book_code_bge-m3_rqvae_k16_l1.csv` | RQ-VAE / 16 / 1 | 29 |
+| `our_data_union_code_kmeans8_seq_config.json` | `book_code_bge-m3_kmeans_k8_l1.csv` | residual K-means / 8 / 1 | 29 |
+| `our_data_union_code_rqvae16_l2_seq_config.json` | `book_code_bge-m3_rqvae_k16_l2.csv` | RQ-VAE / 16 / 2 | 30 |
+| `our_data_union_code_kmeans8_l2_seq_config.json` | `book_code_bge-m3_kmeans_k8_l2.csv` | residual K-means / 8 / 2 | 30 |
+
+- 길이 2는 레벨마다 가중치(`..._L2_1`, `..._L2_2`)를 따로 둡니다.
+- RQ-VAE는 길이를 바꾸면 처음부터 다시 학습되므로 `rqvae_k16_l2`의 첫 레벨 코드는 `rqvae_k16_l1`과 다릅니다. K-means는 첫 레벨이 같습니다.
+- 위 외의 코드 조합(K=4/16/32 등), `ucode_*` 24개 조합, 코드 없는 기준선 config는 포함되지 않습니다. 필요하면 §4, §5를 보고 같은 방식으로 만들면 됩니다.
+- `data/ours/raw_text/`(책 본문), 보강 설명 임베딩, `split` 폴더는 포함되지 않습니다. split은 1단계를 돌리면 만들어집니다.
 
 **환경**
 
@@ -69,12 +86,15 @@ python 4_uniform_and_directed_graph_evaluation.py dataset_config.json 0.3
 **우리 데이터**
 
 ```bash
-python prepare_our_data.py          # data/ours/raw → data/ours/processed
-python 1_data_split.py our_data_union_seq_config.json
-python 2_graph_based_model_tune.py our_data_union_seq_config.json
-python 3_directed_graph_weight_optimization.py our_data_union_seq_config.json 0.8
-python 4_uniform_and_directed_graph_evaluation.py our_data_union_seq_config.json 0.8
+# processed가 이미 들어 있으므로 prepare_our_data.py는 raw를 바꿨을 때만 다시 실행하면 됩니다.
+# python prepare_our_data.py        # data/ours/raw → data/ours/processed
+python 1_data_split.py our_data_union_code_rqvae16_seq_config.json
+python 2_graph_based_model_tune.py our_data_union_code_rqvae16_seq_config.json
+python 3_directed_graph_weight_optimization.py our_data_union_code_rqvae16_seq_config.json 0.8
+python 4_uniform_and_directed_graph_evaluation.py our_data_union_code_rqvae16_seq_config.json 0.8
 ```
+
+다른 조합은 config 이름만 바꿔서 같은 순서로 실행합니다. 결과는 config의 `result_dir`에 저장됩니다(같은 이름의 결과가 이미 들어 있으면 덮어씁니다).
 
 `prepare_our_data.py` 옵션: `[raw_dir] [out_dir] --channels saved_books,rooms,feeds,likes,saved_feeds --drop-status inactive`. `--channels`로 정답에 쓸 채널을 고르며, 정답 파일 `user_book.csv`는 채널 전체에서 유저·책별 가장 이른 접촉으로 만들어집니다.
 
@@ -103,7 +123,7 @@ python make_book_codes.py --method rqvae  --k 16 --levels 1   # DNN residual qua
 **코드 후보 비교 (val만)**
 
 ```bash
-python 5_code_val_compare.py our_data_union_seq_config.json
+python 5_code_val_compare.py our_data_union_code_rqvae16_seq_config.json   # 기준 config에서 코드 relation만 바꿔 가며 비교
 ```
 
 코드 후보마다 "코드 없음 / 저자·출판사 / 코드만 / 저자·출판사+코드" 그래프를 만들어, 유저가 도달 가능한 val 정답 수와 MRR@10(uniform 가중치)을 출력합니다. 코드 relation은 메모리에서만 추가하고 split은 별도 폴더에 만들어서 원래 config의 결과를 건드리지 않습니다.
