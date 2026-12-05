@@ -253,10 +253,12 @@ def validation_mrr(config, folds, parameter_dict, damping_factor):
 def _gene_keys(config):
     # one gene per distinct weight key (first-appearance order): relations sharing a key share a gene,
     # so weight_key_back == weight_key ties both directions (undirected) and distinct keys stay 2 per relation
+    # config['fixed_weights'] ({weight_key: value}) takes a key out of the search: not a gene, always that value
+    fixed = config.get('fixed_weights', {})
     keys = []
     for rel in config['relations']:
         for k in (rel['weight_key'], rel['weight_key_back']):
-            if k not in keys:
+            if k not in keys and k not in fixed:
                 keys.append(k)
     return keys
 
@@ -270,7 +272,7 @@ def vector_from_parameter_dict(config, parameter_dict):
 
 
 def parameter_dict_from_vector(config, vector):
-    return dict(zip(_gene_keys(config), vector))
+    return {**config.get('fixed_weights', {}), **dict(zip(_gene_keys(config), vector))}
 
 
 class InteractionGraph:
