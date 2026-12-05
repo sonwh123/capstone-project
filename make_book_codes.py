@@ -8,7 +8,7 @@ Turn book embeddings (embed_books.py) into per-level codes.
 Output: data/ours/processed/book_code_<embedding>_<method>_k<K>_l<levels>.csv
         book_id, code_l1[, code_l2 ...]   (values "<level>_<code>", so levels never share a node)
 
-rqvae uses the model class from ../AutoGraph/quantization.py unchanged; only data loading,
+rqvae uses the model class from third_party/autograph/quantization.py (AutoGraph, copied unchanged); only data loading,
 the encoder input size and the codebook size differ from that script.
 """
 import argparse
@@ -19,7 +19,7 @@ from types import SimpleNamespace
 import numpy as np
 import pandas as pd
 
-AUTOGRAPH_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'AutoGraph')
+AUTOGRAPH_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'third_party', 'autograph')
 
 
 def residual_kmeans(x, k, levels, seed):
