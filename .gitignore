@@ -11,3 +11,4 @@ our_data_*_result/
 data/ours/
 outputs/our_*/
 our_data*_config.json
+ucode_*_config.json
