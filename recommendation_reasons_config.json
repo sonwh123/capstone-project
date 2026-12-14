@@ -1,0 +1,25 @@
+{
+  "experiment_config": "experiments/09_union_rrf_80_20.json",
+  "output_dir": "outputs/current_run/reasons_by_source/09_union_rrf_80_20",
+  "llm_model": "gpt-4.1-mini",
+  "top_n": 3,
+  "max_path_edges": 4,
+  "max_expansions": 5000,
+  "max_paths": 4,
+  "max_content_items": 6,
+  "text_limit": 1800,
+  "min_profile_cosine": 0.4,
+  "min_text_overlap": 0.15,
+  "workers": 4,
+  "min_topic_overlap": 0.25,
+  "semantic_interest_retrieval": true,
+  "min_interest_cosine": 0.45,
+  "path_selection": "transition_best_first_v1",
+  "reason_style": {
+    "tone": "haeyo",
+    "bullet_count": 3,
+    "min_chars": 20,
+    "max_chars": 30
+  },
+  "generation_mode": "typed_explanations"
+}

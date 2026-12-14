@@ -74,6 +74,7 @@ def generate_one(client, settings, request, output, previous=None):
                                "근거 없는 항목은 제거하고 수정된 전체 한국어 JSON을 반환하세요. interests, preferences, negative_preferences 세 필드는 반드시 모두 포함하고 항목이 없는 필드도 빈 배열 []로 유지하세요.",
                 "validation_errors": errors or previous["errors"],
                 "allowed_evidence_ids": [r["id"] for r in request["evidence"]],
+                "allowed_evidence_actions": {r["id"]: sorted({a["type"] for a in r.get("actions", [])}) for r in request["evidence"]},
             }, ensure_ascii=False)},
         ])
     response = client.chat.completions.create(
@@ -87,9 +88,11 @@ def generate_one(client, settings, request, output, previous=None):
     if choice.finish_reason != "stop":
         errors.append(f"response.finish_reason: {choice.finish_reason}")
     try:
-        profile = json.loads(raw)
+        profile = cl.canonicalize_profile(json.loads(raw), request["evidence"])
     except (ValueError, TypeError) as error:
         errors.append(f"response: invalid JSON ({error})")
+    if settings.get('profile_format') == 'structured_v2' and (not isinstance(profile,dict) or profile.get('schema_version')!='structured_v2'):
+        errors.append('schema_version: expected structured_v2')
     if not errors or profile is not None:
         errors.extend(cl.profile_errors(profile, request["evidence"]))
     if errors:
@@ -154,6 +157,7 @@ def main():
             break
         if args.accept_fixed:
             attempts += 1
+            previous["profile"] = cl.canonicalize_profile(previous.get("profile"))
             errors = cl.profile_errors(previous.get("profile"), request["evidence"])
             if errors:
                 previous["errors"] = errors
@@ -168,6 +172,7 @@ def main():
             continue
         if not request["evidence"]:
             profile = {"interests": [], "preferences": [], "negative_preferences": []}
+            if settings.get('profile_format')=='structured_v2':profile['schema_version']='structured_v2'
             save_success(output, request, {"profile_key": key, "profile": profile})
             continue
         if client is None:

@@ -1,5 +1,6 @@
 """Embed generated profiles in the same model space as the book embeddings."""
 import argparse
+import importlib
 from pathlib import Path
 
 import numpy as np
@@ -21,7 +22,12 @@ def main():
         path = out / "profiles" / f"{key}.json"
         if not path.exists():
             raise FileNotFoundError(f"Missing profile {key}; finish step 7 first")
-        profile = cl.read_json(path)["profile"]
+        saved = cl.read_json(path)
+        profile = cl.canonicalize_profile(saved["profile"], request['evidence'])
+        saved['profile'] = profile
+        saved['embedding_text'] = cl.profile_text(profile, request['evidence'])
+        cl.write_json(path, saved)
+        importlib.import_module('7_generate_user_profiles').write_review(path.with_suffix('.txt'),request,profile,saved['embedding_text'])
         text = cl.profile_text(profile, request["evidence"])
         if text:
             keys.append(key)

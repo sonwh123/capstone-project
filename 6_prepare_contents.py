@@ -54,7 +54,7 @@ def main():
             cutoff = matched._time.min()
             evidence = cl.collect_evidence(config, user, cutoff)
             payload = {"as_of": cutoff.isoformat(), "evidence": evidence}
-            messages = [{"role": "system", "content": cl.SYSTEM_PROMPT},
+            messages = [{"role": "system", "content": cl.profile_prompt(settings)},
                         {"role": "user", "content": __import__("json").dumps(payload, ensure_ascii=False)}]
             key = cl.digest({"messages": messages, "model": settings["llm_model"]})
             requests.append({"stage": name, "user_id": user, "targets": targets,

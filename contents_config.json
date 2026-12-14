@@ -1,8 +1,8 @@
 {
-  "dataset_name": "our_data_contents",
+  "dataset_name": "our_data_contents_structured_rooms",
   "dataset_dir": "data/ours/processed",
-  "split_dir": "outputs/contents_single_val_split",
-  "result_dir": "outputs/contents_result",
+  "split_dir": "outputs/current_run/split",
+  "result_dir": "outputs/current_run/contents",
   "id_prefixes": {
     "user": "u",
     "book": "b",
@@ -181,11 +181,14 @@
   ],
   "contents": {
     "raw_text_dir": "data/ours/raw_text",
-    "output_dir": "outputs/contents_result",
+    "output_dir": "outputs/current_run/contents",
     "llm_model": "gpt-4.1-mini",
     "embedding_model": "BAAI/bge-m3",
     "book_embeddings": "data/ours/embeddings/books_bge-m3.npz",
     "max_evidence": 60,
-    "max_text_chars": 2000
+    "max_text_chars": 2000,
+    "include_rooms": true,
+    "profile_format": "structured_v2",
+    "rooms_file": "rooms.csv"
   }
 }
