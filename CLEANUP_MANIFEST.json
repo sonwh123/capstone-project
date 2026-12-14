@@ -1,0 +1,3419 @@
+{
+  "archive": "/Users/yeeunkim/Documents/capstone-project_archive_20261215_001203",
+  "moved_files": 555,
+  "moved_bytes": 21979276,
+  "files": [
+    {
+      "path": ".DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 14340,
+      "sha256": "3dc43c74f0e3170c453a2652614c1762541414ee83b31eac7e79814017c2f6cc"
+    },
+    {
+      "path": "13_export_ppr_top3.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 1455,
+      "sha256": "b8a980f293910e96ed521428a707bc11737781d124cda555c6170a8d3e674fec"
+    },
+    {
+      "path": "17_compare_current_recommendations.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 4955,
+      "sha256": "eda5dad6c79e00d2b0cca4b8816d74e8c5d99235b1d59208af91556855bb78aa"
+    },
+    {
+      "path": "1_data_split.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 742,
+      "sha256": "5c170a74b2e1e3ca65bf15d6700c3947a1d64791d52893255acc279a41ed8599"
+    },
+    {
+      "path": "2_graph_based_model_tune.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 1104,
+      "sha256": "161f20647a2a324d8cfdf73efbfc2e3b356b6664a0bc1d127d4d56a7c7493250"
+    },
+    {
+      "path": "3_directed_graph_weight_optimization.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 3805,
+      "sha256": "180a523d957410936ddc860d8818469f8e07cfc7712c97f6047f6ea3317439ae"
+    },
+    {
+      "path": "4_uniform_and_directed_graph_evaluation.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 3063,
+      "sha256": "8056669eb519f6e77bc49cbe5cab02d397b50861b9af61bab8c5df7d3dd0cf5e"
+    },
+    {
+      "path": "5_code_val_compare.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 4604,
+      "sha256": "48711deda75031807ff43fc9ce6a73d5bcaee4cdb8cedd3b5440cf8d1bfbb7f2"
+    },
+    {
+      "path": "9_contents_evaluation.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 5512,
+      "sha256": "b0f9d2e5cda0a2b621edf741570b63d4ca848954780f33f954874b5cef00a938"
+    },
+    {
+      "path": "CONTENTS.md",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 1483,
+      "sha256": "37f6bfb069703ab2b8a076bd91cf84a1430e548fd161a84a97cacf2dee49c86b"
+    },
+    {
+      "path": "CURRENT_RESULTS.md",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 1418,
+      "sha256": "0a9818f99142193cc25b2a2d53a37b7c8630b916f392be4058fcbe1ee4a9d0c1"
+    },
+    {
+      "path": "PRESENTATION.md",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 6007,
+      "sha256": "0b44914a2c84edae1c97ab7cd958fe1612408087b817de02e70e8e8bd7840173"
+    },
+    {
+      "path": "__pycache__/15_generate_recommendation_reasons.cpython-311.pyc",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 16261,
+      "sha256": "96469e2d357731dd70a9ecfbe5e268d6242dce9d7ff9a462b48fe636fd7eda2e"
+    },
+    {
+      "path": "__pycache__/15b_generate_recommendation_reasons_batch.cpython-311.pyc",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 7008,
+      "sha256": "1f62d7405c6a77afe7ea15426313d4ba52a20caef14e9775d39a66761eda2ab8"
+    },
+    {
+      "path": "__pycache__/contents_lib.cpython-311.pyc",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 23204,
+      "sha256": "cd76ad39e890711d0d791f6806017975542d36324b7a839fe9f3e5d638f5de1a"
+    },
+    {
+      "path": "__pycache__/graph_lib.cpython-311.pyc",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 25883,
+      "sha256": "6820a04017ea1975c1b266b273dc01f8ba3c04aa9d7b512a76fad71c04e1701d"
+    },
+    {
+      "path": "__pycache__/recommendation_reasons_lib.cpython-311.pyc",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 28275,
+      "sha256": "35345b62c2b7b8ef14820b17fd153a21a9c2382a620e77029c61bea1182e68bc"
+    },
+    {
+      "path": "__pycache__/sentence_grounding.cpython-311.pyc",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 34535,
+      "sha256": "97cf2bf04df4ca161b67d321b43f8e9c7d2e881c8321f52bf02561e127e252f6"
+    },
+    {
+      "path": "check_our_data.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 6909,
+      "sha256": "7f8608b2928e1220cca9e582a631d7dba3edf8313f51b44976220c741591912e"
+    },
+    {
+      "path": "compare_hybrid_experiments.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 1923,
+      "sha256": "d9e0cf1b7ead823ca4878c1b3fa5a37b10f51af18d35749e837869c09d1452c7"
+    },
+    {
+      "path": "data/ours/embeddings/books_bge-m3.npz",
+      "reason": "책 소개에서 재생성하는 임베딩",
+      "bytes": 969062,
+      "sha256": "a10ed7f86ec86503853bf47af3c1a4f08aa0c45ea783765040134e3d21744eb4"
+    },
+    {
+      "path": "data/ours/processed/book_code_bge-m3_kmeans_k8_l1.csv",
+      "reason": "임베딩에서 재생성하는 의미 코드",
+      "bytes": 1796,
+      "sha256": "7cfd04bde35aa227df9f3e77806aaf35ccc2e04c3fa481be7960e89f47b8860a"
+    },
+    {
+      "path": "data/ours/processed/book_code_bge-m3_kmeans_k8_l2.csv",
+      "reason": "임베딩에서 재생성하는 의미 코드",
+      "bytes": 2748,
+      "sha256": "a24ac43d65216feeecbf5607b77b7995e293228c4358888909163ae5a84f3181"
+    },
+    {
+      "path": "data/ours/processed/book_code_bge-m3_rqvae_k16_l1.csv",
+      "reason": "임베딩에서 재생성하는 의미 코드",
+      "bytes": 1893,
+      "sha256": "d03a193e1c862735a25f12e747756d3e775da9585418c783da8a183e704b3165"
+    },
+    {
+      "path": "data/ours/processed/book_code_bge-m3_rqvae_k16_l2.csv",
+      "reason": "임베딩에서 재생성하는 의미 코드",
+      "bytes": 2900,
+      "sha256": "cf942cf018b1f1affba689f5a8bfe0f53f35b51d3a8e2dd8c51c2be825ba8930"
+    },
+    {
+      "path": "dataset_ablation_config.json",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 3050,
+      "sha256": "b42518a38e671009e29d9440f8b34c4aa48123ee33dbdff3bad07f7f60a8bf73"
+    },
+    {
+      "path": "dataset_config.json",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 3703,
+      "sha256": "932cf656c244900e3ebea34eb47aa0c9266edf1f50ed67ec7936731785000db3"
+    },
+    {
+      "path": "experiments/00_minmax_80_20.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 362,
+      "sha256": "7c99cee3663032ea53dbf67224ae693df484ba83d71fdf1363d7da5d198d58df"
+    },
+    {
+      "path": "experiments/01_minmax_50_50.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 362,
+      "sha256": "18166e85346100468e01e470eef39fc409f6de0962af0c1021957346b7dd1031"
+    },
+    {
+      "path": "experiments/02_percentile_50_50.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 374,
+      "sha256": "0757742badf1a4113790dd033df0ade666dad3316ab51fecaf4a0911b9e673b7"
+    },
+    {
+      "path": "experiments/03_ppr30_content_rerank.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 417,
+      "sha256": "be9a6c556aba3d3be00ae3cfa90eb719535423b4e0e2a6ec2c2411888479ac9e"
+    },
+    {
+      "path": "experiments/04_ppr30_weighted_80_20.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 417,
+      "sha256": "f07d1529c9a0c3c637370ee59b88116952fae2b534cb79c8b037ac03d0187ee4"
+    },
+    {
+      "path": "experiments/05_ppr30_weighted_50_50.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 417,
+      "sha256": "a5f654f22249988a9ec13c3306dbf6f557d03e75c7bb30a6c967b6ac41f319ca"
+    },
+    {
+      "path": "experiments/06_full_weighted_80_20.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 409,
+      "sha256": "85d077090294e3d6860005da649319c79f9601903cd2b4cbb621977d40668572"
+    },
+    {
+      "path": "experiments/07_full_weighted_50_50.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 409,
+      "sha256": "e78c584c11626b98a2531a6e8d4677229452afbd90fe96d652b4bc1705ede49d"
+    },
+    {
+      "path": "experiments/08_union_rrf_50_50.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 400,
+      "sha256": "b31fe79d185661dcdd0061123d0ed0c876c50e31389d661d1b82ff7a0cb26009"
+    },
+    {
+      "path": "experiments/10_ppr_only.json",
+      "reason": "사용하지 않는 하이브리드 비교 설정",
+      "bytes": 393,
+      "sha256": "72870d4f75c5e442d5d580dcd62836f29a90727a80f22ca9ab1d00cdef4332d0"
+    },
+    {
+      "path": "our_data_union_code_kmeans8_l2_seq_config.json",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 5365,
+      "sha256": "feb43d074cd9b54be5dc5bd4adac2c3cbcc70d358b6dc8b6a8f4d7ea2d414958"
+    },
+    {
+      "path": "our_data_union_code_kmeans8_seq_config.json",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 5044,
+      "sha256": "6e4129211868a0d721551952593f2d6236a0798a09ac2f43325ac0252442e5aa"
+    },
+    {
+      "path": "our_data_union_code_rqvae16_l2_seq_config.json",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 5365,
+      "sha256": "7d027e332fa9423b5ba19ffa33a5f3ce56cbcd96cf9164a333c13dba5ac1af9a"
+    },
+    {
+      "path": "our_data_union_code_rqvae16_seq_config.json",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 5044,
+      "sha256": "59f7625ef45364932e459fb7c879928d8679e96a19503e2d84eb9ffc1ec2b57f"
+    },
+    {
+      "path": "outputs/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 16388,
+      "sha256": "37ea7b5f7290c3123f4cd7b71f7f7116f0d1bd9eb0482d97cb3c01c75160c83d"
+    },
+    {
+      "path": "outputs/current_run/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 18436,
+      "sha256": "40e38ba697c6797d75c1e26f31de696ed538aa8e4d8d6edbdd8d7c0f1c8c0df8"
+    },
+    {
+      "path": "outputs/current_run/analysis/comparison_summary.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 688,
+      "sha256": "c10e0329de94dfb42e227bb5b51efa09ce41b0b9a75afd9fc9c0ddb9e4d7080f"
+    },
+    {
+      "path": "outputs/current_run/analysis/ppr_vs_hybrid_top3_all.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 652808,
+      "sha256": "caaa5e07c34aa53be62ce11c2f43b23ac390d357002ff0cdaadd7cf49d5308c3"
+    },
+    {
+      "path": "outputs/current_run/analysis/ppr_vs_hybrid_top3_changed.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 652808,
+      "sha256": "caaa5e07c34aa53be62ce11c2f43b23ac390d357002ff0cdaadd7cf49d5308c3"
+    },
+    {
+      "path": "outputs/current_run/cleanup_manifest.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 160903,
+      "sha256": "e639b6cac32aaa9e32010541521ddbecc1f5b09e23d60c02287f79be45a57cf9"
+    },
+    {
+      "path": "outputs/current_run/contents/embedding_manifest.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 14725,
+      "sha256": "86237703275e0c24f429047e28df4177f576640f07d645195c26e43ce0525cee"
+    },
+    {
+      "path": "outputs/current_run/contents/evaluation_all_ppr.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 32445,
+      "sha256": "ec84a6493a50aa92a0c0b69192129486c6a75c3a7f72c03345b00da75fc7c57d"
+    },
+    {
+      "path": "outputs/current_run/contents/interest_vectors_579d26bb28076d3dc9638980a91e9c60759bae22cda9e3392c0412c00e723cb3.npz",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1204496,
+      "sha256": "ea7385a5aaed8b5a1553fcaf1d87b490ca2101c937414db4ac59d7a88cbbc3ae"
+    },
+    {
+      "path": "outputs/current_run/contents/manifest.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 8773,
+      "sha256": "e6e067dd4462051a5826285a001076b568417260442a9b753ed7c410adefc43a"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/018321fb5bae4231ac316f91905dba44981a31ba87d544820c96ea427f35ff09.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1529,
+      "sha256": "a5c2a0d3eb02472a6b33794d7fa0c669eb68296e9c81f07028266f40b7cbf359"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/018321fb5bae4231ac316f91905dba44981a31ba87d544820c96ea427f35ff09.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 364,
+      "sha256": "b851f135d0c9686e622441621480228673a2eb1d570cb431338ac9bbce6a349e"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/01aea7fe5b2a93b423b8a1d3ca035b02af7e58213af36ee2f65e9af795addda5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 8968,
+      "sha256": "1bc8eb193c4c415f8bcdede8ddc35abb3dbc1ac9ec1426808e7ee8cf3539b3b1"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/01aea7fe5b2a93b423b8a1d3ca035b02af7e58213af36ee2f65e9af795addda5.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3133,
+      "sha256": "69eaf1dd11fd1991c03955e95ec711f28956bcde12d9305f65372c403d06f288"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/056a7c7a8ab2adf33b21b1a4a60279f9e7dbd2571c0fbcc8fd59b1b87a4a8786.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3467,
+      "sha256": "a7e9cf6c06b299e21fc8123d2c4b0e5cc6c555e963a26a5edec60c99557a3fc3"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/056a7c7a8ab2adf33b21b1a4a60279f9e7dbd2571c0fbcc8fd59b1b87a4a8786.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 977,
+      "sha256": "35ee5b95ed8d1c47d20d3dc5623eb8385219a4153a9d59600e0cc41060957e39"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/0715940faed7a457c5f9867d79b3eb60d2b9f15db5342c23cc82f61a458923e8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7261,
+      "sha256": "a09363f03bf826882b5745022a7514d7f9a8afd6958390bd9c848bd20d5c1bb4"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/0715940faed7a457c5f9867d79b3eb60d2b9f15db5342c23cc82f61a458923e8.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1337,
+      "sha256": "6985168174a71392a11f88f361bf2428fd0544cc263aa6a850c586b9619efac8"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/0ce4e2e879cb1addb0674eabb3d1dd791fb17270bbfa3fe65411a3e9cbadae30.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1398,
+      "sha256": "cb794fd787abeaeb6edca4c035403dc50c6ee626a249bd115855a1c590e41ed8"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/0ce4e2e879cb1addb0674eabb3d1dd791fb17270bbfa3fe65411a3e9cbadae30.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 317,
+      "sha256": "cdedb45d170946c874e3da0c40c26f1eb199bef384a07230dc37da2013cf64f6"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/107618237e93c307103a71c53148d1f237c5ca9995a980ecf899f3099fce3fdb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1479,
+      "sha256": "cc8238f88ca28142ac6f89597cf78b0930028a38ace6f89d2b42b0147eeef41f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/107618237e93c307103a71c53148d1f237c5ca9995a980ecf899f3099fce3fdb.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 352,
+      "sha256": "ed24201593a719773f343fd0271995eaf9d6259f11245d262a423f2bd5b57b22"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/12ecf13e86ab6cd49d8f7d68e95176cc0e96096ea13a4aa99e703d09643d48b2.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1766,
+      "sha256": "9111361564af41d17a9741984bd622312e105630f9b1051c14d67e56a3075524"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/12ecf13e86ab6cd49d8f7d68e95176cc0e96096ea13a4aa99e703d09643d48b2.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 749,
+      "sha256": "d5c0e67a71751b0a5d4d0e88a390372d0da0c24cc04cea40e95f4729de0d7fcf"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/14d0db4dd656867c9016f03044f1b509592fb5ef0272150a1069dd46a0557962.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3044,
+      "sha256": "538f115b83b05a98716904ede0b6b0e4fee64116ee857f57296850611644a1a2"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/14d0db4dd656867c9016f03044f1b509592fb5ef0272150a1069dd46a0557962.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1132,
+      "sha256": "d4d63d34f9815e1cdd6bc601e2ff62a10e0cab60c87ba5a3d6fd4485bbd56644"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/16d64af536aa87af1ae832c015d5c3bb033732b7e1edbddac51959ca8a65ac6c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 15598,
+      "sha256": "8cd05c4a465794b4d1c226659738c6c51d974e42fc31390b88d197a41ad6dad7"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/16d64af536aa87af1ae832c015d5c3bb033732b7e1edbddac51959ca8a65ac6c.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3699,
+      "sha256": "6b3f31d693142558a8d5bf402962e208696d13e056d040a9f3ce74bf269197ca"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/17aab0c7f0c4f60a88bb32172ca1108928da6d1aaedbb9305be01b1c586b0691.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1940,
+      "sha256": "00863d91ab894674cc27d8e67858fa5a887c4ee15449dffa3ef5235efa597e45"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/17aab0c7f0c4f60a88bb32172ca1108928da6d1aaedbb9305be01b1c586b0691.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 866,
+      "sha256": "2b178db929bbcc1dccd0b733c88f8886000bc0df5d445de6f89c9046b7275582"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/17da5ba0184dbc05439114f647bccad52e6a29ffd86f042d846cfbbaa3dc3a0d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3645,
+      "sha256": "d58ff71412854ab06e23b982cbbefbb2d1a91875ce08b476252fbf1cd2ca80b3"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/17da5ba0184dbc05439114f647bccad52e6a29ffd86f042d846cfbbaa3dc3a0d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 755,
+      "sha256": "12efe0bc4ea3497b5a0b947ad832c741ecff5d3ddbda7ac76511f3d911fd0ee5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/192fb81bf944c3ccafcb79ae0ada6ac4f12ea1554260b434bd50e74486d703ab.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2279,
+      "sha256": "f833b3c635d28780dcbb4aa634efcc1032ca38483c1b53c1af784b2989423221"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/192fb81bf944c3ccafcb79ae0ada6ac4f12ea1554260b434bd50e74486d703ab.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 574,
+      "sha256": "13c1001bd665dde9d3995f542b8a2345bfd7f4365e8c77ce9fdf9002a29687be"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1a5fff5333fcdecc8d1c62e82ccb32238f0d31e9556baeae8eb7f190b683d1b1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5374,
+      "sha256": "fa6de322f82b0eabedc8b8142bb41efd0fdb33c655d8bbd130ba048cf01aa1a4"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1a5fff5333fcdecc8d1c62e82ccb32238f0d31e9556baeae8eb7f190b683d1b1.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1384,
+      "sha256": "f0a057f56da8b1a85208cdc38f91020e1bcdd44856724855d922baaff3add9de"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1a7ddb9171ae10edd245212bb3dbd3bb457e4fc27a3bd1109cce63531628e9a1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1637,
+      "sha256": "5bafca03f2a6b5a7843acb52670e93599ee29bcc59fa642afe9afe1ebf0f6802"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1a7ddb9171ae10edd245212bb3dbd3bb457e4fc27a3bd1109cce63531628e9a1.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 665,
+      "sha256": "a21da89b91877dcea48a18d8b9ba2bab00de6d76cc788ad9ebf4c7c4c8962370"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1c754d957dcd5815e36bf25bffefb650f2270846ec8ecbb16cb80cd6495a093d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5497,
+      "sha256": "2595c082f7cc24a87e473cdb507231463cf7d4ccd467ff2b35c8cba003507cfd"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1c754d957dcd5815e36bf25bffefb650f2270846ec8ecbb16cb80cd6495a093d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1570,
+      "sha256": "69ca9d69f65646aa5fc1efd669bd91e693bcf0001eb27fb905f229c45fe3b532"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1f1c3ce635cbd388adc388c462db1f4e39e112fbb36d650e1767dc37f88f7815.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2239,
+      "sha256": "77f73f6c5d60374a8ff9cd071c5b35727b8ecf2956216f323c3a2109c6e16174"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/1f1c3ce635cbd388adc388c462db1f4e39e112fbb36d650e1767dc37f88f7815.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 606,
+      "sha256": "644a4b72b274f5eb22a0093c8ac79ec7d1de9a35fb00310148fcb905162744ec"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/23f785e542ec47d33fb2ab1653d162539db2028d6f870cebe6bd27d2c67f42d6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 12536,
+      "sha256": "ee656ae59bbe506c5d1deb802206115f534aa302b86fe611cc84ba6a6ead55cd"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/23f785e542ec47d33fb2ab1653d162539db2028d6f870cebe6bd27d2c67f42d6.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4298,
+      "sha256": "ef0e794853225095ad43e86b25e1112f31aeb3a1250a69c9a61e1ebc1944b23e"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/24dd67a9541f634dda63cf906f1870b7c6846bd496e8e51ac59680b228fc5918.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 9909,
+      "sha256": "7533a47a6918d15a860a21a42a6256e76f5482cd1698093ce6feb516d5a2bdf5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/24dd67a9541f634dda63cf906f1870b7c6846bd496e8e51ac59680b228fc5918.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2610,
+      "sha256": "14aed6f5225b89a34d0b87f2ad78780ea57299aa19d44987f60beff041a1f977"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/24f13e916272415b4a4f5c59071ee02d45c8fac47751f29683e26bd6aeb86a93.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1839,
+      "sha256": "ed3e26afe8d984c9e9d4abb77f1f2899b8e1a0f4ec8c8e2d4e6c6198bbe62604"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/24f13e916272415b4a4f5c59071ee02d45c8fac47751f29683e26bd6aeb86a93.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 799,
+      "sha256": "54f50f6e9ee3bbe17acd24f2f6cf4af7cc561e946a6735888b6984a7895c3b86"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2551fb6e1fe0bdbbe5118d53091b41d632f883fe2406ea904aa2579f4e50c49b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 18669,
+      "sha256": "df210f1ed813f1274967121ebe210e19da8f724181d8ece199599f9d69350e42"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2551fb6e1fe0bdbbe5118d53091b41d632f883fe2406ea904aa2579f4e50c49b.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4218,
+      "sha256": "5a2eee6a9d51a939abd200f418585263c10304ef959a0f60056b2080de460596"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/271fdbdee1d0441edfb5a3bbacb98af1409dd9f995925a5a6240600f3ba99f0e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 12274,
+      "sha256": "a4bf95bf7ac6dfe9aacb98eba8ac9cb4e9e6d7fadbf812842af43aa195692e26"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/271fdbdee1d0441edfb5a3bbacb98af1409dd9f995925a5a6240600f3ba99f0e.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3449,
+      "sha256": "ef12edab132dbb8c176aba448b579a1698bf476b8fa42213867d0474596f9a5b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/27503002ec4e90f847a20cc1c6c5475e0753a9bfbdfb6faeb44373112e96bf3d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 9803,
+      "sha256": "4417621e7754215e61c8eecf7c4b05fbde9e5650776350c089b479c3b65ff9c8"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/27503002ec4e90f847a20cc1c6c5475e0753a9bfbdfb6faeb44373112e96bf3d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1783,
+      "sha256": "60733dc5884b2933d8a7edec2a9602e1fb1f7bf7972b1ee15c86b5eca3b32680"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2b72ef6873ff63de60cdb682e45249282d0b75adc053feb6d7d0baaf078ac973.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4131,
+      "sha256": "f871adf1a6d2875b75ac1dcab5978aefcf9f7aa4b1d8789361c9fce8da005ffe"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2b72ef6873ff63de60cdb682e45249282d0b75adc053feb6d7d0baaf078ac973.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1708,
+      "sha256": "3d3bedd4995af551508e338612146ec09bdc06062f741bc3ba5daeb7230cd4b3"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2d7b0251670061cc86891fcdb9799d72a6cab22d89aa829046d36b8515eaa278.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2319,
+      "sha256": "0d5d4de79886952603b5490b4e0b2f20a888407792e01a878d9fdf963b748898"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2d7b0251670061cc86891fcdb9799d72a6cab22d89aa829046d36b8515eaa278.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 779,
+      "sha256": "b5916d09dac03bea2a5a9bf864c52b405492ffb9b43b81a454e1cc85e05ee140"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2ead5dbe66788227b97ca1f27c5db6f59c561f76a2bc477557a9e0f0e5d6691a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1683,
+      "sha256": "0b8a918fcb5bc05e605c8d2d10d15f49b2d6ade0c63948c9f25f381ef16be2c3"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2ead5dbe66788227b97ca1f27c5db6f59c561f76a2bc477557a9e0f0e5d6691a.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 619,
+      "sha256": "1baf693dd3ea04987e6c03d92d6102261c3855dc4afab8dc8c2a7018069c62be"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2f826c2768d6d89ef17827f1a7c9e8fe6b820fc5a24ec41201612f6993cc4325.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1419,
+      "sha256": "b312a6a253502504a72c64177c30dec51b09fd51ae011b3efcb5957101d18c91"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/2f826c2768d6d89ef17827f1a7c9e8fe6b820fc5a24ec41201612f6993cc4325.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 351,
+      "sha256": "388d6f9ba896396807ec6a6442f7873466bf5154c5ae74c93b1e7c6b84fb32f5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/308566799f19c47a4b0e9a501e93af1a3798bd2304f23a16eee6717090566ba2.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 12016,
+      "sha256": "595d40a24bfd32198e5e987394c431cec1e133f0bb5715c3d5a84028df952c5c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/308566799f19c47a4b0e9a501e93af1a3798bd2304f23a16eee6717090566ba2.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3997,
+      "sha256": "53010d86eb903784a71136dd469c040b51546696c9ce134ab00332259aa07042"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/33b90578618d0362755799d8aa6223b7539150a24aee1b51a5a90c39c594513e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5686,
+      "sha256": "8d47ffa0941be95ef08d9ee04effd4adf879490de11ed60dd5092b047d97a1ac"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/33b90578618d0362755799d8aa6223b7539150a24aee1b51a5a90c39c594513e.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2421,
+      "sha256": "720da4a84ee69b9f9f3ce3709e121f25efcbeef7b73c4037541fcc419a48c4ea"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/33b9f505829c2b6a43266a055803613c3893f83c102e391526cada8297c90844.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7264,
+      "sha256": "339fb91885637db90e3ed4f22c67c39308bdaa4de8d9da9cf3915387e2b048d5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/33b9f505829c2b6a43266a055803613c3893f83c102e391526cada8297c90844.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1577,
+      "sha256": "6549fdd7aebba891d149294ee1e6e6840a1a8d1b5cdc875bd5990e22513d1b38"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/33f3d1e4ea5501f5fb242d9f30069bfbdeef8ae074712ca77b9689caaad3d05d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 14236,
+      "sha256": "7d37580ae9382ee60de375bb3c81c97fde8fa44f72534b2edfb3315dc8ced267"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/33f3d1e4ea5501f5fb242d9f30069bfbdeef8ae074712ca77b9689caaad3d05d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4683,
+      "sha256": "7863f3d5bbae7a329f4cf778b1529b7e6c83d80fdb3c1ec9b28514109beee8a5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/3eadaa8e3acc774e47df516639297e9ee5c6f6e8f8bd24c3155028ff28483b56.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1835,
+      "sha256": "cd56b9cbab3c15a04fcd8695ad6210df95f2cc225e3a0b10d89fcea1d7d22fd2"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/3eadaa8e3acc774e47df516639297e9ee5c6f6e8f8bd24c3155028ff28483b56.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 788,
+      "sha256": "a045fb95cabbb7c26bd92312f192a70d63505e0979842e4382a8047e72c10d25"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/440d769b81b4f35da2de14075504548ec03447aea5f9e0d657abe2d662f67149.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4078,
+      "sha256": "cc0017be70557a7b6814c148dee2b1eacf2157c585476d15e398e71ce324dc94"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/440d769b81b4f35da2de14075504548ec03447aea5f9e0d657abe2d662f67149.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1472,
+      "sha256": "cedaf82872164860c2247dff3c5394467279e93920b3eb7fe5eb37556fe576e1"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/4763fae2a4994a170efda473e9beb79dbe6a632dd72f1b4e1729e3a0f61c75f9.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 10988,
+      "sha256": "6ca4df0346fb78118d7a6344ff7ce07b644a81c31df2340abaf467a836321497"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/4763fae2a4994a170efda473e9beb79dbe6a632dd72f1b4e1729e3a0f61c75f9.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3468,
+      "sha256": "df7ecd5ffd4146ae7e7e192cde7fa240631b63fea2b72cfb4797b022abcc195c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/489aabd8b0a2f98f6c328f493ee95fa39afed0a87d16a5f8c4910cdff9364982.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1444,
+      "sha256": "6d350ec847cc983b7d67459cb03caa26f6c06f71ffbe49a0058884062553ba07"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/489aabd8b0a2f98f6c328f493ee95fa39afed0a87d16a5f8c4910cdff9364982.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 335,
+      "sha256": "796bd4f224e501522127d62a0f4a7c36e9d03840760b43f16d4d0f6126a90d50"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/49a7596fb1f2dac5090e5c1e3c01549d9cba67a5b2500e55863edba4705d43c0.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1877,
+      "sha256": "bb2ce1d91fc6d9a72dd27511b9c0cf6f3391c020e0a17a3b36e22a632a7af994"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/49a7596fb1f2dac5090e5c1e3c01549d9cba67a5b2500e55863edba4705d43c0.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 609,
+      "sha256": "30b6799758e29789444170c4b754fa84567b17e953d35a4bb73f48f763299387"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/4c96b07d77a2aba6ff530edb352f78861d3858f75163549f83ed31dfb5718a56.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2725,
+      "sha256": "92a12d1bf4d2f21a09ef83be61745e832165e9eecb73103710217282ed435c0b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/4c96b07d77a2aba6ff530edb352f78861d3858f75163549f83ed31dfb5718a56.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 952,
+      "sha256": "feb7e8485d2051fca345ccdd44bf0e5c3e7f356c23b6738142c36b201096b79b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/4e44a2ce8c0832964fa3557347eb8d457205c7fd72ae9144b5a15dfc2529aa93.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 10732,
+      "sha256": "d2240f8e078b7d589faac12e4464142356c99253510ed671451c38e11bf6dbc0"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/4e44a2ce8c0832964fa3557347eb8d457205c7fd72ae9144b5a15dfc2529aa93.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2351,
+      "sha256": "48068592cbdf1a834247e99a0f900b6bdb5781f3e015f01fac0ea198952f23ca"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/5a8e6dc151ddb4a0d9ced56d344d472c73101667f263ad64076139cde477403b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 11614,
+      "sha256": "88dcb354e4d6979650f5e2da601ecfbe43394c41f29c99a61b3ca21ed7fb1907"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/5a8e6dc151ddb4a0d9ced56d344d472c73101667f263ad64076139cde477403b.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3598,
+      "sha256": "9b0b0ba086b0d8cc7f644bffbe3a7c4a3d20aecb18951fbb35af0e67752901ae"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/62f31c167535b49bd47eda5f022df8f5876064ab3de8d68c0246f94676176ba6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2555,
+      "sha256": "bf6be9184cf536783d93cdae09ac61e6940fe65e4cb37c00676843389affc18a"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/62f31c167535b49bd47eda5f022df8f5876064ab3de8d68c0246f94676176ba6.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 951,
+      "sha256": "6401d429c37984b42aef166d5a2991222e7c1c496cc757b817cf16222075934b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/63529af6e06beefb688c16bd52b84af15f22b496326d6109a70284a6b140832d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 16213,
+      "sha256": "f342231aaea874ac3d1723f8bd09cf044bc1c0faef487d8a612bff310955a660"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/63529af6e06beefb688c16bd52b84af15f22b496326d6109a70284a6b140832d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4644,
+      "sha256": "2d994d4382cd3134466bd812acf8bae2b18c4645c821f102dc6cc9ea32a26d4d"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/665c76191bce815fa897f15295dc70bf03d1ea215c65019cefee0649ff945a99.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 11675,
+      "sha256": "f344a1f5c1fdb048231c96c13ef342d4b79d0c38daa1103281a111f434c1f181"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/665c76191bce815fa897f15295dc70bf03d1ea215c65019cefee0649ff945a99.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3430,
+      "sha256": "80bf39a1543552ba9a476a0382eb61b2316b3d1e93f5d89ee10bb2350007e13b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/6c71d8564bbb3bb6b87d3a4f579c10d917a3c2cfa293675030d46b5f416a1fed.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5433,
+      "sha256": "ebf611105da0e73524c0e24a62f635d2ed627a130ea6905b238d8daeb033ae83"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/6c71d8564bbb3bb6b87d3a4f579c10d917a3c2cfa293675030d46b5f416a1fed.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1801,
+      "sha256": "cf4b66f5c292fe23143c08185cb5be40b12d3c66afaff449474170c73f078b3c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7007f46e3f707f64ee624e1ba33f36f9131a2c868f20450b636d4359726ff374.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 9535,
+      "sha256": "b5637ffa8f427bc3d307facfa0ccef9aa8ee052b16b9f8f1bd810b298f4a7cb9"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7007f46e3f707f64ee624e1ba33f36f9131a2c868f20450b636d4359726ff374.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1917,
+      "sha256": "5c8c97f10f525771c807aecd43467435df9deae06f630bbfe0eb424a7035558b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/708d171d83c3e583badd3f404c37fb7276a9a2b2031a5a58515c3435361bee73.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3796,
+      "sha256": "9d28ebb264f48d8340c748362edc1966454145fb15dd8fe9acdb1f24f9f2dc8f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/708d171d83c3e583badd3f404c37fb7276a9a2b2031a5a58515c3435361bee73.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1200,
+      "sha256": "775ed455291626e0e5ae5e9a7bc0bb83a0d71954535848d65b210b50804ddfcd"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7756a53ffec4083c8ea7e9c0ef70e0424d8908b4acb019fd56f31a9abe0683c7.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6122,
+      "sha256": "4c827c7d3b4384bd25f44fb38ae9f938cde3a9b76c0b58a625da60af1948e1c1"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7756a53ffec4083c8ea7e9c0ef70e0424d8908b4acb019fd56f31a9abe0683c7.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1639,
+      "sha256": "ce4c54d7b0108f1f70a87d8f7ac01b7a81e3502bc2009a0608378ad7b8ecd868"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7cf6d4341087ab0b1d642f59e3fa04eb18b2bfbb52bb6e023fc1bab0b55e886e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4651,
+      "sha256": "57d21f08d71286320afaca8910ae028542447c23cea41d2dc2d05912adcc956d"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7cf6d4341087ab0b1d642f59e3fa04eb18b2bfbb52bb6e023fc1bab0b55e886e.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1732,
+      "sha256": "73f0b94b37fe5fa7b427dcaeb751dfc722d244f4011aa81eb6deaa704669d3e1"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7ed6096fcaf2ada533559f883faad768a6cb3b0c7deef47de0c9342f7fe3f269.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1679,
+      "sha256": "15fe8a31c26e79027969a593c6cbbc64f070ab560e0131155214220f87f40906"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7ed6096fcaf2ada533559f883faad768a6cb3b0c7deef47de0c9342f7fe3f269.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 690,
+      "sha256": "cdde3f30180e5cc9205ef3f179d1c0de90af1c60439bd88487dd31b1412acd4f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7fda5f271700bc7f67f20438f647a8b077b40649d35be9bcf673268c38572d7a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 11629,
+      "sha256": "172b1fae0555c1ff5825277e4e267a0f3625ce9a0d9e8f45be390eb5f9c2abcd"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/7fda5f271700bc7f67f20438f647a8b077b40649d35be9bcf673268c38572d7a.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2906,
+      "sha256": "7ebd3bba8971b0f539351046cf4693b3ca0dae139cb1acc81960f843c8c7f8f2"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/80cd8f672f8fcf99d1b233f2968527bbb5224c73b93c7c251c53e4f85d1273e4.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2588,
+      "sha256": "64a5a636b72c52b7f63f0b59bfbf40f36c1ff0226d2eaafdcd7a3d5dbc5a300c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/80cd8f672f8fcf99d1b233f2968527bbb5224c73b93c7c251c53e4f85d1273e4.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 928,
+      "sha256": "fd72714fb1548a0c34a3d164b3efcaf27a4bb00f645fb9ba18f9d3ecb3b5e233"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/8228f14581487fbc80806ccf40839bef966999bf6a423108db873e43550b0b19.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1876,
+      "sha256": "abee538b38edbce9def4af3efbe9acf62cdc2bc9440bcd00c11a663169f31ae4"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/8228f14581487fbc80806ccf40839bef966999bf6a423108db873e43550b0b19.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 747,
+      "sha256": "e3f80fedde3467a14fc432a427a37b8d4b0539be8c05cceb73b213686955e96f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/84d8e5e7c00317a1afadf03010fbf21cfcef1344614a6d73531626af812be35b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4124,
+      "sha256": "174f38fa3312bb89de2dd2d1145650974f8b52b74236f6f5b8acee2d9fd9d6ee"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/84d8e5e7c00317a1afadf03010fbf21cfcef1344614a6d73531626af812be35b.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1932,
+      "sha256": "45adc040eb42967b1323f1d6a6f2b0e5c8ef6661a1614d5620c047063876478f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/87c62686872f471d7b077837d27d82b0d513227f8a70b2c48bbf62b5772412bc.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2211,
+      "sha256": "e146774fc0855f9e8a2d88f9f3c44f167c2773a8e2f26e6f5c6b79e610995d83"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/87c62686872f471d7b077837d27d82b0d513227f8a70b2c48bbf62b5772412bc.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 970,
+      "sha256": "c4b810082dad28b65479053e0035e1a2d6625f5f66cf4e136f56f8c16cdd7c87"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/87e6ecbd5f9762ef054c86044b12a0fcdab79eb6e74cd2711272e384e585be11.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5035,
+      "sha256": "bb7e64c1467ba08da939e1c5b0d016775132ef3e2d1f9ae791669bc5011da656"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/87e6ecbd5f9762ef054c86044b12a0fcdab79eb6e74cd2711272e384e585be11.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1142,
+      "sha256": "0877c80d7db2f90659395df102453d037a7454975818c2aa5cad0a55efabbc54"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/8f51b633617bf343810dd927b3eb9b714e6cdede1d4c3d0a69d24aecbdc95481.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2141,
+      "sha256": "5128cff16d5557dbf2e244cff9e4f1604f211c5a8463e51dc7a019e74e34e0ca"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/8f51b633617bf343810dd927b3eb9b714e6cdede1d4c3d0a69d24aecbdc95481.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 781,
+      "sha256": "f9820914fe6d3d1546370067ede6061dd67755b794168d92eda138eed38549e8"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/8f82abbb922d725e9cffa29721a82983e0f8673437928270aeb0a85d586f3efb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3892,
+      "sha256": "9eb80808dbae95b5731c0a48e043a141b575cadeaf12bcd3a5ade1e7e1121f4b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/8f82abbb922d725e9cffa29721a82983e0f8673437928270aeb0a85d586f3efb.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1616,
+      "sha256": "a5456f7e1d516d168c163c168d73af84ef98da777703d8ebaccfd3dd47b7e9fa"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/9084ecacef9195d206876ee65918e607d40b59a037267d7ee1fd59ef3b3d4bcc.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5572,
+      "sha256": "21f518565bd54746c2b143972956d996b255f126fdfd3966cc4da5c5337fbaf7"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/9084ecacef9195d206876ee65918e607d40b59a037267d7ee1fd59ef3b3d4bcc.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1489,
+      "sha256": "8851b3cb43da27092b27ec6440dae225395c2070e33f62d2f27b2f112a47b93f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/90f0a93a8eb4fa5e70f8700cdb4d0d2d0d0711141e64d1f756ee91557258cb8c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 19089,
+      "sha256": "829803cee2d41d96307237073d52a29c8631e6d8c8f7266267ff55931e4e4392"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/90f0a93a8eb4fa5e70f8700cdb4d0d2d0d0711141e64d1f756ee91557258cb8c.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3767,
+      "sha256": "0b0a563e08147f37a087cbb32fa2fdfdb85de9a208b908977156c97894c42196"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/914bfe02b781b4e2882a1909c9065d4c6ba49a6801ac0a72b90129d6250cf226.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5929,
+      "sha256": "120b2489d40a5ec8a764e5d2485291297aba74a5e3079a34015b309b16241960"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/914bfe02b781b4e2882a1909c9065d4c6ba49a6801ac0a72b90129d6250cf226.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2445,
+      "sha256": "8b98a42c1faf2490c19c749d46d99bf5d7ce52da82f7ee1e0719219070175b9b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/96d722576888b7dc681e55c7a754b17c8dc82af0ea5256741a5bdd1e4d40e63f.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3934,
+      "sha256": "02d230dd4c70fecaaac5658e5757043ca640bad6e044bc926a832f11a3b50cad"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/96d722576888b7dc681e55c7a754b17c8dc82af0ea5256741a5bdd1e4d40e63f.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 800,
+      "sha256": "084c494471ae826e00468173d92c373ec773654d867b96e01d10faf086872b20"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/9812225f19f61dd0a07bdb46637822166a866ddb7a2adcc9969dd87ad8901be8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5236,
+      "sha256": "a76a10838b98962b89a15cad26e6cf23491e5b70574789d0c3676f3d424b3a92"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/9812225f19f61dd0a07bdb46637822166a866ddb7a2adcc9969dd87ad8901be8.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1803,
+      "sha256": "9f3031d261d16e5b53a5c51d1e1632f335903060c6107ffeb891ea08810693e6"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/983a10d4596cb29512e61c5d8d5fa53c6f32b9ab58a96a38932906a5f680e9d8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6172,
+      "sha256": "05c9671af54769c24d63cec5aefa975b99e6107b379f8dacfa527e99e689194c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/983a10d4596cb29512e61c5d8d5fa53c6f32b9ab58a96a38932906a5f680e9d8.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1473,
+      "sha256": "9e3d8f837c30e0b26672c3584769efb4eea030a0fae1e97d9e1f06165e64aeec"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/98a55e382553a1e34d437a51d26036143dae8d2d9cd6130b2ebca6b3bbef6867.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1486,
+      "sha256": "dc4f9de0d084619abe4b3d87caae23d37b35b960db462000a66b462b3a532ab9"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/98a55e382553a1e34d437a51d26036143dae8d2d9cd6130b2ebca6b3bbef6867.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 390,
+      "sha256": "aabe0af7fc8a54190e5f6bca24319638c67656ac462e27439871c5cc71c84cfc"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/9f0794df86133e08e05856f18b45f3ce27bdf7f6b78c212ed02cbb692450d96d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4786,
+      "sha256": "0302c89d6d5e2ff63a16fd6f0949322029b2dd6448c4c7cd8dd3767f04057056"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/9f0794df86133e08e05856f18b45f3ce27bdf7f6b78c212ed02cbb692450d96d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 996,
+      "sha256": "f66bb0cefad87cc656a75242442d45bb5a8b01a5e6ad5f28f5b320ad64732b7e"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a05404ea40c06dde6e567924bd1267ebe831fdd88757f4eabadedd95caa625ac.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3051,
+      "sha256": "3036627f18ad14c1abcd9304a8884e0fe5d846324536b6672e52d3cbfa544194"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a05404ea40c06dde6e567924bd1267ebe831fdd88757f4eabadedd95caa625ac.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1020,
+      "sha256": "651467f11765aa3e1c815305f312a3e542605780fa529d571e11260a95c9a9cd"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a0f1df7f0ca58a2767863dd5eefe7eb659c71478baff0894904412795dfd5a6d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4386,
+      "sha256": "39f2bf44a07d951bd686cac8797b5e4121f40c2577e24b88196ee878acff8ce0"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a0f1df7f0ca58a2767863dd5eefe7eb659c71478baff0894904412795dfd5a6d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1496,
+      "sha256": "343699e9e9fbc24c622a301a1ce6145f9d9da1487b50fd6da5c28caba3788ce7"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a7331952123cf6edf291a652f05db2badf85121b0e4f7886f88d2b1aa1509d77.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4596,
+      "sha256": "6acf036471d67df44a5e7da737b793505bcbb77f36fa03859e3c1d2b5418a955"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a7331952123cf6edf291a652f05db2badf85121b0e4f7886f88d2b1aa1509d77.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1272,
+      "sha256": "82d0cc93d881f8a9a0536054a3d69825a0771f3c7e5b08bf0e746192db624ca0"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a9fcbb8ffdc5aa6198ce023fa5302cff19043957652ea545947b5b6edf8bb376.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2188,
+      "sha256": "bcfd94e0c85350b3e0d399057d388a4248e2f2fa89a5aac480cfe81934cc2434"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/a9fcbb8ffdc5aa6198ce023fa5302cff19043957652ea545947b5b6edf8bb376.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 809,
+      "sha256": "c642e857cd3d7b3d96112e62c34d4379ba7f2d8a79c9ecc2159b944bfd23b219"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/aa714d7e7d2d1b1a9b19cfbdeff987b2ec7c10d17fe2b96fb8efb5c878e1751f.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 8266,
+      "sha256": "2405d3b6ee5875d8446be14a316ac7591fffe4eef98551bedd5dcdd7a9f1f5f0"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/aa714d7e7d2d1b1a9b19cfbdeff987b2ec7c10d17fe2b96fb8efb5c878e1751f.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1823,
+      "sha256": "e92d830188e5d1df7abe33016762354e55903048a5415224b56db573f3f2b967"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ad03165a37e341390dd9a0db59d168e77792c939918089bb48e1f29b345bdff5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 14028,
+      "sha256": "5168dbd9eab7d2f460eb5e8f3eb4f90e70b93e25df9cf2d737cd1e4d8425cb7d"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ad03165a37e341390dd9a0db59d168e77792c939918089bb48e1f29b345bdff5.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3068,
+      "sha256": "62bfacb63f955f16806fac00ada297b89ae9b2c7c64dee84e87f9d80415c0925"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ae047cda89f1f2f63241d44a8056c27b767f348bf6aead70c5b7ba563c1f9077.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3410,
+      "sha256": "5299e9e8297270dc7edb6a4c47067b93e6086e525b1ad61ce49455c19563319e"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ae047cda89f1f2f63241d44a8056c27b767f348bf6aead70c5b7ba563c1f9077.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 675,
+      "sha256": "5c55e350cea05440c1a68a7d9f16559cc85ff8e6b7bbb181296c69d4eb669a1c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/afa9fa845b8e32a713fe47de3291349bab7036dad1c46f3eb5b332bf67951171.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5421,
+      "sha256": "91fb7c111ad22a1086058ed1890e3ee7b2b7b26a60065560697a29ac6294378f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/afa9fa845b8e32a713fe47de3291349bab7036dad1c46f3eb5b332bf67951171.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1125,
+      "sha256": "cb2e515d1b1517693cfefef2b00eb5e138b63817285d4d5d5ae75974d43a28a9"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/b654429ae62e88f33d8659ccd946a253ae9f8fbbcbe050c087843eef7f01b621.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6954,
+      "sha256": "7d78792b82d6bbad1d97c019745d9cb16e78b8e1f0307adb3c6c444a34059a58"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/b654429ae62e88f33d8659ccd946a253ae9f8fbbcbe050c087843eef7f01b621.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2167,
+      "sha256": "b6601f316da01dfab7fe37e84dc0e4989e249d1d53f7ef10a2f5f4c97cb5f75c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bcf2f7d279a98c599740f7d12d0898138a92f7b3f279dc357987df743bc382db.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1431,
+      "sha256": "d206c7534195280a71236e60aefe6fdfc02ca40b002b25679bb827f6222697c9"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bcf2f7d279a98c599740f7d12d0898138a92f7b3f279dc357987df743bc382db.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 413,
+      "sha256": "1a950141b3ede47fe043ba84e65971f7bb4b37e6fa6d40fe84b94c2b146c74df"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bd54e486d03710acefe6d2aec7c25919fe151171ea2993968f19c27ffa28bd5e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1693,
+      "sha256": "db852471b9a155bee4af4ee7e677d7e258d9d7adf0ab8f4a8b16596c338140f6"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bd54e486d03710acefe6d2aec7c25919fe151171ea2993968f19c27ffa28bd5e.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 700,
+      "sha256": "b51baa1ec973dc0a8310598906e9540835cea6ca411d03274b1aec8e4a9077d9"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bd6ba3f56fb2257405486c9f027136ab1139f1a3925cc26453b5baee0005a002.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1815,
+      "sha256": "1107132152f3160c01183497ec97252af3267365df08fd711c9cc9b108278622"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bd6ba3f56fb2257405486c9f027136ab1139f1a3925cc26453b5baee0005a002.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 783,
+      "sha256": "cd1fde605cc44c827f3738771ea4817703089b76a37482469a4f7c27aeb300a9"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bdb45954384f181f32fdce0c7085230a6adb5bb2633eaf7d2a133dda79476fde.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1436,
+      "sha256": "7cfa41fb578922580b091584b37d6c6ca9a42b006622c3e27d7254cd1f22a328"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/bdb45954384f181f32fdce0c7085230a6adb5bb2633eaf7d2a133dda79476fde.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 343,
+      "sha256": "c899ea86efb8b15e572c0b0b5588471b76ebe82bfb4b2c395869857be3ef4285"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/c38d39453cf9a083575addee1ec5ef1b97ecc417b31c12d16dbcb3ddbadc56e1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4348,
+      "sha256": "a9209140ed70f41c80ef0051ca5b153910bc638599f23de2e1c86f20290e25a6"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/c38d39453cf9a083575addee1ec5ef1b97ecc417b31c12d16dbcb3ddbadc56e1.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1643,
+      "sha256": "59029c24e35e9e7e75745460baf41710b22626c1e258dd2a7e85b344146b370d"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/c5f15b964dd06b2541b390f4d3a2493c9aef2d51bf0aa57f833b310903a7dca5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3181,
+      "sha256": "f3d24810a85ef5d405c4f96787848a9341732e8cd31fa8fba2790a07413c15b8"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/c5f15b964dd06b2541b390f4d3a2493c9aef2d51bf0aa57f833b310903a7dca5.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1535,
+      "sha256": "ab508f2a3674019f39e4d3f45098e0fa8621a1f7e0a8eb68293708a1433983df"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/c6869b39ba916c4ce82ea22905624ef1a7d4258ddd48a29d672d732d3c806a16.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1817,
+      "sha256": "56a28c713411a5453176a250fe5111f11ee96cbff51ede9258e89fb41e38a11a"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/c6869b39ba916c4ce82ea22905624ef1a7d4258ddd48a29d672d732d3c806a16.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 782,
+      "sha256": "d57f99e627471af24335f4d6ea722f4f0ba8aa9003d0939c798b27546106cca2"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ca6f373ea2603cea596600febedb6f21122816cc6f8e8e14f4c5d111ba701400.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 15956,
+      "sha256": "39af5141715287960ef0ef690fd08a928573b6f9a797d8cc81592b4c4cf6d911"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ca6f373ea2603cea596600febedb6f21122816cc6f8e8e14f4c5d111ba701400.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4888,
+      "sha256": "a10eaa6a7ef29489e7bf9ca65205dbebd73c88d658e6611d7b491d02542fc0fc"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/cc0c6b12951a8652d87e12a3807e8181c646132f4ae4e719f14b3d30bca451c3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1468,
+      "sha256": "88bdcc761ae12f75f7f586ab75cc510a3bc01175c78b8cae34567b72059abc6d"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/cc0c6b12951a8652d87e12a3807e8181c646132f4ae4e719f14b3d30bca451c3.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 347,
+      "sha256": "5f1646dff7bab7f384b53518523593787e4a96a707f33e6f701fe5e3da6c4a78"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/d37e902bf365aca6415e0c30bf3ccd6fd213a9e18eb2ae7f9718b4d83fe2411f.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 13286,
+      "sha256": "f99e75c95bd601a4efc64f70fd74beab0e54d0d84f89274cd40b2d2e76fb11d0"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/d37e902bf365aca6415e0c30bf3ccd6fd213a9e18eb2ae7f9718b4d83fe2411f.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2735,
+      "sha256": "22206c7c0b26b02f4a5c1fbe23b943b17648653dcf158343e953c14c11a62534"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/d44d9e1fd43604401c19412e614bec12041d84b38b9740a495f7b4afc60b9e5e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 8527,
+      "sha256": "3907561643584e5773042ef675963db2d2291eabdcc3e44e690b5b3e519acc86"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/d44d9e1fd43604401c19412e614bec12041d84b38b9740a495f7b4afc60b9e5e.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2096,
+      "sha256": "9231a65adf344238dd37f5e0efd5cbcd02d550b2ce2c3fd69fe9b64e51d9fb8b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/da24643b6b1469d552625dfc4cc04e6ee0888596c3da2c19e1d09d9e12b8bec9.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 8973,
+      "sha256": "49955381508e3f981153ae478bdac0a30e840f51dc0fd383343278bb9f3ed3c1"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/da24643b6b1469d552625dfc4cc04e6ee0888596c3da2c19e1d09d9e12b8bec9.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2657,
+      "sha256": "2e74dcd611d62335341aef0dd553dae8affb68d855e418970ec293cabf49d9a5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/db4fcaa83c919792bf0f3b71f70f1adc4c66a78391be95bf95dca73738628668.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4624,
+      "sha256": "8ba1188894fada79202934c63032edfca86e56e855d013f70fc4f8838232f9c8"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/db4fcaa83c919792bf0f3b71f70f1adc4c66a78391be95bf95dca73738628668.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1366,
+      "sha256": "eb9e01ef4ce09dbc41441cfbac1c7aa75d9ade25db61b63e7c7ad9bacb863a19"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/dbc94304cb1214b7912c7c50c367fffcfab3aea01e7181a20a32b652c407f42d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 10803,
+      "sha256": "f6146764de4669cb233aa52dce4da361da6b2337a148cc2911e670bf518f8f48"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/dbc94304cb1214b7912c7c50c367fffcfab3aea01e7181a20a32b652c407f42d.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3170,
+      "sha256": "2eb4625b17b3d608dac2c4ae2f9a57855888986e6c9f8e62feda5b58eb2c4304"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e018f80f1ecd70afe4473e0358138fc59ea552471208a8042bfba1c7c3482c6c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 12079,
+      "sha256": "9cc1139d31eef37d040681a858f2a5d1bc5b83ea2a8bd396fd029cd743f30a8b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e018f80f1ecd70afe4473e0358138fc59ea552471208a8042bfba1c7c3482c6c.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3049,
+      "sha256": "2ebdd9c80f1c589e6359ae78030b5eed0844a34045853a60d7785e73597aeef2"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e0204d041e21620f4b79b343bf9505b161ae61daeca4f26ca12e412bec568f8f.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3112,
+      "sha256": "566eeb94538974678df550a480716282facb16f6aa95544c6ffcdc2486921dbd"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e0204d041e21620f4b79b343bf9505b161ae61daeca4f26ca12e412bec568f8f.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1489,
+      "sha256": "ca0c2ecd67f19b67958b868a21db65307380e3937543341d92ac2854ff70fcc5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e11e408c5cd66e030f01e56916c9379aa1fdda2e3e613372face03b13633c1cd.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7774,
+      "sha256": "085669e4ad8b7479fe8fbd86cef8cd809806c32889729be013c0dd21c560e52a"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e11e408c5cd66e030f01e56916c9379aa1fdda2e3e613372face03b13633c1cd.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1775,
+      "sha256": "37f28a6194ca159c46839437e6041ab848eb8df8c4c0f46c3d8b492d91ce4abf"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e137846a51cc92e794ee4d97f0e2a59be48780b641bbfae82a1f1e6acaf15ca5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1582,
+      "sha256": "34c7695acfc5b36c09615c3007097d26af5ab492f496d73c4d38d575af5c6758"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e137846a51cc92e794ee4d97f0e2a59be48780b641bbfae82a1f1e6acaf15ca5.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 384,
+      "sha256": "ef5741c46c60e17d1869f38b62988fdcbf63aae9df5eb56cc04e7f2238340870"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e185335581ee82b8bffda050c0b44630db3bd07fd89f3fbffbeaf84b9fd7bcf2.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3508,
+      "sha256": "69c96e2f3e1eeda76c570855529872fe3fb20b98c02c78099ce3213b25e657ef"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e185335581ee82b8bffda050c0b44630db3bd07fd89f3fbffbeaf84b9fd7bcf2.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1752,
+      "sha256": "a55a7046ad45191642f50ba20866a2b8f9964f891f470772a1c5e68c259f004a"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e38051c174df4f15e7b7c00c7a8377ea437ab1dace037abb8eb2a2f50122f781.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5827,
+      "sha256": "cb4ddabddb17688d95f84260d6844d749536163aa8a33970f3dece6477cee669"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e38051c174df4f15e7b7c00c7a8377ea437ab1dace037abb8eb2a2f50122f781.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1722,
+      "sha256": "e38f3c7673a5764a346e3d29110131ed735a896bf6d8a376dae1ab9b07ee3316"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e49bb520f4d13b5df869ab5b48169503896b00903da8edb1a03620041d6cfa55.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1578,
+      "sha256": "5a6ab168532a53f901437b3bc24aa4df67c970116584c0b5bf097baff3df98b7"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e49bb520f4d13b5df869ab5b48169503896b00903da8edb1a03620041d6cfa55.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 462,
+      "sha256": "2dc91a4c0e9ff44c78f570db315c77f259cf919c0180e064cff8b9e1d8dfa80c"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e88d220df8f32a8b84f0c9d8a63d2630238438faa5c0e79a299d6b1dfe35372b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4405,
+      "sha256": "74fe1a41720c71211f751d578372743b0a7ab2cbac1f8180ca396953fa073ecf"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e88d220df8f32a8b84f0c9d8a63d2630238438faa5c0e79a299d6b1dfe35372b.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 976,
+      "sha256": "78f0966abe33273185223234a5a4718914b8d5feb5557655e9a0c10052ac0abe"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e99fccd787408f602f8a3b583e9f06afb16b884e45d6fa432f6df6ce57160492.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 11472,
+      "sha256": "8e1838abdc52d88680f394817d29d80b3d2918eff04be3f9eb655a999c3c3594"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/e99fccd787408f602f8a3b583e9f06afb16b884e45d6fa432f6df6ce57160492.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3199,
+      "sha256": "161a5b1fa1ee6630dec772f814ce590a4f7371c21d4644b3d159d04aeaad30c5"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ea43d88c14b676b2b01df9ed0700d51563312dccda13fa3a3e5fb2a7cbfae7b8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5873,
+      "sha256": "1456779758b9aa5b8b58462b1a81c58a38a1689f2018d692b0abdc42ccdfed10"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ea43d88c14b676b2b01df9ed0700d51563312dccda13fa3a3e5fb2a7cbfae7b8.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1260,
+      "sha256": "2db83e552e78977911d719bdf6e4de4fa12db7cde57043de01aaa9319ce61244"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ebe86e2fc5bfd3f12dee15040940bd814289fd932b8b5b0dc14d39f14c18da24.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2351,
+      "sha256": "326eba202a174c6fa54918d6090c6c2fd43cce8fd51a58bbb9e74464eed6c384"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ebe86e2fc5bfd3f12dee15040940bd814289fd932b8b5b0dc14d39f14c18da24.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 546,
+      "sha256": "8d32ad9bedb4dd6ea3ef73d8cfda48097b797895cb37dab0e809f323d0b0a476"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ed5904d54127b81e391a19b592940a56dd1028b283aa64e782454a7dc87cb763.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 15207,
+      "sha256": "2d500745125a5245dd8de29c8e65dc00e8551ae52574d75661982804abaf3701"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ed5904d54127b81e391a19b592940a56dd1028b283aa64e782454a7dc87cb763.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4693,
+      "sha256": "b32342617283073eced5c8f03280a99d04d0082ab0c050aa3cddbe7687bf0537"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ef0fdf4304185c9a3bc25c53fbc91a0debb549396ce23cbd935a2159bfad67fb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 15673,
+      "sha256": "d44d548b50c155b8dfd1773553b028e0cb5159815176e6fb6250f0be28236062"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/ef0fdf4304185c9a3bc25c53fbc91a0debb549396ce23cbd935a2159bfad67fb.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3877,
+      "sha256": "8b2845b5b6fe995532bb230383109c83d5c7f8b2e035775768db45a0e07dea2b"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/f4009ee7e2d340905f745a987abfcca591566b98c85980ed73d77f6cefa02fca.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5517,
+      "sha256": "745e0b969b7db79cfee4c90836150253d3114e330a01ae35a60953a12be00164"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/f4009ee7e2d340905f745a987abfcca591566b98c85980ed73d77f6cefa02fca.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2704,
+      "sha256": "a77947a522f5192849011c12cf1ac2cddaaadd249564d548c173f72985837b03"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/f527a417d8040630a965b50d4538ee39d8e1a3bc233bcda6b83be278c52e73b1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1862,
+      "sha256": "699469c84619a86baae25f8f11b918c2eecc6274a230827c99a7e656f6d09b25"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/f527a417d8040630a965b50d4538ee39d8e1a3bc233bcda6b83be278c52e73b1.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 815,
+      "sha256": "cba43ff2f004cd9be4ef4531185a2c7b0e133037bcbb119f622e08b84cdbf3e8"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/fa71ef26238f0be073c24910fe77f15b8219112a876702774c0f473bf9c4985a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6522,
+      "sha256": "b183144631f883610c8d3ddb644956248ae1e4a132b5fd99e76879e68e6c3df4"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/fa71ef26238f0be073c24910fe77f15b8219112a876702774c0f473bf9c4985a.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1743,
+      "sha256": "998220ed9362c384634147b11e6fc9f488bea7661aa92c07740f79ea20a88d4e"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/fb98e0a413b7b044fb6648a4cefd304671be1e45f72ff8f966ef8ae39e362388.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 16323,
+      "sha256": "677d1ebecf8c897651b7fd11d2ccd44c01e301e3d4f6cd6942666815b063d47f"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/fb98e0a413b7b044fb6648a4cefd304671be1e45f72ff8f966ef8ae39e362388.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3499,
+      "sha256": "06fa4e7420297f44c483de836c7659900c66ef01aa34cb7dedfb626385f9a6db"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/fc73b7a6502ab470f3185a8f8128be7ed254f4cf027130a5d59dc76d477a194e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6202,
+      "sha256": "73425795b7a34e0039d078d8cbf46f261b172f87e90b6022d6461bca35ae869e"
+    },
+    {
+      "path": "outputs/current_run/contents/profiles/fc73b7a6502ab470f3185a8f8128be7ed254f4cf027130a5d59dc76d477a194e.txt",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1370,
+      "sha256": "5096e4a00fe2dc3cf29c4fac02b46f247a2909bd6c6b6559351041711f8b485c"
+    },
+    {
+      "path": "outputs/current_run/contents/requests.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6158588,
+      "sha256": "c5c9c4833185e053a9539ffa81560a023c6b0f69df6a63f56f88673ec975891e"
+    },
+    {
+      "path": "outputs/current_run/contents/scores_all_ppr.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 874083,
+      "sha256": "4fb6cb48402ed25bbf65a0c0fa500ec12c5701ef25c5f2ade00121d4fa4dafda"
+    },
+    {
+      "path": "outputs/current_run/contents/statistical_significans_contents_test_ppr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1800,
+      "sha256": "57d548a14bd721e2033128b260ef820f90cec924de2ccf70597e04a6f2d10ff9"
+    },
+    {
+      "path": "outputs/current_run/contents/statistical_significans_contents_val_ppr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1227,
+      "sha256": "e1bb9ae641e1fd6e9ab12eb7d6c7647a58f2d1ecfa4453d98e5850351bb518a0"
+    },
+    {
+      "path": "outputs/current_run/contents/user_profiles.npz",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 453134,
+      "sha256": "807b7853225dd7ccbd4b8c5d7f73ecd1352818635cda375f9e8090860f1a0893"
+    },
+    {
+      "path": "outputs/current_run/experiments/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 10244,
+      "sha256": "47912bf777bed3f35402b84ef59321be31d5fec18f18d8f0840938291431e836"
+    },
+    {
+      "path": "outputs/current_run/experiments/00_minmax_80_20/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21294,
+      "sha256": "18985c30bbb4408ef788981f8bbbf82135698f87f53a8b0927e30bcf917e0d0a"
+    },
+    {
+      "path": "outputs/current_run/experiments/01_minmax_50_50/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21300,
+      "sha256": "4bbb4479b202b0ca02be9f0fed87846364f8d37ce099c94aecc3c3f6e79e3b1e"
+    },
+    {
+      "path": "outputs/current_run/experiments/02_percentile_50_50/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21323,
+      "sha256": "eeed1619ded93d70df80b61a95e3f507e07f9e4e4a25bc63a9388974cab43095"
+    },
+    {
+      "path": "outputs/current_run/experiments/03_ppr30_content_rerank/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21383,
+      "sha256": "f083c0f69637fa025d6f39558cd2e9d497281f2682f15a18617f25ff0b345403"
+    },
+    {
+      "path": "outputs/current_run/experiments/04_ppr30_weighted_80_20/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21361,
+      "sha256": "a30b4b51e42e2743142e5ae56055007720aa484bcda63e46790ff25e3a73e6aa"
+    },
+    {
+      "path": "outputs/current_run/experiments/05_ppr30_weighted_50_50/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21367,
+      "sha256": "9307e5c67e940810c3458ade0dcf95f52fe6f216c691ff69c061f4eb23133616"
+    },
+    {
+      "path": "outputs/current_run/experiments/06_full_weighted_80_20/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21197,
+      "sha256": "fa690a27f302d416ebf154c8b97b8b7427e6165f7e08f2a220b907e474cd6f20"
+    },
+    {
+      "path": "outputs/current_run/experiments/07_full_weighted_50_50/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21208,
+      "sha256": "cbf1a9208271b44ae252d411eb799d808e4400efc963d69b35b87f91bdee142e"
+    },
+    {
+      "path": "outputs/current_run/experiments/08_union_rrf_50_50/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21350,
+      "sha256": "ccdeca075009284dea4e06c2ec566ffb578f2ed6a7d247c509bb213bce503965"
+    },
+    {
+      "path": "outputs/current_run/experiments/09_union_rrf_80_20/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 6148,
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3"
+    },
+    {
+      "path": "outputs/current_run/experiments/09_union_rrf_80_20/candidate_scores_all.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 521837,
+      "sha256": "4ffb9fb3dfbc4dd73700895302cd0c2177bf2a46755c5be6652ad8e95a42cef9"
+    },
+    {
+      "path": "outputs/current_run/experiments/09_union_rrf_80_20/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21334,
+      "sha256": "a4ddbbd9ebfef838fe5fba06a4124b7b8f36b4c3cb52c534e31598a8e615b15e"
+    },
+    {
+      "path": "outputs/current_run/experiments/09_union_rrf_80_20/hybrid_top3_profiles_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 369110,
+      "sha256": "a708d8acb830dd265adb916fdc33931b151bc0299ee7e2cc56a7e13fa9b58bb3"
+    },
+    {
+      "path": "outputs/current_run/experiments/09_union_rrf_80_20/hybrid_top3_profiles_val.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 253675,
+      "sha256": "9414382d2463dc7628bb8bdbf131b24304d8286e080f4ae473e09aa57ab26443"
+    },
+    {
+      "path": "outputs/current_run/experiments/09_union_rrf_80_20/recommendations_all.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 134723,
+      "sha256": "f6d6d82cad6f8c0c67d9448dd3f0fd8eeba87378b77206b38552f4d40d4450fd"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 6148,
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/candidate_scores_all.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 405219,
+      "sha256": "a1830210e6bd84ec10a50de19a91a1c5c37fda239872e83c9af4c3bfe90856d7"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/evaluation_all.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 21337,
+      "sha256": "98ab61ca8c1afd2feed795fae92760306010563b2c6e095c87d0f221bfb0d76e"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/hybrid_top3_profiles_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 356997,
+      "sha256": "0aa3957a83a442267c3fafe695b450776ac9acc344e084177ce6aeebaa348688"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/hybrid_top3_profiles_val.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 236006,
+      "sha256": "fdc731db1c7d4f4b788274bc66cb5a9fe2496e08dc1694c7951ef73680046d2b"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/ppr_top3_profiles_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 334286,
+      "sha256": "ece5df5086bd03c94f27e5e90bf3bfc6d053610c3f9e7216eed812e13fc74efe"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/ppr_top3_profiles_val.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 220398,
+      "sha256": "712801e68e238a19492789a357eb19227b5b8b24272d781c4718027d85187df6"
+    },
+    {
+      "path": "outputs/current_run/experiments/10_ppr_only/recommendations_all.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 131692,
+      "sha256": "8bfd4c2a8d955fd1bdf12f404c4d91b720419de44de2bfebe39f6cf586edabeb"
+    },
+    {
+      "path": "outputs/current_run/experiments/comparison.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4186,
+      "sha256": "e8954011db8a87b4ff6ab10cfcee9d7d069de85066c6cb8aba9d1b003cd5df56"
+    },
+    {
+      "path": "outputs/current_run/presentation/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 6148,
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3"
+    },
+    {
+      "path": "outputs/current_run/presentation/experiment_results_all.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4120,
+      "sha256": "5394e3c7b188fa70f917c5282e10e30bd038bfe0b36f85eef31cf2990dda4556"
+    },
+    {
+      "path": "outputs/current_run/presentation/experiment_results_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2100,
+      "sha256": "7519d622afbb04cc9ca14cd41489e0705800f931b64c0f7c656b7a6a3341967b"
+    },
+    {
+      "path": "outputs/current_run/presentation/experiment_results_val.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2088,
+      "sha256": "97d2672a633a08c27f139cac6def1b2d69748729055a1e78f0c189b269e51ccf"
+    },
+    {
+      "path": "outputs/current_run/presentation/good_recommendations_5.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7885,
+      "sha256": "1d58c606ef3acf2fb0ccfed011fef99394b475a0bad3cef83b903a177af0cc5c"
+    },
+    {
+      "path": "outputs/current_run/presentation/new_target_hits_at3_5.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 493,
+      "sha256": "47b08f96430ae4c60c4a426d3f0a74f5577ce0bc1795201a230a0b731ad573d5"
+    },
+    {
+      "path": "outputs/current_run/presentation/ppr_vs_hybrid_5_detailed.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 59638,
+      "sha256": "20625a470d6720cf74316300ca62bf081204260069f46d9a000e299db1d7d299"
+    },
+    {
+      "path": "outputs/current_run/presentation/run_manifest.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 637,
+      "sha256": "d5738409ffa9c95d97b4e594473a2e113821043e3da70798270787f214ff6e3f"
+    },
+    {
+      "path": "outputs/current_run/presentation/발표용_분석보고서.md",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 13791,
+      "sha256": "42c47c758ab2a0d73b562cb94766525f2b5b1aec1bed543f3796b01104f870dd"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 8196,
+      "sha256": "7a51dd16778cb71c231863dc654ae85927e24c33356d9a13b4ab0ef88621f829"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 6148,
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/evidence_test.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3102642,
+      "sha256": "f278756dbbf103efed3cf88e12bac9f654ab25b7a56b38dbba2b3f609969b45c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/generation_log_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 28055,
+      "sha256": "285af48e0c8b47fe49088a189d8fbf770579b772fa499b15f73c4efea55d3774"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/00c7752c34c5ce7aa6e15ede3b53a72a913200aa548d39ac5e343f73cda3a8ef.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5574,
+      "sha256": "bfa355c485232133f6b078372e3998491dae333bb4f2e1a91c3cd7f325799895"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/00c7fc5bed867633eb34175b4c1ee32da71b14602125c399412c83ceae9adcca.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4816,
+      "sha256": "30483728186d6e51724fe97e7bc4f9a59f0a016d65651a6b3870151470273dea"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/03211451ab1054f87c9494b4ada3cfb874dd1fa6b04a3658f311ad3f2f82dd5f.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5177,
+      "sha256": "61b21b52c09ec1685f1de69d748829e1a3bfe72ea35766dfa3c29fd2edad4ad9"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/04b9031d994c2775e04acae2e5fbe43b03efe689070daae6e0e113c87dea3fb6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5855,
+      "sha256": "542553cb43b7bd8dc8518294b6e40e5b635257dc31c1b73cdd3fb25b60842df2"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/05e761adcd5c4a0dc10ffc1288a70479e7b111f69861b253c6a1e98b6b2a94f4.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6203,
+      "sha256": "67cc7d6026cf503b44828113a22fe7d0f4c29684c35dbaab38ec6f7cb1955b7e"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/060f7f412bc6cb1d186a4ab1690309dc8fd605d23b6063f2d58fd8600ea7b8ea.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5372,
+      "sha256": "42bb846fc8c1971ddea90d959046c4e6e969fc59f39f05acad68b69cff0298e0"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/06166314ef30f7a923b6fdf677155369775e6f4e0ceb5b6b64d85cc2df9236bc.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6524,
+      "sha256": "c036325acf65d7a8af6b1e7567329bf7f2b4a8358dea61bf930b3ec590515b2b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/0b19437e417d83ea4cd8ddc381ea68b7fbcdfab1ca1c31734a5916581752f493.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6081,
+      "sha256": "96b7a394ffc5d5bba6cb8a2e72ab2993f38a19d469ecf10d68fdcbb332f727e8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/0b1e08133ef89834dc171aa42a782b42a63d2f61ed39030296d8cca60382a7c1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5363,
+      "sha256": "f95fa3166069155188fad3e7c4f2a4708f288a22c4a673893c45972626638581"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/0b9f5c2ea98f23df3d29f5f4418f051cb67b9b17ee8be7949a4b64971ea2b709.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5787,
+      "sha256": "5eea49c6344e6ef7e29d474e146a08e1214c22455a56d9fa33e06ee7656ccc94"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/0da566691a81de7664620df5074efa72e1b9fbce2afa316a2ec1e5ee463aa402.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7305,
+      "sha256": "6a0ed86d2ccac89eb05963b556e608db0dc9556c0185d0f126e57587bff76d17"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/102fc6a5bee25b032674c04a122cf4412a366389d270e41fc346b52c73bc56b8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6644,
+      "sha256": "1058a94392422476e937e716ce6fc638ffced92ada03ca565826e96f73a71951"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/118f6e8784554d8bff6f9dcc780e7022604c5ed3920dc99982b88def0e81e769.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5484,
+      "sha256": "981bb3af65d4d57d6c6961dcff8f35b3f4eed19ab932468b6522c86d85a15500"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/13be2c9ecdb4f2ff56fd1bf1f5442d0db00a5d1390cd5254b4d536abcfcfe71e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5968,
+      "sha256": "d7cd80e8ea9d2bb2c785892aa7999b667134657cd6128a2604839a7732d7d16b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/1862a875b8ea533fddcfdc4c47a6ac2e305fa9f34f8a8ae56957dfc7d89152ee.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4956,
+      "sha256": "f544c359337e87bf88acd89651af671f779aa29bec4b5233eb8d5830b462df48"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/186a2f7cd3231fb204a5a754cbca297189d9c94585e8df0fa1e60a9fd73ef0fb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4941,
+      "sha256": "2bd5c733256cf9d81e4284071646e85e1124e86df9011d130474c56d3b896b5f"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/1ab4ac7374e80681483399dc9f4693dbdecb4516c6b3dcddcbb99b325b6c07f3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7153,
+      "sha256": "08bf4911d9497a42f34f5360dc53029da9975e564b2e0104799d5a3becf4c936"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/1b313312dc3fe83b7255cca39856efc9928872dc893c588b06750c63fbf9ee77.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4864,
+      "sha256": "e2a5bae5841296bee7e9625f53917deaa3d42dc1b4d0e2fccf3243015432aabf"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/1beedbc79e40414b8b22d6f706e5fe87a88555adaf8c8aa57f2f5480fe21c4bf.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4882,
+      "sha256": "631872379454816c7bc1b6ab71d676585189d9acbd3e0ba2502cd5b11bfbd970"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/1ca58f9348fa15768ef382e76122db8111d4b59ecad62891b71185e4bf770de3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5220,
+      "sha256": "26f4ae4048e05285bd1a629abc1297b59c235146cf63f19a2763e05827faa55d"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/1d5ae69c7e445b11846a33530d6d64d312780cde5be6556e876d5804142f2f44.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5508,
+      "sha256": "8b3adad8582f92d9fe86c2a4213af2be1703ac07bfab9a2b09e3aa3f0192eea2"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/1e992195142b6a5806c91142d3881d1447760f25c59f1370dcc6984f106e5881.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5950,
+      "sha256": "15ba4a7519baf99c3b2688635471b3a5221373be2d4b9557db5ab74cb5d3c1ea"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/21909a2daceb66e6f0ede5f63bc0d8f039831395deeb932f19b6e7d2e40095b4.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5142,
+      "sha256": "8365a7b7ba543a0e1e405b2968854ae45ca0d16aca4bc2567c3922396aabbd61"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/21e6866550840d8c4adeb770731ad6e1ad733de6fa29c4c3fa5f60123ef630f7.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5282,
+      "sha256": "fe67402558b4ca0cd75cdd1929b2725cf02f3661080ed47450862dcee1690304"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/21e78586a8395f199127aa47f483bfa66890a52b3a9d79f03f4fb6008fe3a550.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5710,
+      "sha256": "1acc4f8c01820a17de6e72dddff77e61655724ea7c622195af7ee3105e39a4cf"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/22264bda22490a400cd9d8d10da284a6550a6e096defd9566c7de777c6d73e6b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5550,
+      "sha256": "db2a6ca16196285d220e5a0be73d1e3436440fba1ba14a91380f5ef4d154747d"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/24e3ffb8e13fb6067e5b769441aa7de467e3158970de1dc43202d071baf43890.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5080,
+      "sha256": "9471854e7e71eaa016768e135cc1571652d9bd2bb9d274f15cf08733c14a0c6c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/2571c94b0497434707ff99d72bf16f20c5781a62c5ee325f3761d5446790ba88.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5371,
+      "sha256": "84e266d3087409eb992631bb4c33c1bccb0e4be3234f3aac824db8f7609c66cf"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/285c84f44309390d898a19778eb123b75cafa75c69130ef5795ed1d866c43e0c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5561,
+      "sha256": "d323e5111da33925aa3c5917ce7e63a4391e0ed8be5442aa7fa5b784abe3f41b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/28bdeac4b920891806d8a8e0351d884e2fc7cd7e5f0c57e0fa4118b28836e104.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4858,
+      "sha256": "9dd91fa06114ffdae47ee893c38ee88073cd3d834c1b43a3fe6754986f954200"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/294a29db34e9ef60dc47d8d518bbba5dd1156f35ed8bcb49892976af8ba8a9ee.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5574,
+      "sha256": "1fdd739a69c21b2670c64cfbe80155c020f4e3bad18d14285643713d27c0eb8e"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/2a9cb1811a2841f5cc3ea68d75d15330e1ffcf507a124520bef51480ea4feb6e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5011,
+      "sha256": "b74805c6f6781cb3c3f9535327ba37ce2c335e72ac7047d03927bc3103365fc5"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/2aee128e66eec498a89dc2c7ccf1880c21ed7e11da9222063866d545b2125df8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7031,
+      "sha256": "13d01e290f6d9b2e4234ed31be9ae45a25f4ae3abaf03b3ea4a7210235dd1a27"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/2c3b4cda0cedd3ab3c10864d36d581863589113eb65c3a3b71fc4c2b6b800256.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5241,
+      "sha256": "0d1445d7973ed809db6c86356548686641dc61fc721cf8b70d38487e9b1da6ae"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/2ec253c694b91253e71b97c90661d842e99503771e2af98616adf331e663b8bc.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5551,
+      "sha256": "dad096a0e236173637ce36a198df85a84ad7e3bb6c967de1b5978fc171844027"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/2f835b23a8b980a1bcf249fba3642bb4bd3c2dd3985aeb080c2116e5180e9519.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6332,
+      "sha256": "9a3ba242670ab652093e327756e20f66d0d8d9192ed584a20f3c1fea16030315"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/2f8d5b739cd95ac8d8f9ec048be2d422908d1ccb556d2a6e07d6149fcf71e002.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5743,
+      "sha256": "5e5df20a7df314f4d02e558ffbcaf4db686d6638aa5bc25b9b0be81b10142829"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/304fbe6942dc125471d51b06a1669cc2ac86e93144199fd10a25d1de91591ceb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6511,
+      "sha256": "0c015b6f935f89e92ad42f1bc415363abe24e75bf2b1ce6456878da1ce33cc2f"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/320f3af0144f8e6e2bf727d4d76b3a319c329332a1dabd41cc5bc1f0f59b2225.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5642,
+      "sha256": "d06b8521e99f381cde3b303b8991e7f58b82171148d2e5d3c2c1dfb5fd1f369d"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/325366fc82693dedab3e5106d2714973e00bbf9b51fec5d699b5aea85f63fe89.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5434,
+      "sha256": "61092c9f111574881593a5f70262c9a027c17e76a0509fe256337a82e494317c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/34fbfe3bb01b9105c4e0928b19d78335ea97463335e9df4750a3d7832ce6218b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5801,
+      "sha256": "cc5e694bb46d977530b59e241adba87e6d2e9ba72274ee0279c013797d839fb8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/35271ee99a497630bdcedc80708d9e1258fd3896d1c7784815b6b81b506b94f1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6471,
+      "sha256": "1241bcd37a8e918a321d125ca16eb4eac2ad4a297857a75900ab238b57bf3199"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/36f77bb19f63f1e240c02df393dde5d667078c93684833cfd99add9eefbe5ba5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5524,
+      "sha256": "c3f558bb8f68cbd09ab5128ba3c40a191c2bffdbb06f3dc7cceb5c343f32a41b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/373241101c1dabc161c9fa657583307fee88f4c1bcb9031fcb1099727fc9ed95.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5692,
+      "sha256": "27147091ce88a5555dd61e2f71ce6718c6a4f914f75b2760745fa3732843f2fb"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/3844a4763397f5b6f3036b5f5cff26418d6006284c82a44e86aeab55569d1661.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5262,
+      "sha256": "a6bea8209e3541c6f249812b1a432a888c292114e3cc0bc85a60816145edf83c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/39e6f92177b87b0ee1837a936304a28e8fbdcac82565aed265b0f6bf1402ad99.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6294,
+      "sha256": "6cab80f877e5a706c1b5732cf67df69c1c4e3c37d5b960ce72fd360161f1b927"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/3b435fcb5ab5ea32cef8c78618295b1d39b8dae7a79eb00acb4ac6013bb2ee21.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5446,
+      "sha256": "7f2093491f954971bf6ae48138975e69251db0dfe967abf6738497ea9111b504"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/3bb396a75e287b30841186be1d4a2621b3e8cf1c28d4f8a4a1c30c31455034af.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5679,
+      "sha256": "4511453fea5f6516885c022359220984c0778a9a4382deeda97476371a6fd504"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/40658869a179e46bf29ccf03fe226377c74958f483d480644db7de64f8ed37c8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5828,
+      "sha256": "c3c4353434b369d0377acc81169bea49aa50335a1127fc6a8b1a9d541018578e"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/408396504f7e61cf458bb50a8e0031af8d5daa22918f4a72bd514d177b68091f.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5418,
+      "sha256": "d0d27eb230ccce98404d00265b2cbee17f7378513c9097e7ecf796ed6fca82fb"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/414589a73b1920f05864a221f1d8b5ecae07f4a7520a3516d9e634a3fb008af1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5296,
+      "sha256": "8d15a35e66a5b7988034dcd3eacd76bd9b95c2a16781a0a8d2f8630d0251452b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/42366270211a82a785fa10611a8ee8cd3d85b2ab489dc70372bc318df44bd2d1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4615,
+      "sha256": "4c63367643d284fbbbe80b3876b0a0dffeda9be6ec8665ae461e36d29e05c971"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/432930a1cccf47db8f020ae04c67ab76197e67574793209df416ed282707c035.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6284,
+      "sha256": "8776aa1f7bf21cb1b5d26526f3d7944268057a517cf614f7c0840caef15d6679"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/437a58d42d9b162af8fa5f987abd6068c1b6e398c0e7aea2be6a34886467d3d5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4747,
+      "sha256": "62f07ff41239e1fad31567f07a27c7ba0caa023a6b0b4322411c20210612c2d4"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/44e178f542fa4f0213a8c14383f34a7a147f03426bd216bc53e41918a859ab34.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5206,
+      "sha256": "c78e535906b4c59fbaab51d3e4c4b6c0cb6191cce2b1e694b9e35c77c15d011a"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/45bef1aa6c72e04b88b53f35bd8a279521a5d5b9d696e1855b47f3f6c8b8ebaa.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6428,
+      "sha256": "72f67d05e21ad541289a9fc6ce482fec6a5765147bfc4755f7356cd89fd4a385"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/45e65bd8ac6e9fa4ebdba092ff1504d431fa455848db3e776923fd078b84a6c3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5876,
+      "sha256": "476d8d62b7c512a6c7db02e091bb3b2f865910948d08aed4fe6cfab92be0a2ac"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/4647b81a490cb2b68f517c197b2b9ba714b341b01979dc6037cb2ad2114a4298.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5615,
+      "sha256": "86a50e8621d9aa882fb64d70c2a9de895ddc4bd7a252cb63a255a03af3b5f1da"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/4c100193f1c7eacdbde30593d05128d70c1c866a8bf1b1171c376509677dcd81.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6379,
+      "sha256": "e95d61dcdb0fe7924ca7227765dc1b4f790aa39feb82e68e009354afa0123ebb"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/4cac19bd3d4e7082d7d287b87a0dc4f1872c2fe5fecd3ed73ccfddb5f11989d1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6113,
+      "sha256": "bfadceca9c3f1c2fe61cb8a22b7a8fe0a9a668c9729ebf629f8867030cb47d85"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/4dabc64ec7779e15dd33a841f6c462ee79561f4c73a6fd989c80a6e358b8b935.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7423,
+      "sha256": "5d3cd59a349875ca32f619e19e22d9ffdc648d0b1d978bacf9c208524136f3ce"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/4eacb4bed0e09475e0cdd0c7a33a4d9778d5d9429816bd590534ced1f94145a2.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5925,
+      "sha256": "288164010d1e4fda56e9447e482fed46acf0d400c29f7cc1f3ec9d8d7ea591b8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/4f084d6726e44c23be56f44a4ff13e126c4f5cc000b610268d7ba620c409eb29.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5528,
+      "sha256": "7c2f9cbf5f8939acee7b7d9b03c82c30b2c641eeb08a0220d5b459f407655962"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/54e40f893e739f3bfb80a212660f9eebe3e68297896a77d3703e4b85af7da7d5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6154,
+      "sha256": "6a69bfdf2565ed0bc8633a5db6ce78ee27d2c16ffa46d9704aac0ff6df9b350f"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/572a18b2dc9b079b71586b87d5e935ab556b9436d69f176adb8135102263fb0d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4997,
+      "sha256": "66d828a47ec9fcda7818b76749ab6b92ddd8fa6e2e3e5342a6cdac9c9127a5f4"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/5b09cd3c0032f96a38fc614eac117e1e09bdd875e62889c732a8354014eb3a5c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6244,
+      "sha256": "97b654e12871211cd1cf8a9ed95a0e491952031438198deadb02b81dfa1e87a4"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/5baf7068b37b9f94b6a832ae731d8245ade9369acf008a75e7d2423b025a9953.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5307,
+      "sha256": "c1037dc29fa62e3c2e366fb8482c7d3b06f9372f300e01db15eb3e65d1c2b6f2"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6241657afeca6caf13ff4cf04557a51c29803726d70c4ae3dcdf1a28ccff3fb6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5613,
+      "sha256": "9dc26650bc7b8567697df519acf7768b9ccdcfca4f59936ca5901f46d1e0b4c9"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/636e254319b1cd338dc185fef5d8eb0fd586847662d9a54bf57317bc6af2b15a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5711,
+      "sha256": "aaf7f176da4d6047df017709b193e5cf59439d1688b042c594ca4a6dc6eb085a"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/65839af66086cb87205ef6a32e2c9cc7013e723f2cb1db40c8c909f66369f1da.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5387,
+      "sha256": "24e3de1430c9a9e87465603b5a7677dee53a1a353d0df07e9ca7948cc29e761d"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/66f7f7ffbe9f5ee53356c9d04800fffc6105ed1cdee41085a30ed0e85d5c8fba.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5296,
+      "sha256": "23823353b488751552999be97bb21e926c728484db5b1865b018145645ba38d4"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6740e443f35a77661aca680dc1684c73a7cb9cbc244d4f4ac9b12cbcec168c00.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6296,
+      "sha256": "2b0b60c48f1fce6377e0ebc9b2f2554608cffd0ddd21393f46855af314d453b3"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6756790393d2e813080933fcf0eff117303c0fbb71d9c1ca1b7b808b3f82b92b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5541,
+      "sha256": "2e48dd7acf9c0c0716db2c7fc7cac89a0835c86456de74a3237c515cc737e252"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6764be18ef73458a8bbbba1dcf9173db994afa00da5f883d513d1539cb605d81.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5611,
+      "sha256": "d0a11239cb840877727c0bdc2303133be9b95e7505338df4533060bc9b07db22"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6774026f9acaec4ff69f7703890ee1c829e17308526a770c8cc08e69b82b52e6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6274,
+      "sha256": "798dc52d826ab0d00967dfdd7ae7c95df24e3f86ef2df09c033e11703e8dcc4c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/68b49f173850dd2925f5ba750e3ae7126f74f3bd48e236f4a22925d55dbc6a67.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5885,
+      "sha256": "70e4b78f04318daca489d688ae092ed00afcbfb2030b73b57a27045b42829406"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6a6dcda18ec1d519867aea6502faf45b05ac5dcbd11a575f4197aa5828b68464.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5708,
+      "sha256": "a649e4d2089a686b1872d6942e7b65ff0baf55c64af7a5b8072306793dc7ac4f"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6b02cf1cb708da070c6c380dba6446a0c9925b61c24af36eb807abf190c41c17.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5585,
+      "sha256": "6fc74a975306c5f724a1c1f0a5d64070689ccb16a754716fd13523a9f4037eff"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6d56d797ee29cdbe1d52cb42c23d4fd43112c048a8b348c35a23892cf3ab2c16.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5581,
+      "sha256": "42f76a54ef76473430fec4eaf8c5360e2e678bae8a67f6e10ca06c7214daa042"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6d74bc15e6ddaed2146de4190f5fcf3fba0c1dd14435c89325a187552a632e7d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5967,
+      "sha256": "f17bb7e6e3e00da5e70f2485c95661456154620102befd5657bd4cbc9196526b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6e192c143363855effb18ef9c60a85edcbc4ffe31e894317bb9f01c19a74e7d7.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6215,
+      "sha256": "bf2841e738eb4e51e58684582c4154f8982b5dcd1673bae4d8fef97a5b9caf28"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6e38fec12ce9afd089e8f22a4d432bbe8a9d3d4a3db0f37e0824a9d4a0cb44b8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5676,
+      "sha256": "ee3570da2dc733ac4e81fab84a082cb5782cf7e9f6ffbbdd78ffb0f41f29b055"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/6f7f9b08bdbe72adb8e03fefa5a1b2c1e6ba5aa8a1165a113820429c535a545e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5479,
+      "sha256": "2f59c5ac725b3c0a58a8fad831784f3096cd498b35d1ae70ac6aaf598f47cf23"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/71f324734335e8ae511f6dfb18482c15aaf632fef7281d06b149a85b9c8d3a48.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5540,
+      "sha256": "6f51ca9c9e34852921eb296a854f74dc22fa978f78220613466506a509a39ba3"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/72b75d30ebbc86285a5fb663004be81307efe0706152981039ed91b2b117691e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4784,
+      "sha256": "3aa2c5c3107e4c2b3ec87d2f9238f9cc4c84904082c2a86410f73d0253d92aae"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/72c80c3890befcee95fc5e0ab967d6cc01a3ecdf9b7b1d1701583da48962e7ec.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5261,
+      "sha256": "095315230cea86a145855ff2a3a47364a03d144489b2cff74fc6edb0028a7ab8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/73608154422e12dbc7ccc2e8bceb79ce87bc85f3d39191eaf4c99feed7fadc32.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5164,
+      "sha256": "28bd9369c86412781f7d68b918a3f6558cb95021b6043adb159b65671907b55b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/758816cd93557e1559e6bb8964039d1bc959987d141c10a59fa5d5e76d639ffb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5198,
+      "sha256": "2cd346759a23258de0cc983bc5d0e11e1a8511a71228fb8190428d06c0584419"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/75983903d2cace3a7093b2c78c2b36d9cefc57a2bb788eed9cb1413443290a45.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5407,
+      "sha256": "5d32a43a6a9bec270a097f604ed6c5f0a96c73f4f991ae83429eabd311726169"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/75a5396ed64d285f59000574eddd80efdda297524c5f4ae24b23a499fe51f2a9.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5030,
+      "sha256": "477c627ede4bf69247bd2e802be9991e234abaabfd038d1711d9ad5efb11e561"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/76976eb59e2133947fdb622543b58bd373092d456825a7dfb2375c672b8fd6de.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5299,
+      "sha256": "a743e150293de7a749dcb8e1994516510e8bd77e55e71417a5c8db266f7b4e1b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/76e199fc18fb3ce828d69e4613366312c30aa7215d3fc6dae705a16e5ac6e60a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6102,
+      "sha256": "6debda477f14a8b62a89a8aee2079bed0b93e2736f374bfea254b552dc3249eb"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/76e9f157018bbaf5309f00a39ad7b415963367cad6df17d54f80558b6c1878be.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7805,
+      "sha256": "8977c8d1e5a99755d7eebfaca49ebf3bdef16d3d0917e00e530b244aebaa19f0"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/775d119781ffe3d6aacc1be05eed3147385d638994644614a2bdf2313e6518da.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5359,
+      "sha256": "bb425675a6ba13a7b34f97039f63b4233c3c15f8cf97fe6cecd75b8e84116a7b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7762e900ae3a137204cc2ba5a69af4bd6f3862ef7f72a071bb702b74a8794373.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7291,
+      "sha256": "77dd6f678bca3013c35fc50946f276752c1aeca5556b0aa604f433cc3e93cb54"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/77e7dd57d14023142c0580e11f51923ea932f4413535de95aea7c8b1d228f81f.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5311,
+      "sha256": "73c375e4d12705f5d382a476a814b59211606ba8c8d7b783de49f28a3595e5c5"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7a8153406b9b45cf61447b8ed972382e085ce510b11da6bad281a7fe0f44c730.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4925,
+      "sha256": "1c164108302121bf65f837b5b1ad17ec5dc7340895eca56394b46bfaed50b903"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7a895ff4e5d462f22d0a53709721e5f57db8113852729d8406050156b68217c6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5700,
+      "sha256": "65307d21bd4afcfd52770c4d12f9959f06ff7bae1e267443867753380f0f4026"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7ae0d0d749a080af40cfa715b24088dc3811ed96efa0d374e4a4d2019d40af09.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5342,
+      "sha256": "a3f61e52b2d2ee7640925e8153b6552d0eca476563fe7a7c68cf8441efe3a055"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7b0ab7189964a0667d9a248fa2b7fef3a8aa2b771f73c541e5879466ddd309d3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5494,
+      "sha256": "521004ee13fd2ac354290b254bb3c78ed9b62589ff043d9cb5887fc18b37d9af"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7b231fa8dbbefdd85b92acbe19b974c9b41a64acf486a7db50db3118c723b611.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6070,
+      "sha256": "34f568afc751a7731f7ace1f66c75f26a8eaa14be945545877996f36fa239c56"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7b3f0f63a0132c585a721d13e0e51297f87fcf6cc8993f036607729a00040747.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6814,
+      "sha256": "426b17aab0cdedb9b5a2406a239f8828255f04b26946e9661896b6e5b9bf31f8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7ba32ee3286e81e312f5c6c3948cb3e4f82363809f750d189b5689d6f2a94fc2.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4604,
+      "sha256": "444b40a1088b99ab1d52f3a8a37813ff6c1ad031b942eda6377eede2372e7dd0"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7f686c81b6ecc679b256632eab4a449941f92cb583b8a3361be175101d3bb7b3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5829,
+      "sha256": "de69846d1366ccf4cde1f27f003b57670482e9a02d97ca73b30f874738e956e8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/7fda0cca535a7620474a80b0861e1dafef1b1c09c08376f9df7642defd3f0d75.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5373,
+      "sha256": "0e23d8faa74bdfb2372e2e223f29d836488561267d63ed35da9eaa5618ea718c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/81c2e1390251a6f9b5b2c99e2507b2fe1768f549ee7581f154ea83bd4e0db353.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5536,
+      "sha256": "2b13d74623ea78e90377349f30ffa57c2b823fb1017067444f465d32747dfafa"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/834552e7c8e7ad096f3fdee500424ef9b8e5384fff756ad9fa0eb4db9b208674.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4956,
+      "sha256": "853a84f312ff3cc3d229fb740b56f26c64c67bda475880e8a1ce4d81ff56cf37"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/844c589d3ee2a01ef7e2e0a169c43cc11445077963a5bf34c35c0e3c4160e026.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5862,
+      "sha256": "5e8e9fd2453189817d93187b8dd5ea9fdaa7edd1df2cb2dfeb826d853e1edb91"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8532ca51d21d204d6e8bd300bee2ec5465b41b0c5b09fe27f49ac8293cd8988a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5464,
+      "sha256": "03fd638c517fea0b6e1725c3a2a88a516514892956f39c370d5ecaef00f9ea63"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/855c0a58013ca3ef23efdb68cfe53cee4088771ad0ab6402df0988a10ff191af.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6841,
+      "sha256": "3a23615254e5e84f19af493db31bdf3366aecdd8dd6b2e0fd6601b930bdc293d"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/85c94991025b71b7ed1a1202a523da5e9d419433bcf317dc740d7ec6eaca7b92.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5662,
+      "sha256": "fb32ea0896592b5b02be3a3eb6ef396feab84eba169d49c5f7f2c3faf443fa23"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/85f61419c91cdaa0b3125e82d150efc6376dd60b26ef2bd0ab1c07497f94e9ad.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4857,
+      "sha256": "696e9682301dfe6baf7564d66c9e0119e82db980acaf738f8bbfa0e2501b4d3f"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/86a45830c3737685265ec3f37e152d7daeb404ab31500fa2b9c7dd2ad2e7d661.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5557,
+      "sha256": "dc750e9bda8d6a56ee419654e8366068f92bc4d80cb1ca0d974c7a8ab786a47c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/87cadbdc7c34aa9c14cbfdcb97f1465b7573cf89924111fd40d3cee18a39f386.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6303,
+      "sha256": "ef5b897a5e35c826612e9e2c3ccf129e0e3a30e004d2c7876d9191a9aa0c8151"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/88cea9d2f38afd862b7a2fd00d20029099ca0df45fbace24da838591891bf791.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5842,
+      "sha256": "2eea3a7bf8c1b9d5e30a0b10c565d20164d002dddf55f03a7e70cd1adf6fc9b2"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8904c79e1895c61fe998f0fed545c9edcaebd1925c73e0f771022067555544cd.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5623,
+      "sha256": "f0e65c220741466655137a908b5d4f2e1fb170b544c5acacec50c33824c33c95"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8a2058bd5b18586263f39d1c526b4a534565853493413df16f41154eb6d3f052.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5645,
+      "sha256": "3a4f87e4ebed93f84d50d5ca0c7b2deaf62d57e657988c1e4be63fc180081b9b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8affa9092b8ad6aa67f6dcc208724f8d7a03b4d675c8a68eebf332e24eab41a0.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5938,
+      "sha256": "09dec524397414ac85a1ace0be0f7110ca7b680206632d9f8a26e51a1136cd6f"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8be01468eac02dc10a68a104273287335780788a23e90d88594689009e8c4069.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5404,
+      "sha256": "7bc756b868800e5f1007830910138277a86d2b6132f974b072244490983704ab"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8c5948c19cbd43a9ec680a12d7cc17c028cd9ef9ee50e74f231b8cde3c6cd7e8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5394,
+      "sha256": "5739af99b03aa746ee06ebd447903656607aae88ba4bd83dfdc579263d0879cf"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8f8ca4f0b4198b2ee58d02bdbc9905ca5405c7a5bc247bcbb9bba8a589b701d4.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6020,
+      "sha256": "77f72feb8f2575b41068779003ffc2ed52ea66fbe3b09e3e4fe4ef3ccec1e2f9"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8fb4e8543a0ba192e663f0f1acb2209efa478c7428dfe5c8638139624cd4b69c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6003,
+      "sha256": "4075d408a4e3d70acd179c64799f883773c1d8fee012d5ebde308541c363b2d2"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/8ff5c9513f28166378a7a0c99afc945d192f782034170fa92ad68f4701f43c9c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5100,
+      "sha256": "a9d026d969e073db3985d7bb1473bc27f3ac81a5d915bb399e6bee78d4bb4f6a"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/9607c11fd51958cf11ba2011b6b925bcd4266dbeca328aa9b70ae0c7abdfa178.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5433,
+      "sha256": "67a20e520018f57869e73a338b319f28ca6cf2db26afddc472dbe298b3c430a2"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/98b1caa1f8a7e4cdd87e601bacdd6ba136bd1eab856783e6a9eaa276c29193d4.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5437,
+      "sha256": "2ad52011035f78e82b96e00c239c0bb79036cdf368a0d5e4cdecd83a6829d671"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/9a069665ec5bcc5ce17b13eac44a9bd83afd29e9a572b728bea46a73e5730228.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5488,
+      "sha256": "1824e95f641cf6b42dc6a1b8a69b4f3380a7eaa8b09db760929ea6de0d895896"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/9b82b9647fe73823d46c985328db9cebe2730182f9bbacfd8a46356f5e736c5e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5346,
+      "sha256": "984f28aa1f4d782353b484fd0adc6962382ee055d87f80885177186240edc681"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/9cbcdb666406150a70a4502f1fae8c158b456f9e7fec81edf16da7a3d4a06f0d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4658,
+      "sha256": "dc1082c2df14411184b38fd114e5014dae192a80b40fef87db89a9b9a36891e9"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/9f9c5d14f604a15d267b80adda9f4958a8c2a84264b756fe95f14e18b25ef0a3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5549,
+      "sha256": "932227c4a8fa158c93f5db989c1066278993b29d1ae948a3156fde290938c7b5"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/a30b7c88ce9cc2ef54a890b7516e89f1ef1872a8949a1d65c7c4181d8e8c4965.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5157,
+      "sha256": "e2b930ba49a1f7f6e8339d79e66f3f8fefdb0faa9d7eb28fe8a826274a5ca845"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/a4985d684161870beabff350fcb5de2b630c7497bb6a6b49dada040e3685ed01.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6236,
+      "sha256": "f4f6be8b857900b74559eca5222039ae91ad390761804ca45cb3e3a5a1a5bd34"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/a62320d3883ba588c080024107afa132d6125dd2c831afda8fc5912280665da5.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5574,
+      "sha256": "0115f648dc43fa5b112e408f4be6989733340cf74cdcbc8e64d7e816fbca7010"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/ad2eaf0456dbf3933cee0470afd051d9f138151e9e7ec6ade49786bc4e22c2dc.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6184,
+      "sha256": "aef0646fca0ea53991ed57ddaf71aef62c6ba51a99c1d19ce55d8e4bd0ee1ebd"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b1b60b4f1237ddeaa04c121cef52bb00ded4b1cf99949053aaaf697839b2d038.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5417,
+      "sha256": "f0c562dbbe76619dfcf040f3660ce803a0eaef4a786b94fac23276e3bde89798"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b2c10218b7b505271ea9b95a60944ea06c63f17a69568dd2e0977b85f737f364.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5910,
+      "sha256": "ae15828eec8c3a1810317701041b92c1201c5859042bcc560854b9f741e17571"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b4c732a347529e30997b8b57bcd8b67137ff633c8fa3c5e3906c7fc1d3cf2229.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4687,
+      "sha256": "9bbd3a8454a4f1f36b3c7c1d7f2289d5e09c529eb096354b313bb55ffca7bbe5"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b5dcc44251b2acb6e1dd682f216427c6799c9d200f8baf3dbe3ec276b7b68bff.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5527,
+      "sha256": "83779a77f7844cde6f7e8a0d89bd3d1f5a64b628d44aceb947db0c50f3e457f8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b6921db0eca940e7fb43a2cdcba638b3ec0d06c929b360fea8fcf55972f9ae30.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5939,
+      "sha256": "238f1c9246bc3d4b8daf5c6a42ad0b3822f433c54b32cdbf7f7518cea8f1b906"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b73ee4491409401c824858b9c96b1158f060b36bb86135ecc76f041674980c9a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5365,
+      "sha256": "10080a243e68ca136f3549fe19e6738ccfb0f2472da3b727d0e6efcb9423b70c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b7a07ad6afcdee5caace2464efb6c410a04b6c366660a96e2d3e1690da40fdf1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5665,
+      "sha256": "72cfd988d3915b4a12e5cb539a5106e7be0ad6b8a33f765af1fbd78db8933dd5"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b8b8a58c7cc32be569e4d65cae74e7a0b670e9d2aee49461c840bd57c8ac8a57.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 8248,
+      "sha256": "bf5b75230578f29b67d133f14a1521aef6833fe3e99f47f399c2bca0340d0006"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/b9f7742fcdab309f21bd7e65d7b5a5f529190d040d07440bc4445586bbd7a1b6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5315,
+      "sha256": "b3ca8e1be5746264c829c5ead94a44bc02ea63b310f96dc1f26ac73b2a675d7c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/ba2c1d32fc6b4920cbe02989dbd35de02d97fd316eb326544061f8bda941e847.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5398,
+      "sha256": "c1fcdbb30b64a51f561f9329ceb68e4013c1367fe4c0e1ea20c076a0e3992fe3"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/bce7039870fe8d7bfb4e2a3f87b42747e75b69d3c2f12c9c3ff5deb99362e6e1.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5483,
+      "sha256": "ba53dea1f8fca6dc1b42c0cb999ed34f7551eb895404003ac4895a4193b86f4d"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c12f98506dd0aaf10ef0f3c2a4c7e5046be4b9ca0fc9854ae626d17ecd09472b.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5788,
+      "sha256": "b9d3674b7eb7fd163bda7fd92057e7cbb327b839f392d131fafb10edaa5c5421"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c174b1d59bf9511dd3af9045837f05ad5cf8534afcbecb789893661291a2e051.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5238,
+      "sha256": "6037174faee620288209ac498ea7da87921e16cf503d41b4258a13e26475968c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c1bed75cceb7a3f8f15ec540213c480619be54803e91ba9f5c52df01e0800524.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6068,
+      "sha256": "41c6d32d2ae23ce768dcc355cda3b42fe864fff564b9f0b8df53818050ce4be3"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c341f63b7b0e2448d4abfce1430524c78358fffa8ac4deee99e4d8857f10b779.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5232,
+      "sha256": "343e6338796159a49cb9d3a41f0dbef32fe0ac1aa19631c2cbc6c3354333da0c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c48b775a401ef00205ca003762896aad8a47e01afc58ee188fdbfc180739c18d.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5745,
+      "sha256": "f46c7e66bc9fbc6a3db49de9966450181a901a15c10d133631419cf24f543083"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c492e5aa3cd54f86c81a542c526c425b13bb77cbd4a54374a682c8031170715a.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5169,
+      "sha256": "0538a73f48d6a569bc9ef9b0f865aa759ec7fa6242de9a492ef2a38477046e84"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c5549ecbc820d57523b4be17d99545b099fd0b66841397f4f2031d65c5c16ce3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5361,
+      "sha256": "f5ad776289b356608d5e7cab3e5c676833d6f34f7f6275b3be205f0d42f7107e"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/c8f28bacfb773f15a5c36ad7eba329eca04ea7fff5be93abb70e2de4cfdf46af.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5030,
+      "sha256": "33b9675b88d45eafadd4559b30fe25831c666c0e2228e16ff8dfb8d8b8bd7f8e"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/cdc32ee58c1e636d8fc532a72f198dbcb5ce9f9fdcc4d72979097fe6416eeed8.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5553,
+      "sha256": "aeebef451831f0595fd81a887cda88cd8311f57dbd18d07b7e1c793bff0e6481"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d02443d9900e038409fb5d68382b09c3b1817d27fcbc1881cbdb9881d06b3304.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5313,
+      "sha256": "13e7ae0cea83112a54ed0a8bcc2a4b068894df9d5de3e6748ba81cb183999020"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d06a3a4ac4ac3efc9cf0aa63cede4f82c8b10f15f716ad9ec9774d7133a7b581.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6909,
+      "sha256": "e58a063600e26d9bf2161e440dbb2b651bb124e207bf5aebd3cb014e5dad839c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d0921f7fdc266781edf1d2abbc4364bad4e47d162d958fb75814fd3f5fa176cf.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5819,
+      "sha256": "ea354c971dba37844bbd09a4f15352ff538f168d955043e69a34940bc7c8b1d1"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d10cb62edef049312c9435c105434e9455f54e9f16fd6a4738468e7527575d09.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5600,
+      "sha256": "4ee8af5bbc0b419d555ff7fc1104afd21864a841eb1510853fffac3e7f41aa55"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d5c3a19b58e8a7481c197060bae406b9e8fbf28ede54346c3374e964c78699ce.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6047,
+      "sha256": "158157d5a00357a635ca5bf64b0bd6caa59079c9b128be9128f21eb2f0a0e3ab"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d5df417c106988d7acd7307726d0a73242a33217662e779d19af1f6ce279dfaf.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5769,
+      "sha256": "2dfecc4d160d16359e0da4aca3bdf7d14e64ece58e5ff0a295021fee420db2f6"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d61d3f46a46eb91d42a815d4280180058c060ab22cd483fe321fa543490a88eb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5292,
+      "sha256": "9e2a7f99998d4ce0ab86522cce8869d3230d17292ccdcb183c9bed4fe3acdd58"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/d9dcbcee5f69d8fa5f60639d0be84e64bd6c1ccc81cf1031bdb39cff06aabc01.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5765,
+      "sha256": "247729438115a4459510d56e9a3c1bb6d32d34215c7f216c0d9a7d5fb64cb0da"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/ddcebad946df543530f77a0dc54af00b3769c09458a8b04c00da8bc26f5aee37.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5911,
+      "sha256": "98513c9206968c21a8c5ac26cad3cbb7e1c9e14c32c080be8c73250f3f8fc424"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/dddee3371398f2fd87e1d800d564194c332f7a3b112ce5296a32b8b99999489c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5399,
+      "sha256": "7210803659c133d20930ae1394d8a51ddfc2441c0fe203b169a59d467034385c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/dec7e9ab7c2e295debb1dccd4107ec48b491f7d32ccda1be43aff4a4121d2934.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4643,
+      "sha256": "ee49bff2d0995eda7c1a224b399e344fc344f0a714566ada23c338dca0083dec"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e10ca67ef8e0f20732a3c1676ee77fb3e51864ca12c00032a5a8251bec5d25d3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5637,
+      "sha256": "5f2a58a266ac440381f675ef2d44522b236f6d28ddc4dfafa29e9d65f1f2585a"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e205219c789c093aec68264905979620113781cf26abe5d1f237772c956a60b3.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7823,
+      "sha256": "fc43dcb5a791ead31d8420324df03a4a00dbfaab5d7c8b0d3ccf840421b99052"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e573e4ae6358e327652ddffd9739434b87cd097f07943fec9ff2897915b73a22.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5447,
+      "sha256": "88b37e6ae80aff6a522ea7042e3a45e37000b79d6b02cdc5b776aff2bab1eff9"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e6001961265289822cbaaf87b2d519670145ec6ca298e3429be20065b4d58ac6.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5298,
+      "sha256": "1b71edbb948b0b77389448c09ba353217fca7ef7bd70f2a9f48e96a36eb8dd58"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e80a7280983f7f2a7b1311ebc52cc7a424ef2ebaa874a6e531951106dc417a22.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5502,
+      "sha256": "402a4124f0469230af4b45f61fb85b27288a5d44a6a53fde288b33569571a3e2"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e8ed985a5947d93fa62f2a64c7943ce85fee93c7b69d4d4a657b2f5f71e4255e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5578,
+      "sha256": "2fa5476390686f1fb4d3cc7124d73a20bc38fbdc8bacdc6785220340b58df12a"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e9cd5c8e124d44947c570468e3fef3c165a2dd5e18476c31707065f0c0298095.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5989,
+      "sha256": "1fe0e434f3f4ad6ede1ba2192d6db83f9414fb5d8e1f81e80bbc36a7b96546ab"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/e9d6b0f6605af53ddf744ec44b943d45a38ceb4d809abb1a5799bbc060c6ed35.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5743,
+      "sha256": "af9641d85853245c5734f480204c34cc09df3d86891197de8d6ccf72595d3e5c"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/ebd83b97de43c402a2cbbbfd101a6a86962d878b95ac846054fbeec67590ebee.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5353,
+      "sha256": "a3f80eb42c8f8868ea892c462a1c2e78e96a08d5129abf3a7b2878dac0650637"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/ec583c03604e34155abcab5c7da9b487842835b026b7f9019eec6e0d821cd34e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5585,
+      "sha256": "7cc29c12441b80fc2d5c595dbcfa5e22a30b128d51c0dfbbc554a0a623a89186"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/edd81f7122728124a29ad6e23da393efab946997cb89093e01338133a79fd6ea.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5238,
+      "sha256": "c97e64ed85cdb860e51af6cb66ac015ed4505656acb220775dbc6be488153afc"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/f137b78b44a38e23a9535caae87e94d2abefc299bf907c5299f497ae4623e836.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5511,
+      "sha256": "76b652c20a9ec7fcf458c6576222a9199b7e4e740536fe386a53c1468eaf2d09"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/f6f00e123274a19d7537c10a1647a70b5af908c1f74d54e421d87992502e8bbb.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6052,
+      "sha256": "8695f8a8f85562e3accb5cc44cd0596f8f2e4294b1c9a89f004be0fad43cf541"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/f7ea88dba751c0a4a7cfa8476914930913dbbecaf8deeb8824424bdc53e97bee.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6173,
+      "sha256": "d65bf8fc9b43d3dab6d6acae53d726f69f5af4c0e8791dcdd15834ded9175156"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/f9f4a6b40309b2760af95bd986d42afc4060b7014e411117e379e078fbcadc6e.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4974,
+      "sha256": "7ff800a26d7ebc0ab4f90c4c143dc6b4a3135711e3cff6f413d41c4d0e81ceca"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/fb46dbd20aecf2e74e68da4db35ca213658c48637f9c5a5dcac4600a7b9869a9.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5945,
+      "sha256": "d004316b191c6e5e0517d1ebca8260b822a056e719d7a162028bb1d2c3a171f9"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/fb5e630f0e1956a36556a64b8783153e89fd7e861a5c86e1e6298c2c1fbb65f9.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4811,
+      "sha256": "0363ee490711d8bbf12c4f53e5e837049822a4a21c02ba6a377868dda3ec4f1b"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/fb6c90738a301e382577624b107339044c2c873237115031e586fbbd40c4b735.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7308,
+      "sha256": "4fa9c14c107cea6b30a12494c0a824aa4a81c964b1fada04fc30ff14dc92cb14"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/fd03602a98da0688840f1e0a540b6530545def78cabadfd9aacf213cc995f2d0.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4840,
+      "sha256": "837ff44d22870ba35ddbb8c3e9d4035283caca48c7fb32b26a17f1f33fd923bc"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/fe7953d3bd9c749c85a8da7895aa3332360edb0da4cf5406e14967a6b90d4c9c.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4703,
+      "sha256": "1e3c008965e8e6f4a7a615a1e5e55479777128e06af9ddb0bbce3095c7fb8ee8"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/ff48b634fbae5b0fb253692f20f78a28f6bc6c19bb1b1c3d4b0347350f4f0dba.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5816,
+      "sha256": "bdc6edcf8fd4fe1ad650a5d012f7c798963cc5536374a3896feee20af00c95d9"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/reasons/ffe440594df3780e31080b66bf39fdf1865db725b3434084be051ce946802396.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7389,
+      "sha256": "9105d5ecc14ab2c425721d1d46aeaab03c13c5be55be88b4bec21c73539d0c84"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/recommendations_100_test.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 78140,
+      "sha256": "3e72e8f5b081a892d350df0a065440742a2f34d9404cf3e6042f05c9ed53199f"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/score_scaling_test.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 256,
+      "sha256": "73825666972a82d4197c73b013d3872acac760059d7953443861a64d3b676063"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/top3_reasons_cards_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 62412,
+      "sha256": "de572faa972e97c19d8fe0f60711f943f7c4fa52ad09723175b499118d089b09"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/top3_reasons_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1273716,
+      "sha256": "2b5785517aef416efa0e7160d47c1d3f33693b15b8d11880a45a509936c090e5"
+    },
+    {
+      "path": "outputs/current_run/reasons_by_source/09_union_rrf_80_20/top3_scores_100_test.csv",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 65082,
+      "sha256": "44005e1f654a7e02226dbba39900ba6c1040d88916d85fb39c3be159ffe37752"
+    },
+    {
+      "path": "outputs/current_run/reasons_generation_only/.DS_Store",
+      "reason": "자동 생성 캐시 또는 OS 메타데이터",
+      "bytes": 8196,
+      "sha256": "9eb20483c5370be58c33ac5c6ec4bcc3f3b2ab174433127d9ca04f60ce9a9595"
+    },
+    {
+      "path": "outputs/current_run/selected_experiment.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 9644,
+      "sha256": "4374ad91cf5efe791ed0ee5acd9931923c0d7cb074313c65378dd0040232f5aa"
+    },
+    {
+      "path": "outputs/current_run/sonwh_restore_manifest.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 17511,
+      "sha256": "e2c48561589367d0304c0b1413cc0b389ed137f0fc3a05610216ff5af410eaf6"
+    },
+    {
+      "path": "outputs/current_run/split/book_author_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7502,
+      "sha256": "5b610e3f8764c750e9b06b8174dec01fabf1e5f78398a4a2876794a674bc3f57"
+    },
+    {
+      "path": "outputs/current_run/split/book_author_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 7502,
+      "sha256": "5b610e3f8764c750e9b06b8174dec01fabf1e5f78398a4a2876794a674bc3f57"
+    },
+    {
+      "path": "outputs/current_run/split/book_publisher_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6387,
+      "sha256": "4a73d6412135e82009640e899b8ecf902c02d01d8c76cc9c104dae9863d15fed"
+    },
+    {
+      "path": "outputs/current_run/split/book_publisher_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6387,
+      "sha256": "4a73d6412135e82009640e899b8ecf902c02d01d8c76cc9c104dae9863d15fed"
+    },
+    {
+      "path": "outputs/current_run/split/code_rqvae_k16_l1_1_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3993,
+      "sha256": "2e9c52167073d145da46b39b1bbd957b5d35b5490809c2e5bd813436f7576df8"
+    },
+    {
+      "path": "outputs/current_run/split/code_rqvae_k16_l1_1_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3993,
+      "sha256": "2e9c52167073d145da46b39b1bbd957b5d35b5490809c2e5bd813436f7576df8"
+    },
+    {
+      "path": "outputs/current_run/split/comment_post_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2470,
+      "sha256": "ce84a2bb8cca0a48b77b03de83b8aa6b52f17b8d9e2a6229ee22f906fccffcfc"
+    },
+    {
+      "path": "outputs/current_run/split/comment_post_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2266,
+      "sha256": "82ab7b75cb63945f0d9d640bd481921032949c7b01d387be0eb1dbd4b82839b4"
+    },
+    {
+      "path": "outputs/current_run/split/post_book_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2329,
+      "sha256": "74ad6f9e57c1f1f825d9f7e9d15cb858af8780e88fb8e55b46dcaf4665c1e40c"
+    },
+    {
+      "path": "outputs/current_run/split/post_book_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2329,
+      "sha256": "74ad6f9e57c1f1f825d9f7e9d15cb858af8780e88fb8e55b46dcaf4665c1e40c"
+    },
+    {
+      "path": "outputs/current_run/split/post_room_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2102,
+      "sha256": "8186b23b4a7c56d7c8796599267e7b9a5809fa24b8f388d16a37a0104159471c"
+    },
+    {
+      "path": "outputs/current_run/split/post_room_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2102,
+      "sha256": "8186b23b4a7c56d7c8796599267e7b9a5809fa24b8f388d16a37a0104159471c"
+    },
+    {
+      "path": "outputs/current_run/split/room_book_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2592,
+      "sha256": "3d20969197b0edefced29f1ae4fa7d085abb16e07787e681b4212fba1e210e1a"
+    },
+    {
+      "path": "outputs/current_run/split/room_book_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2592,
+      "sha256": "3d20969197b0edefced29f1ae4fa7d085abb16e07787e681b4212fba1e210e1a"
+    },
+    {
+      "path": "outputs/current_run/split/user_alias_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6656,
+      "sha256": "4957bd1c2aa6bacfc7f8ff8a9ab165d4ae50de32d99d1408c9be90582f9a09f5"
+    },
+    {
+      "path": "outputs/current_run/split/user_alias_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6656,
+      "sha256": "4957bd1c2aa6bacfc7f8ff8a9ab165d4ae50de32d99d1408c9be90582f9a09f5"
+    },
+    {
+      "path": "outputs/current_run/split/user_book_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 9586,
+      "sha256": "1e75f7d61b666ff2e7eec38a6795f0474d378300b3677f22a4e216921158c02b"
+    },
+    {
+      "path": "outputs/current_run/split/user_book_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 9053,
+      "sha256": "69dae36a91171d0e98373abceda5e2ed33522768804c2171589b73b95d660a93"
+    },
+    {
+      "path": "outputs/current_run/split/user_book_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1428,
+      "sha256": "6428208946b2cf2019294e6fbecd1de08b7ef21d35b2df9fcac804b2c438f57c"
+    },
+    {
+      "path": "outputs/current_run/split/user_book_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1168,
+      "sha256": "9f2c7a8c305ce5741c5d2bb56a41ad044997e5c20a2bec4114018c2dfcbc0194"
+    },
+    {
+      "path": "outputs/current_run/split/user_comment_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2430,
+      "sha256": "32a87de0027e63caa525fef6d5632fe1c3c057fd93090f0159dd2d676fa880f5"
+    },
+    {
+      "path": "outputs/current_run/split/user_comment_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2228,
+      "sha256": "e5cee470dd3fe8517eee6804a7f70d52e47e62fb16fc2c7c905660acdf903097"
+    },
+    {
+      "path": "outputs/current_run/split/user_follow_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3819,
+      "sha256": "6ac69b9a7f20415e7407b3f70118461306cabc6fa3adb330a78c61f93e6887f9"
+    },
+    {
+      "path": "outputs/current_run/split/user_follow_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 3585,
+      "sha256": "bd12956fbcd803fc9b08fdf540932de909a7ccd5e7ba73050e1609688d390375"
+    },
+    {
+      "path": "outputs/current_run/split/user_post_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2984,
+      "sha256": "fac912d02d3ec88f0bbdaecf80d5e5c33aa297fabd8a50cb9ad510566cac0b0c"
+    },
+    {
+      "path": "outputs/current_run/split/user_post_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 2620,
+      "sha256": "14c91a7ecbf39190fe8c120a2827751c8344ef434646de783bef354b3a4c7e7d"
+    },
+    {
+      "path": "outputs/current_run/split/user_post_like_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 6002,
+      "sha256": "2b06deb5f379322951e407e000d911b6048ad5105e8eb5e07ce6c55de2e3d209"
+    },
+    {
+      "path": "outputs/current_run/split/user_post_like_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5518,
+      "sha256": "722e519c4d4e791448ad4e700bdb4e232b065b0e2971d84e4ebad77b5aa28f96"
+    },
+    {
+      "path": "outputs/current_run/split/user_room_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 5092,
+      "sha256": "9ff495a8ab41f32ae21783223ee2e88f000dbbd282f7114282f527afbea0412f"
+    },
+    {
+      "path": "outputs/current_run/split/user_room_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 4804,
+      "sha256": "5331fed8aa0b3837366043b0420ca6b2d50a25618b6d978e734ba8fba926fae6"
+    },
+    {
+      "path": "outputs/current_run/split/user_saved_feed_b_t.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1466,
+      "sha256": "6cba924f85030b9bcfd2fcd938cd047bfe6d16a48185847548ec5d10efe40919"
+    },
+    {
+      "path": "outputs/current_run/split/user_saved_feed_b_tr.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1373,
+      "sha256": "64dd28f2e18fd7b09b6489b8308621ebaa48d3f23f4fa058d18028e36afef88a"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_l2_seq_result/ga_instance_directed.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 13457,
+      "sha256": "04a9638e65377fdbecf453eed2fae47334baf66740b42942ba9defa87a5bf159"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_l2_seq_result/genetic_directed.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1190,
+      "sha256": "79cbfee821c4cb3d3a67a27848f82bcb6087415f29da061e485deb15e66bbe8e"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_l2_seq_result/statistical_significans_directed_graph_optimized.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1198,
+      "sha256": "389eea5b9237891e15d14a3b1e465afc8421157e9c5fa1d3d581991bfc8388e2"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_l2_seq_result/statistical_significans_graph-based_uniform.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1135,
+      "sha256": "ce182c0fc0d1039ed5c9c23f46ca432ea0301fb4a19ec41d466afdff93ea6d74"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_seq_result/ga_instance_directed.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 15639,
+      "sha256": "8d862846d01e45192f349352c9ddb478d4ad33f1d0841bf820fffe546f04840b"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_seq_result/genetic_directed.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1146,
+      "sha256": "831fab23a568922ef501f035089e2c88ed233e464d5f557ba4b523a3c45c3e7f"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_seq_result/statistical_significans_directed_graph_optimized.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1226,
+      "sha256": "88eedcd0c3a6aed103ff3e602a3e6c5328edf16c976087e58ee39761588a0e72"
+    },
+    {
+      "path": "outputs/our_data_union_code_kmeans8_seq_result/statistical_significans_graph-based_uniform.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1135,
+      "sha256": "f4e63b916842b58db95d559b865ba9fd56d6222a560e558b746a457fe1c64121"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_l2_seq_result/ga_instance_directed.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 16306,
+      "sha256": "7f373ad66d391b50761d1846a26ac44bcc3da140f0864bb6ec99150d33837232"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_l2_seq_result/genetic_directed.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1192,
+      "sha256": "9ad3c8dd32d657087116c6953d769678ed78fdee6ac7791790234181c5b5619b"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_l2_seq_result/statistical_significans_directed_graph_optimized.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1184,
+      "sha256": "c636727d9e1f5f46a5f0cbbbe0158420e91a9dd766df0b722c192c7f244870ea"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_l2_seq_result/statistical_significans_graph-based_uniform.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1156,
+      "sha256": "034d4c159675660a188c03597187d1767b27ae177b8af729d891e86c9f43386f"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_seq_result/ga_instance_directed.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 13631,
+      "sha256": "4728f1a6a98ea4ba7321b0eadfb9d2521b52b0f6b87863f674248e1949103a96"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_seq_result/genetic_directed.json",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1147,
+      "sha256": "bd532ac0025423da61413e9466318ee7d9e991d7f5d77d84383c857351e5fdf6"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_seq_result/statistical_significans_directed_graph_optimized.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1219,
+      "sha256": "ffec7a8fe9b5d92aa8d272cbd0811b91a67901d8c6b2623d61d547f5e4466766"
+    },
+    {
+      "path": "outputs/our_data_union_code_rqvae16_seq_result/statistical_significans_graph-based_uniform.pickle",
+      "reason": "생성된 프로필·추천·설명·분할·평가 및 이전 실험 결과",
+      "bytes": 1149,
+      "sha256": "74365a0df21248a2d42ef09076bb54f444bde0046967757b4fa5c8f5c99bb395"
+    },
+    {
+      "path": "run_hybrid_experiment.py",
+      "reason": "과거 학습·평가·비교·발표 전용: 현재 추천 경로에서 참조하지 않음",
+      "bytes": 994,
+      "sha256": "8017bb7ccea86f45c7960fa3b52dd0deee77fa045230d9a672a03c4c847db09f"
+    },
+    {
+      "path": "test_contents.py",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 7996,
+      "sha256": "c599f11564ec36bc60e17858a15ab75236d3e6a6416fedba632de64e96ba58a1"
+    },
+    {
+      "path": "test_hybrid.py",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 3747,
+      "sha256": "ecc1315e6b104933f6e8e0be9f2c6438491a3c580b488f529d64ff225327222c"
+    },
+    {
+      "path": "test_reason_routing.py",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 10731,
+      "sha256": "f9b865536192d1c735c7c9d834305c26989bb81f459e59ebb5e9a963d2b1b943"
+    },
+    {
+      "path": "test_recommendation_reasons.py",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 4735,
+      "sha256": "e23a08bc570a8f70c42afe6dba7c73b3bd1cbc36e295bd8c0ef364cf33f6976d"
+    },
+    {
+      "path": "test_sentence_grounding.py",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 5294,
+      "sha256": "83501fab28360bee2d59d9ce3898a9748e5ae6db5f57a1c943ba46ba5ed238ff"
+    },
+    {
+      "path": "test_structured_profiles.py",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 3725,
+      "sha256": "9daf7530f12ed51d852d58bfef187114bd1ff9dbcb88d0b8a6fafb7dbdd61121"
+    },
+    {
+      "path": "test_transition_explanations.py",
+      "reason": "테스트 또는 과거 코드북 비교 실험용 파일",
+      "bytes": 7116,
+      "sha256": "9845fe52af3450aa90e70e5ccc560047b09e6deca51db5ffbcf0517471a9f05e"
+    },
+    {
+      "path": "viz/build_viz.py",
+      "reason": "발표·분석용 시각화 코드",
+      "bytes": 7002,
+      "sha256": "982b297a4ade390a7b16fe1f5274a10dc123161ddcb769c3c343b57210e99af2"
+    },
+    {
+      "path": "viz/ppr_viewer.html",
+      "reason": "발표·분석용 시각화 코드",
+      "bytes": 401314,
+      "sha256": "d605d8ff9d67c42c645675779c33650cea00bc76849de7ede263189487fe608c"
+    },
+    {
+      "path": "viz/template.html",
+      "reason": "발표·분석용 시각화 코드",
+      "bytes": 19196,
+      "sha256": "c97c5980d06564b47ffb8382669deb9c211cabc342a48ec283b63404f685d470"
+    }
+  ],
+  "preserved_checksums": {
+    "data/ours/raw_text/posts.csv": "d88b841652f4522c8738ecc2a2387a6b58cc76ff04be3b36ee3a48093dd5c08b",
+    "data/ours/raw_text/rooms.csv": "faafb18fcecdca84ada0e1614914ba6d7836acd28e5d0cd35b0bcadaaedcec20",
+    "data/ours/raw_text/books.csv": "e603a1ca367f00b8e05ae760914dd9d86437780b9e80376b9c9609f6d670a309",
+    "data/ours/raw_text/comments.csv": "3d3367bb3961f319161676078e1366013c002484ff8469e4e959c5bbc7f4d484",
+    "data/ours/processed/followings.csv": "12f7188788c82fcf03793cf8be6807d325bebede4df33dc7355d4efa35da8b83",
+    "data/ours/processed/posts.csv": "8d790fbfa2c4a2bff0de13e0db2a0ddfef37f1f0e114e7d043c4f1e039563b6f",
+    "data/ours/processed/users.csv": "9cac2910353939fa6a468c4ca708ae8b4e13aedadfd52d7fb60fbda5b5d2903e",
+    "data/ours/processed/room_participants.csv": "f4688d9f5d7ca43659eae98e5fdfa57ee1246dfd8121e1d00e5e1aea696e15db",
+    "data/ours/processed/saved_feeds.csv": "eef83ce96158d8d4e36ea00b4cc8fb452cd733b97dd70b2fdb6e3d5e81447b43",
+    "data/ours/processed/book_publisher.csv": "c210e64bf57a65fc49ce8f4cdce75aaa9a56e11cae000968fd0dc60051d8856f",
+    "data/ours/processed/user_book.csv": "ec86cda10178b1cae95795ed182d53391630ebb0f1abed51ee5d131341210724",
+    "data/ours/processed/post_likes.csv": "94f50bd47d3f3fd672211a3c48458c8178a01381590e4fe750e1abdd997ae11f",
+    "data/ours/processed/room_book.csv": "2e0e039655f0eab5de29f5210669c2bfd9cc141b1eef554bc117584852cf8375",
+    "data/ours/processed/comments.csv": "58dd7508c95a3a344d9a1a94f6bd4c113019f6e5b5f723b78d23e36e39a30925",
+    "data/ours/processed/book_author.csv": "1b84e889874cf2a59efbc3c25ce5124577dd626257c9e4c9efb7d410e05fa001",
+    "data/ours/processed/post_book.csv": "167e6f27fce001f1e216047b7c893a690aaa765ed98b9b05ce9ea25a797d2aef",
+    "data/ours/processed/saved_books.csv": "3eaea082dfb73f69e3ab7e667251f1a5e90fc335d2d4a88fcc7f86b734cc35d4",
+    "data/ours/processed/post_room.csv": "fbe3420bb7e88b4d6a009053470e1d117c8e9036fb2a3cceb7bdab160f91a264",
+    "data/paper/dataset/courses_follow.csv": "c56a99ca3260e5b15e348ecad40a2d1e2177277575e482c12b3915e2bfa94275",
+    "data/paper/dataset/general_sources_ratings.csv": "3cc9950c91ee1a485f5bdff88c4ea5d59817e123691bd780d8c5042beb118d2f",
+    "data/paper/dataset/general_posted_objects_comments_likes.csv": "2c8c230572bed066140c4b69d02726ac192d30808bd9e033fefdeaebe60ea18a",
+    "data/paper/dataset/users.csv": "336acdc4d0b30af3a7cddc7209305080c3012ecde55202fd6c1f1b9d5b7116cd",
+    "data/paper/dataset/general_sources.csv": "27c5e75c6d993a88b77629d207e27f26f44c98e434f8463a7daf2be33c0aca4d",
+    "data/paper/dataset/general_posts.csv": "8bf25388df97a6a8d87354af0331afe5e90cdc7a1bf058464014f54ef50d290f",
+    "data/paper/dataset/courses.csv": "5ac3cfa5aea827cc46bcfa03f35105ae4497fabc6889929546542baf866f8318",
+    "data/paper/dataset/general_posted_objects_comments.csv": "c7b3edecb31553df1c54cb7712806a3ad4af1176401b002187bb76fec183204f",
+    "data/paper/dataset/users_follow.csv": "17af4c7d8a0aa16e5f48ee8cd43237cd565d40518944dd234c997065b67a07f9",
+    "data/paper/dataset/origins.csv": "27fe793cdd4f50ba3915880ff4dab93f8cc1e665323de35de94ec06ee0f47324",
+    "data/paper/dataset/general_posts_likes.csv": "ef8554a13187f6b6e9a86c6076d9e6f10a5a2212a70db1c9dcb67ed5d6d09766",
+    "data/paper/dataset_ablation/courses_follow.csv": "c56a99ca3260e5b15e348ecad40a2d1e2177277575e482c12b3915e2bfa94275",
+    "data/paper/dataset_ablation/general_posted_objects_comments_likes.csv": "2c8c230572bed066140c4b69d02726ac192d30808bd9e033fefdeaebe60ea18a",
+    "data/paper/dataset_ablation/users.csv": "336acdc4d0b30af3a7cddc7209305080c3012ecde55202fd6c1f1b9d5b7116cd",
+    "data/paper/dataset_ablation/general_posts.csv": "8bf25388df97a6a8d87354af0331afe5e90cdc7a1bf058464014f54ef50d290f",
+    "data/paper/dataset_ablation/courses.csv": "5ac3cfa5aea827cc46bcfa03f35105ae4497fabc6889929546542baf866f8318",
+    "data/paper/dataset_ablation/general_posted_objects_comments.csv": "c7b3edecb31553df1c54cb7712806a3ad4af1176401b002187bb76fec183204f",
+    "data/paper/dataset_ablation/users_follow.csv": "17af4c7d8a0aa16e5f48ee8cd43237cd565d40518944dd234c997065b67a07f9",
+    "data/paper/dataset_ablation/origins.csv": "27fe793cdd4f50ba3915880ff4dab93f8cc1e665323de35de94ec06ee0f47324",
+    "data/paper/dataset_ablation/general_posts_likes.csv": "ef8554a13187f6b6e9a86c6076d9e6f10a5a2212a70db1c9dcb67ed5d6d09766",
+    "data/paper/ai_denmark_data/hashed_general_posts_likes.csv": "ef8554a13187f6b6e9a86c6076d9e6f10a5a2212a70db1c9dcb67ed5d6d09766",
+    "data/paper/ai_denmark_data/hashed_origins.csv": "27fe793cdd4f50ba3915880ff4dab93f8cc1e665323de35de94ec06ee0f47324",
+    "data/paper/ai_denmark_data/hashed_users_follow.csv": "17af4c7d8a0aa16e5f48ee8cd43237cd565d40518944dd234c997065b67a07f9",
+    "data/paper/ai_denmark_data/hashed_general_posted_objects_comments.csv": "c7b3edecb31553df1c54cb7712806a3ad4af1176401b002187bb76fec183204f",
+    "data/paper/ai_denmark_data/hashed_courses_follow.csv": "c56a99ca3260e5b15e348ecad40a2d1e2177277575e482c12b3915e2bfa94275",
+    "data/paper/ai_denmark_data/hashed_general_sources_ratings.csv": "3cc9950c91ee1a485f5bdff88c4ea5d59817e123691bd780d8c5042beb118d2f",
+    "data/paper/ai_denmark_data/hashed_general_posted_objects_comments_likes.csv": "2c8c230572bed066140c4b69d02726ac192d30808bd9e033fefdeaebe60ea18a",
+    "data/paper/ai_denmark_data/hashed_courses.csv": "5ac3cfa5aea827cc46bcfa03f35105ae4497fabc6889929546542baf866f8318",
+    "data/paper/ai_denmark_data/hashed_general_sources.csv": "27c5e75c6d993a88b77629d207e27f26f44c98e434f8463a7daf2be33c0aca4d",
+    "data/paper/ai_denmark_data/README.md": "efc02f7cfee2d75f05eff8f7e7b17d0d9900a442824cf2e3084d53d73685aaf4",
+    "data/paper/ai_denmark_data/hashed_users.csv": "336acdc4d0b30af3a7cddc7209305080c3012ecde55202fd6c1f1b9d5b7116cd",
+    "data/paper/ai_denmark_data/hashed_general_posts.csv": "8bf25388df97a6a8d87354af0331afe5e90cdc7a1bf058464014f54ef50d290f",
+    "models/README.md": "8d83739f085506939c6edc270ab8270f01c31faa4b9b81ae1448f831c0393d83",
+    "models/ppr/union_code_rqvae16/genetic_directed.json": "bd532ac0025423da61413e9466318ee7d9e991d7f5d77d84383c857351e5fdf6",
+    "prompts/structured_user_profile.txt": "6ca0edf092dc976f27a1db7e5006e1fceacf306c85a415d59e01bd855de3e94e",
+    "prompts/recommendation_reasons/path.txt": "a27506fefcf4cab9371e91c4858994203ed8cf7b8ed8ce8b3f90e15caa91c099",
+    "prompts/recommendation_reasons/book_info.txt": "554a745abb59455f40e969564be8fd6dae1aeecb910d0c210fba724cf4b33541",
+    "prompts/recommendation_reasons/profile_book.txt": "b06221597e760d8b4ad7c1d2f337894b6dde03f88bae45124fe50ab7378371f9",
+    "prompts/recommendation_reasons/common.txt": "173d92f6e3a2f261fbdd0db9451bdc0630483f390e43efcdf80ad20c83cba97f",
+    "prompts/recommendation_reasons/both.txt": "25fed8c6638236cedbd0a2cb2d235318bdc3a3f1e2a79f7210dcc2e24a9dbbdf",
+    "third_party/autograph/SOURCE.md": "748e7208af4c1951de2fd1a917b7d8c0d2331a2e409b4d26a0ded7bed57baa3a",
+    "third_party/autograph/quantization.py": "b0c3720583de52b8a5edeac7e31e303a5c2321853596f50ec286de3ed49d431a",
+    "third_party/autograph/utils.py": "43d9341dd7c084b0862fe2ddc755445882964ccf7ddbaf70a22de7c10e1fedb8",
+    ".env": "f298a6d9b0edba62c73fa5a184df50fb173fa6c5b1cd9214481e9bda476c0b01"
+  },
+  "notes": [
+    "원본 DB export가 없어 관계 CSV는 유일 입력으로 보존",
+    "운영 PPR 가중치는 보존",
+    "sonwh 작업은 영구 삭제하지 않고 외부 보관",
+    "11번은 추천 계산과 평가가 결합되어 의존성 보존"
+  ],
+  "restored_files": [
+    "1_data_split.py",
+    "2_graph_based_model_tune.py",
+    "3_directed_graph_weight_optimization.py",
+    "4_uniform_and_directed_graph_evaluation.py",
+    "5_code_val_compare.py",
+    "9_contents_evaluation.py",
+    "CONTENTS.md",
+    "CURRENT_RESULTS.md",
+    "PRESENTATION.md"
+  ],
+  "currently_removed_files": 546
+}

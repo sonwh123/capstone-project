@@ -1,0 +1,14 @@
+{
+  "contents_config": "contents_config.json",
+  "ppr_weights": "models/ppr/union_code_rqvae16/genetic_directed.json",
+  "ppr_alpha": 0.8,
+  "ppr_candidates": 30,
+  "content_candidates": 10,
+  "ppr_weight": 0.8,
+  "top_n": 10,
+  "output_dir": "outputs/current_run/experiments/09_union_rrf_80_20",
+  "experiment_id": "09_union_rrf_80_20",
+  "mode": "rrf",
+  "normalization": "minmax",
+  "rrf_c": 60
+}

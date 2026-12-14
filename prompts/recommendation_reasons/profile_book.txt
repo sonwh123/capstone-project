@@ -1,0 +1,8 @@
+이번 작업은 전체 사용자 프로필과 추천된 책의 소개를 비교하는 개인화 설명입니다. reason_source는 content입니다.
+전체 user_profile/user_profile_text를 읽고 책의 작가·주제·장르·독서 목적과의 구체적인 연결을 찾으세요.
+프로필 관심 → 추천 책 내용과의 연결 → 기대되는 정보·도움 순서로 세 문장을 쓰세요.
+role은 user_interest,book_connection,expected_benefit 순서입니다.
+profile과 book 인용을 사용하고 path_ids=[]로 두세요. 전달되지 않은 실제 행동을 지어내지 마세요.
+설명할 연결이 있으면 connection_found=true, fallback_reason=""와 문장을 반환하세요.
+연결이 약하면 connection_found=false, 이유를 쓰고 reasons=[]로 반환하세요.
+연결이 없을 때 책 소개로 대신 채우지 마세요. 책 안내는 코드가 별도 작업으로 처리합니다.

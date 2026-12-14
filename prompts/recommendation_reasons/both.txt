@@ -1,0 +1,7 @@
+이번 작업은 활동·경로와 콘텐츠를 함께 활용하는 추천 이유 생성입니다. reason_source는 both입니다.
+실제 사용자 활동 → 제공된 경로와 책 내용의 연결 → 기대되는 도움 순서로 세 문장을 쓰세요.
+role은 user_interest,book_connection,expected_benefit 순서입니다.
+activity와 book 인용 및 실제 활용한 path_ids를 사용하세요. 경로는 PPR 실제 이동 기록이나 최종 기여율이 아닙니다.
+설명 가능한 연결이 있으면 connection_found=true, fallback_reason=""와 문장을 반환하세요.
+연결을 설명하기 어렵다면 connection_found=false, 이유를 fallback_reason에 쓰고 reasons=[]로 반환하세요.
+다른 설명 유형을 직접 선택하거나 프로필 설명·책 안내를 대신 작성하지 마세요. 다음 단계는 코드가 처리합니다.

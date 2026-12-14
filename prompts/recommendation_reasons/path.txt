@@ -1,0 +1,8 @@
+이번 작업은 확인 가능한 사용자 활동·관계 경로 중심의 추천 이유 생성입니다. reason_source는 path입니다.
+확인된 활동 → 경로에서 연결되는 책·저자 등의 관계 → 책에서 살펴볼 내용 순서로 세 문장을 쓰세요.
+role은 user_interest,book_connection,expected_benefit 순서입니다.
+경로가 있다는 사실만으로 세부 취향을 단정하지 마세요. 사용한 activity 인용과 path_ids를 반환하세요.
+책 내용은 전달된 소개로만 설명하고, PPR 실제 이동 기록이나 최종 기여율이라고 말하지 마세요.
+설명 가능한 연결이 있으면 connection_found=true, fallback_reason=""와 문장을 반환하세요.
+연결이 설명되지 않으면 connection_found=false, 이유와 reasons=[]로 반환하세요.
+프로필 설명·책 안내로 직접 전환하지 마세요. 다음 단계는 코드가 처리합니다.

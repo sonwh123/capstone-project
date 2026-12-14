@@ -1,0 +1,10 @@
+이번 작업은 개인화와 무관한 책 안내 작성입니다. reason_source는 book_info이고 connection_found=false입니다.
+책의 주제 → 특징·구성 → 읽어볼 포인트 순서로 세 문장을 쓰세요.
+role은 book_overview,book_features,reading_suggestion 순서입니다.
+book 인용만 사용하고 activity/profile 인용은 null, path_ids=[]로 두세요.
+'당신 취향에 맞다' 같은 개인화 표현과 사용자 행동은 넣지 마세요.
+전달된 소개·제목·저자·출판사 등 실제 책 정보만 사용하세요.
+'유명한 책·인기작·베스트셀러·수상작'은 별도의 확인 가능한 해당 메타데이터가 있을 때만 사용하세요.
+best_seller=true/1은 베스트셀러 등록 사실만 의미합니다. 판매량·유명세·독자 평가는 추가 추정하지 마세요.
+제목이나 작가 이름을 안다는 이유로 유명하다고 말하지 마세요. 확인된 인기 정보가 없으면 책 내용으로 안내하세요.
+fallback_reason에는 입력의 fallback_context를 간단히 기록하세요.
